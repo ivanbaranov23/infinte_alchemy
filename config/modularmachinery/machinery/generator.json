@@ -1,334 +1,14 @@
 {
     "registryname": "generator",
-    "localizedname": "Multi-Purpose Generator",
-    "color": "50192c",
+    "localizedname": "Large Generator",
+    "color": "333333",
     "parts": [
         {
-            "x": -1,
-            "y": 0,
-            "z": 0,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 2,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 4,
-            "z": 2,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 0,
-            "z": 0,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 2,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 0,
-            "z": 4,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 0,
-            "z": 4,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 0,
-            "z": 4,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 5,
-            "z": 2,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 3,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 3,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 1,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 3,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 5,
-            "z": 2,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 1,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 3,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
             "x": 1,
             "y": 1,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 1,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 1,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 1,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 6,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 4,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 6,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 4,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 6,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 2,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 6,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 4,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 2,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 6,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 4,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 2,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 0,
             "z": 3,
             "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 2,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 0,
-            "z": 3,
-            "elements": [
-                "modularmachinery:blockcasing@2"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 2,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 0,
-            "z": 3,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 2,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 0,
-            "z": 3,
-            "elements": [
-                "modularmachinery:blockcasing@2"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 0,
-            "z": 3,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 5,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
@@ -336,335 +16,127 @@
             "y": 5,
             "z": 1,
             "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 3,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 5,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 3,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 5,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 3,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 1,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 3,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 1,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 3,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 3,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 1,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
             "x": 2,
             "y": 1,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 6,
-            "z": 1,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 6,
-            "z": 1,
-            "elements": [
-                "modularmachinery:blockcasing@2"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 4,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 6,
-            "z": 1,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 4,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 6,
-            "z": 1,
-            "elements": [
-                "modularmachinery:blockcasing@2"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 4,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 6,
-            "z": 1,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 2,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 4,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 0,
             "z": 2,
             "elements": [
-                "casings_all"
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
             "x": -1,
             "y": 2,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 4,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 0,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 4,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 0,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 2,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 0,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 2,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 0,
-            "z": 2,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 5,
             "z": 0,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
             "x": 0,
             "y": 5,
-            "z": 0,
+            "z": 2,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 5,
-            "z": 0,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "contenttweaker:darker_steel_block@0"
             ]
         },
         {
             "x": -2,
-            "y": 3,
+            "y": 6,
             "z": 3,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
             "x": -1,
-            "y": 5,
-            "z": 4,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 3,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": -2,
             "y": 1,
-            "z": 2,
+            "z": 0,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
             "x": 0,
-            "y": 5,
-            "z": 4,
+            "y": 4,
+            "z": 2,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "contenttweaker:darker_steel_block@0"
             ]
         },
         {
-            "x": 1,
-            "y": 5,
+            "x": -1,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
             "z": 4,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
             ]
         },
         {
@@ -672,95 +144,71 @@
             "y": 3,
             "z": 3,
             "elements": [
-                "contenttweaker:ev_coil@0"
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
             ]
         },
         {
             "x": 2,
             "y": 3,
-            "z": 3,
+            "z": 2,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
-            "x": 2,
+            "x": -1,
             "y": 1,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
             "z": 2,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "casings_all_all"
             ]
         },
         {
-            "x": -1,
-            "y": 6,
-            "z": 0,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 6,
-            "z": 0,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 6,
-            "z": 0,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 4,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 6,
-            "z": 4,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 4,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 2,
-            "z": 2,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 0,
-            "y": 6,
-            "z": 4,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 0,
+            "x": 2,
+            "y": 5,
             "z": 1,
             "elements": [
-                "casings_all"
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
@@ -768,23 +216,7 @@
             "y": 6,
             "z": 4,
             "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 0,
-            "z": 1,
-            "elements": [
-                "modularmachinery:blockcasing@2"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 4,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
+                "casings_all_all"
             ]
         },
         {
@@ -792,23 +224,23 @@
             "y": 0,
             "z": 1,
             "elements": [
-                "casings_all"
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
             "x": 2,
             "y": 4,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 1,
-            "y": 0,
             "z": 1,
             "elements": [
-                "modularmachinery:blockcasing@2"
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
@@ -816,47 +248,7 @@
             "y": 2,
             "z": 2,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 0,
-            "z": 1,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 5,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 5,
-            "z": 3,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 3,
-            "z": 2,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 1,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
@@ -864,79 +256,79 @@
             "y": 5,
             "z": 3,
             "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": -1,
-            "y": 1,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 5,
-            "z": 3,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
             "x": 1,
-            "y": 1,
-            "z": 1,
-            "elements": [
-                "contenttweaker:ev_coil@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 3,
-            "z": 2,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": 2,
-            "y": 1,
-            "z": 1,
-            "elements": [
-                "engineersdecor:panzerglass_block@0"
-            ]
-        },
-        {
-            "x": -2,
-            "y": 6,
-            "z": 3,
-            "elements": [
-                "casings_all"
-            ]
-        },
-        {
-            "x": -2,
             "y": 4,
             "z": 2,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         },
         {
             "x": -1,
             "y": 6,
-            "z": 3,
+            "z": 1,
             "elements": [
-                "modularmachinery:blockcasing@2"
+                "casings_all_all"
             ]
         },
         {
-            "x": -2,
-            "y": 2,
+            "x": 0,
+            "y": 1,
             "z": 1,
             "elements": [
-                "engineersdecor:panzerglass_block@0"
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
             ]
         },
         {
@@ -944,7 +336,175 @@
             "y": 6,
             "z": 3,
             "elements": [
-                "casings_all"
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 2,
+            "elements": [
+                "contenttweaker:darker_steel_block@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 0,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 2,
+            "elements": [
+                "contenttweaker:darker_steel_block@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
             ]
         },
         {
@@ -952,15 +512,87 @@
             "y": 2,
             "z": 1,
             "elements": [
-                "contenttweaker:ev_coil@0"
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
             "x": 1,
-            "y": 6,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
             "z": 3,
             "elements": [
-                "modularmachinery:blockcasing@2"
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 2,
+            "elements": [
+                "contenttweaker:darker_steel_block@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
             ]
         },
         {
@@ -968,7 +600,575 @@
             "y": 6,
             "z": 3,
             "elements": [
-                "casings_all"
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 3,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 3,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 3,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 1,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 4,
+            "z": 2,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 0,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 2,
+            "z": 3,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 2,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 5,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 4,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 5,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 1,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 6,
+            "z": 4,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 2,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 0,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 1,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -2,
+            "y": 2,
+            "z": 3,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 2,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": -1,
+            "y": 0,
+            "z": 3,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 1,
+            "elements": [
+                "immersiveengineering:metal_decoration0@6"
+            ]
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 2,
+            "y": 1,
+            "z": 1,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 6,
+            "z": 1,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 0,
+            "z": 2,
+            "elements": [
+                "casings_all_all"
+            ]
+        },
+        {
+            "x": 1,
+            "y": 3,
+            "z": 4,
+            "elements": [
+                "ddb:infinite_alchemy_vibranium_brace@0"
             ]
         }
     ]}

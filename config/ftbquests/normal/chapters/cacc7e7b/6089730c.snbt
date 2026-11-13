@@ -12,7 +12,7 @@
 		items: [{
 			item: "contenttweaker:quest_coin"
 		}],
-		count: 7L,
+		count: 5L,
 		consume_items: true
 	}],
 	rewards: [{

@@ -81,6 +81,17 @@
     <grindingball name="neutronium_ball" durability="100000000" grinding="2.0" chance="2.5" power="0.75">
         <item name="item:contenttweaker:neutronium_ball"/>
     </grindingball>
+
+
+    <grindingball name="hybrid_ball0" durability="3200000" grinding="1.5" chance="1.5" power="0.9">
+        <item name="item:contenttweaker:hybrid_ball0"/>
+    </grindingball>
+    <grindingball name="hybrid_ball1" durability="15000000" grinding="2.25" chance="2.5" power="0.75">
+        <item name="item:contenttweaker:hybrid_ball1"/>
+    </grindingball>
+    <grindingball name="hybrid_ball2" durability="125000000" grinding="2.75" chance="3.0" power="0.75">
+        <item name="item:contenttweaker:hybrid_ball2"/>
+    </grindingball>
         
 
     <recipe name="Alloy: Dark Steel">

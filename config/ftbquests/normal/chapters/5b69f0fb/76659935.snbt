@@ -6,6 +6,7 @@
 	],
 	dependencies: [
 		"d500e16a",
+		"b7165e18",
 		"7ee0f2a3"
 	],
 	tasks: [{

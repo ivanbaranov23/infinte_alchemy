@@ -1,0 +1,14 @@
+{
+	x: 1.0d,
+	y: -7.0d,
+	dependencies: [
+		"a0cef8fe"
+	],
+	tasks: [{
+		uid: "3bbbcb30",
+		type: "item",
+		items: [{
+			item: "mysticalagriculture:grains_of_infinity_seeds"
+		}]
+	}]
+}

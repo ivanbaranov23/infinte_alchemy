@@ -11,5 +11,10 @@
 		items: [{
 			item: "modularmachinery:blockparallelcontroller 1 1"
 		}]
+	}],
+	rewards: [{
+		uid: "96420551",
+		type: "item",
+		item: "modularmachinery:blockparallelcontroller 1 1"
 	}]
 }

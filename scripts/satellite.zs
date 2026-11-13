@@ -108,7 +108,7 @@ function getColor(v as double){
     {
         var rec = RecipeBuilder.newBuilder("satellite_plating_base2", "explosion_compressor", 30);
 
-        rec.addEnergyPerTickInput(3000);
+        rec.addEnergyPerTickInput(300000);
 
         rec.addItemOutput(<contenttweaker:satellite_plating_base2>);
         rec.addItemOutput(<contenttweaker:explosion_device>);
@@ -146,21 +146,7 @@ function getColor(v as double){
 		<liquid:alien_polymer> * 1000, 40, 4096
 	);
 
-	scripts.content_machines.addAssemblerRecipe(
-		[<contenttweaker:satellite_chip>.withTag({data: "none"})], 
-		[
-			<contenttweaker:star_polymer>,
-			<contenttweaker:elf_mana_circuit> * 4,
-			<contenttweaker:neuronium_plate>,
-			<contenttweaker:nitinol_wire> * 4,
-			<contenttweaker:conductive_alloy_wire> * 16,
-			<contenttweaker:gambrosium_processor> * 4
-		],
-		<liquid:polyethylene> * 1000, 40, 4096
-	);
-    recipes.addShapeless("ia_sat_chip_reset", <contenttweaker:satellite_chip>.withTag({data: "none"}),
-        [<contenttweaker:satellite_chip>]
-    );
+	
 
     //satellite
 	scripts.content_machines.addAssemblerRecipe(
@@ -308,33 +294,33 @@ static chip_data as float[string][string] = {
     //name: [min_sat, weight, sat bonus, luck bonus]
     iron_asteroid: {
         minimum: 1, 
-        weight: 1000, 
+        weight: 3000, 
         min_tier: 0
     },
     copper_asteroid: {
         minimum: 5, 
-        weight: 1000, 
+        weight: 3000, 
         min_tier: 0
     },
     tin_asteroid: {
         minimum: 5, 
-        weight: 1000, 
+        weight: 3000, 
         min_tier: 0
     },
 
     nickel_asteroid: {
         minimum: 5, 
-        weight: 1000, 
+        weight: 3000, 
         min_tier: 0
     },
     aluminum_asteroid: {
         minimum: 5, 
-        weight: 1000, 
+        weight: 3000, 
         min_tier: 0
     },
     zinc_asteroid: {
         minimum: 5, 
-        weight: 1000, 
+        weight: 3000, 
         min_tier: 0
     },
 
@@ -461,6 +447,11 @@ static chip_data as float[string][string] = {
         minimum: 10000,
         weight: 50,
         min_tier: 2
+    },
+    large_gas_cloud: {
+        minimum: 100000, 
+        weight: 100, 
+        min_tier: 3
     }
 };
 static drone_mining as IItemStack[string] = {
@@ -716,6 +707,32 @@ addDroneBattleRecipe("alien_large_outpost", "alien_wreck", <contenttweaker:alien
         rec.build();
     }
 }
+{//phantasmagorial_star
+    {
+        var rec = RecipeBuilder.newBuilder("phantasmagorial_star", "satellite_launch_pad", 20 * 60);
+        rec.addEnergyPerTickInput(100 * 1000 * 1000);
+
+        rec.addItemInput(<contenttweaker:space_navigator>.withTag({target: "large_gas_cloud"}));
+        rec.addItemOutput(<contenttweaker:space_navigator>);
+
+        rec.addItemInput(<contenttweaker:drone>);
+        rec.addItemInput(<contenttweaker:hollow_star> * 3);
+        rec.addItemInput(<contenttweaker:vortexed_ingot> * 4);
+        rec.addItemInput(<moretcon:hydrogenrichredstonepowder> * 64);
+        rec.addItemInput(<botania:tinyplanetblock>);
+        rec.addItemInput(<contenttweaker:nuke2>);
+
+        rec.addItemOutput(<contenttweaker:drone>);
+        
+        rec.addFluidInput(<liquid:rocket_fuel> * 200000);
+        
+
+        rec.addItemOutput(<contenttweaker:phantasmagorial_star>);
+
+
+        rec.build();
+    }
+}
 
 
 {//adding computer
@@ -773,7 +790,7 @@ addDroneBattleRecipe("alien_large_outpost", "alien_wreck", <contenttweaker:alien
                 }
                 else{
                     newTag = {
-                        satellite_power: 10
+                        satellite_power: i
                     } as IData;
                 }
                 container.addItemOutput("computer2", comp.withTag(newTag));
@@ -1014,7 +1031,9 @@ mods.extendedcrafting.CombinationCrafting.addRecipe(
             <extendedcrafting:singularity_custom:58>,
             <extendedcrafting:singularity_custom:31>,
             <extendedcrafting:singularity_custom:61>,
-            <extendedcrafting:singularity_custom:36>
+            <extendedcrafting:singularity_custom:36>,
+            <extendedcrafting:singularity_custom:79>,
+            <extendedcrafting:singularity_custom:106>
     ]
 );
 mods.extendedcrafting.CombinationCrafting.addRecipe(
@@ -1025,6 +1044,8 @@ mods.extendedcrafting.CombinationCrafting.addRecipe(
             <extendedcrafting:singularity_custom:58>,
             <extendedcrafting:singularity_custom:31>,
             <extendedcrafting:singularity_custom:61>,
-            <extendedcrafting:singularity_custom:36>
+            <extendedcrafting:singularity_custom:36>,
+            <extendedcrafting:singularity_custom:79>,
+            <extendedcrafting:singularity_custom:106>
     ]
 );

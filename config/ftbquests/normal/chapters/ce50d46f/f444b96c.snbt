@@ -1,0 +1,20 @@
+{
+	x: 17.5d,
+	y: 1.0d,
+	dependencies: [
+		"1a1672d3",
+		"9fadd907"
+	],
+	tasks: [{
+		uid: "7bf71a9e",
+		type: "item",
+		items: [{
+			item: "avaritia:resource 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "ae375712",
+		type: "item",
+		item: "avaritia:block_resource 1 2"
+	}]
+}

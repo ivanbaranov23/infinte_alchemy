@@ -6,6 +6,7 @@ import mods.alchemistry.Util.createCompound;
 
 
 createElement(120, "vibranium", "Vbr", 0, 0, 0);
+createElement(121, "orichalcum", "Ori", 0, 0, 0);
 createElement(125, "woodium", "Wd", 0, 0, 0);
 createElement(250, "bouncium", "Bn", 0, 0, 0);
 createElement(500, "transendium", "Trs", 0, 0, 0);
@@ -327,6 +328,24 @@ createElement(1500, "galaxium", "Glx", 93, 42, 172);
         [
             ["antimony", 1],
             ["fluorine", 5]
+        ]
+    );
+    createCompound(517, "sodium_hydride", 122, 0, 12,
+        [
+            ["sodium", 1],
+            ["hydrogen", 1]
+        ]
+    );
+    createCompound(518, "carbon_monoxide", 2, 0, 2,
+        [
+            ["carbon", 1],
+            ["oxygen", 1]
+        ]
+    );
+    createCompound(519, "iridium_chloride", 182, 190, 162,
+        [
+            ["iridium", 1],
+            ["chlorine", 3]
         ]
     );
 }

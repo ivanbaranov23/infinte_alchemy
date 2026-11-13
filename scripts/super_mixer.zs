@@ -119,6 +119,37 @@ scripts.content_machines.addAssemblerRecipe(
 }
 
 
+{//red coal
+    var rec = RecipeBuilder.newBuilder("red_coal", "super_mixer", 10 * 1);
+
+    rec.addEnergyPerTickInput(256000);
+
+    rec.addItemInput(<moretcon:carbonpile> * 128);
+    rec.addInput(<alchemistry:ingot:33> * 8);
+    rec.addItemInput(<projectred-core:resource_item:200> * 4);
+    rec.addFluidInput(<liquid:hot_redstone> * 1000);
+    rec.addGridPowerInput(100);
+
+    
+    rec.addOutput(<extrautils2:ingredients:4> * 256);
+
+    rec.build();
+}
+
+{//methane
+    var rec = RecipeBuilder.newBuilder("methane", "super_mixer", 10 * 1);
+
+    rec.addEnergyPerTickInput(256000);
+
+    rec.addItemInput(<contenttweaker:reagent_pollution>);
+    rec.addInput(<extendedcrafting:singularity_custom:113>);
+
+    
+    rec.addOutput(<liquid:methane> * 20000);
+
+    rec.build();
+}
+
 
 {var rec = RecipeBuilder.newBuilder("flower_plasma", "super_mixer", 20 * 1);
 
@@ -223,3 +254,27 @@ mods.enderio.AlloySmelter.addRecipe(<contenttweaker:sarahanium_compressed>,
         <mekanism:compressedobsidian> * 16
     ], 5 * 1000 * 1000
 );
+
+{//phantasm
+    var rec = RecipeBuilder.newBuilder("phantasm", "super_mixer", 20 * 1);
+
+    rec.addEnergyPerTickInput(256 * 100 * 1000);
+
+    rec.addOutputs(
+        <liquid:phantasm> * 100,
+        <contenttweaker:gargeruby> * 4
+    );
+    rec.addItemInputs(
+        <contenttweaker:phantasmagorial_dust>,
+        <contenttweaker:inverse_gargeruby> * 4
+
+    );
+    rec.addInput(<liquid:methane> * 100000);
+    
+    rec.addWillInput(
+        "STEADFAST", 50
+    );
+    
+
+    rec.build();
+}

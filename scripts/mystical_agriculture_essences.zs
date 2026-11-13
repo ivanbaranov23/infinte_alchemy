@@ -350,7 +350,10 @@ function addEssenceRec_plus(essence as IItemStack, outp as IItemStack, add_matte
     //silicon
     infuser.addRecipe("FUNGI", 10, <mysticalagriculture:silicon_essence>, <appliedenergistics2:material:5> * 4);
     addEssenceRec_plus(<mysticalagriculture:silicon_essence>, <atum:khnumite> * 8, <deepmoblearning:living_matter_atum>);
-    
+    //sulfur
+    infuser.addRecipe("FUNGI", 5, <mysticalagriculture:sulfur_essence>, <thermalfoundation:material:771> * 4);
+    //grains of inf
+    infuser.addRecipe("FUNGI", 5, <mysticalagriculture:grains_of_infinity_essence>, <enderio:item_material:20> * 4);
 }
 {//3
 

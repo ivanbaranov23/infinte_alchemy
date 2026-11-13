@@ -2180,8 +2180,9 @@ extrautils2:ironwood_sapling:0, Ferrous-Juniper Sapling
 extrautils2:ironwood_sapling:1, Dead Ferrous-Juniper Sapling
 extrautils2:ironwood_planks:0, Ferrous-Juniper Planks
 extrautils2:ironwood_planks:1, Raw Ferrous-Juniper Planks
+ddb:infinite_alchemy_vibranium_brace, Vibranium Brace
 ddb:infinite_alchemy_test_slab, Compact Distillation Bar
-ddb:infinite_alchemy_osram_pipe_pane, tile.infinite_alchemy_osram_pipe_pane.name
+ddb:infinite_alchemy_osram_pipe_pane, Osram Pipe Piece
 enderstorage:ender_storage:0, Ender Chest
 enderstorage:ender_storage:1, Ender Tank
 enderstorage:ender_pouch, Ender Pouch
@@ -3506,8 +3507,9 @@ thermaldynamics:cover:0, Ferrous-Juniper Sapling Cover
 thermaldynamics:cover:0, Dead Ferrous-Juniper Sapling Cover
 thermaldynamics:cover:0, Ferrous-Juniper Planks Cover
 thermaldynamics:cover:0, Raw Ferrous-Juniper Planks Cover
+thermaldynamics:cover:0, Vibranium Brace Cover
 thermaldynamics:cover:0, Compact Distillation Bar Cover
-thermaldynamics:cover:0, tile.infinite_alchemy_osram_pipe_pane.name Cover
+thermaldynamics:cover:0, Osram Pipe Piece Cover
 thermaldynamics:cover:0, Block of Chamelium Cover
 thermaldynamics:cover:0, End Stone Cover
 thermaldynamics:cover:0, Basalt Fluid Cover
@@ -7272,6 +7274,7 @@ alchemistry:element:116, Livermorium
 alchemistry:element:117, Tennessine
 alchemistry:element:118, Oganesson
 alchemistry:element:120, Vibranium
+alchemistry:element:121, Orichalcum
 alchemistry:element:125, Woodium
 alchemistry:element:1500, Galaxium
 alchemistry:element:500, Transendium
@@ -7287,8 +7290,11 @@ alchemistry:compound:515, Gold Fluoride
 alchemistry:compound:4, Magnesium Oxide
 alchemistry:compound:516, Antimony Pentafluoride
 alchemistry:compound:5, Potassium Chloride
+alchemistry:compound:517, Sodium Hydride
 alchemistry:compound:6, Sodium Chloride
+alchemistry:compound:518, Carbon Monoxide
 alchemistry:compound:7, Water
+alchemistry:compound:519, Iridium Chloride
 alchemistry:compound:8, Kaolinite
 alchemistry:compound:9, Protein
 alchemistry:compound:10, Iron Oxide
@@ -9254,47 +9260,47 @@ tconstruct:slime_vine_purple_end:0, Purple Slimy Vine
 tconstruct:slime_vine_purple_mid:0, Purple Slimy Vine
 tconstruct:slime_vine_purple:0, Purple Slimy Vine
 tconstruct:pattern:0, Blank Pattern
-tconstruct:pattern:0, Wide Guard Pattern
 tconstruct:pattern:0, Bowstring Pattern
-tconstruct:pattern:0, Broad Axe Head Pattern
-tconstruct:pattern:0, Sword Blade Pattern
-tconstruct:pattern:0, Chisel Head Pattern
-tconstruct:pattern:0, Cross Guard Pattern
-tconstruct:pattern:0, Knife Blade Pattern
-tconstruct:pattern:0, Shovel Head Pattern
 tconstruct:pattern:0, Bowlimb Pattern
-tconstruct:pattern:0, Excavator Head Pattern
-tconstruct:pattern:0, Small Plate Pattern
-tconstruct:pattern:0, Sledge Hammer Head Pattern
-tconstruct:pattern:0, Hand Guard Pattern
 tconstruct:pattern:0, Arrow Shaft Pattern
-tconstruct:pattern:0, Dart Tip Pattern
-tconstruct:pattern:0, Scythe Head Pattern
-tconstruct:pattern:0, Body Pattern
-tconstruct:pattern:0, Arcane Focus Pattern
+tconstruct:pattern:0, Chisel Head Pattern
+tconstruct:pattern:0, Sledge Hammer Head Pattern
+tconstruct:pattern:0, Small Plate Pattern
+tconstruct:pattern:0, Axe Head Pattern
+tconstruct:pattern:0, Hand Guard Pattern
 tconstruct:pattern:0, Tube Pattern
-tconstruct:pattern:0, Fletching Pattern
-tconstruct:pattern:0, Large Plate Pattern
-tconstruct:pattern:0, Battery Cell Pattern
-tconstruct:pattern:0, Kama Head Pattern
-tconstruct:pattern:0, Large Sword Blade Pattern
+tconstruct:pattern:0, Shovel Head Pattern
+tconstruct:pattern:0, Binding Pattern
 tconstruct:pattern:0, Tough Binding Pattern
+tconstruct:pattern:0, Mouthpiece Pattern
+tconstruct:pattern:0, Sword Blade Pattern
+tconstruct:pattern:0, Tough Tool Rod Pattern
+tconstruct:pattern:0, Excavator Head Pattern
+tconstruct:pattern:0, Large Sword Blade Pattern
+tconstruct:pattern:0, Hammer Head Pattern
+tconstruct:pattern:0, Axle Pattern
+tconstruct:pattern:0, Pickaxe Head Pattern
 tconstruct:pattern:0, Tool Rod Pattern
+tconstruct:pattern:0, Knife Blade Pattern
 tconstruct:pattern:0, Sharpening Kit Pattern
-tconstruct:pattern:0, Pan Pattern
+tconstruct:pattern:0, Pipe Piece Pattern
+tconstruct:pattern:0, Sign Plate Pattern
+tconstruct:pattern:0, Kama Head Pattern
+tconstruct:pattern:0, Large Plate Pattern
+tconstruct:pattern:0, Scythe Head Pattern
+tconstruct:pattern:0, Dart Tip Pattern
+tconstruct:pattern:0, Fletching Pattern
+tconstruct:pattern:0, Arcane Focus Pattern
+tconstruct:pattern:0, Wide Guard Pattern
 tconstruct:pattern:0, Laser Medium Pattern
 tconstruct:pattern:0, Shard Pattern
-tconstruct:pattern:0, Axle Pattern
-tconstruct:pattern:0, Pipe Piece Pattern
-tconstruct:pattern:0, Mouthpiece Pattern
-tconstruct:pattern:0, Arrow Head Pattern
-tconstruct:pattern:0, Sign Plate Pattern
-tconstruct:pattern:0, Binding Pattern
-tconstruct:pattern:0, Axe Head Pattern
-tconstruct:pattern:0, Pickaxe Head Pattern
-tconstruct:pattern:0, Hammer Head Pattern
-tconstruct:pattern:0, Tough Tool Rod Pattern
+tconstruct:pattern:0, Cross Guard Pattern
+tconstruct:pattern:0, Pan Pattern
+tconstruct:pattern:0, Body Pattern
+tconstruct:pattern:0, Broad Axe Head Pattern
 tconstruct:pattern:0, Cord Pattern
+tconstruct:pattern:0, Battery Cell Pattern
+tconstruct:pattern:0, Arrow Head Pattern
 tconstruct:shard:0, Dark Shard
 tconstruct:shard:0, Shard of the End
 tconstruct:shard:0, Fake-Iron Shard
@@ -16587,92 +16593,92 @@ tconstruct:seared_stairs_road:0, Seared Road Stairs
 tconstruct:seared_stairs_tile:0, Seared Tile Stairs
 tconstruct:seared_stairs_creeper:0, Seared Creeperface Stairs
 tconstruct:cast:0, Blank Cast
-tconstruct:cast:0, Wide Guard Cast
 tconstruct:cast:0, Bowstring Cast
-tconstruct:cast:0, Broad Axe Head Cast
-tconstruct:cast:0, Sword Blade Cast
-tconstruct:cast:0, Chisel Head Cast
-tconstruct:cast:0, Cross Guard Cast
-tconstruct:cast:0, Knife Blade Cast
-tconstruct:cast:0, Shovel Head Cast
 tconstruct:cast:0, Bowlimb Cast
-tconstruct:cast:0, Excavator Head Cast
-tconstruct:cast:0, Small Plate Cast
-tconstruct:cast:0, Sledge Hammer Head Cast
-tconstruct:cast:0, Hand Guard Cast
 tconstruct:cast:0, Arrow Shaft Cast
-tconstruct:cast:0, Dart Tip Cast
-tconstruct:cast:0, Scythe Head Cast
-tconstruct:cast:0, Body Cast
-tconstruct:cast:0, Arcane Focus Cast
+tconstruct:cast:0, Chisel Head Cast
+tconstruct:cast:0, Sledge Hammer Head Cast
+tconstruct:cast:0, Small Plate Cast
+tconstruct:cast:0, Axe Head Cast
+tconstruct:cast:0, Hand Guard Cast
 tconstruct:cast:0, Tube Cast
-tconstruct:cast:0, Large Plate Cast
-tconstruct:cast:0, Battery Cell Cast
-tconstruct:cast:0, Kama Head Cast
-tconstruct:cast:0, Large Sword Blade Cast
+tconstruct:cast:0, Shovel Head Cast
+tconstruct:cast:0, Binding Cast
 tconstruct:cast:0, Tough Binding Cast
+tconstruct:cast:0, Mouthpiece Cast
+tconstruct:cast:0, Sword Blade Cast
+tconstruct:cast:0, Tough Tool Rod Cast
+tconstruct:cast:0, Excavator Head Cast
+tconstruct:cast:0, Large Sword Blade Cast
+tconstruct:cast:0, Hammer Head Cast
+tconstruct:cast:0, Axle Cast
+tconstruct:cast:0, Pickaxe Head Cast
 tconstruct:cast:0, Tool Rod Cast
+tconstruct:cast:0, Knife Blade Cast
 tconstruct:cast:0, Sharpening Kit Cast
-tconstruct:cast:0, Pan Cast
+tconstruct:cast:0, Pipe Piece Cast
+tconstruct:cast:0, Sign Plate Cast
+tconstruct:cast:0, Kama Head Cast
+tconstruct:cast:0, Large Plate Cast
+tconstruct:cast:0, Scythe Head Cast
+tconstruct:cast:0, Dart Tip Cast
+tconstruct:cast:0, Arcane Focus Cast
+tconstruct:cast:0, Wide Guard Cast
 tconstruct:cast:0, Laser Medium Cast
 tconstruct:cast:0, Shard Cast
-tconstruct:cast:0, Axle Cast
-tconstruct:cast:0, Pipe Piece Cast
-tconstruct:cast:0, Mouthpiece Cast
-tconstruct:cast:0, Arrow Head Cast
-tconstruct:cast:0, Sign Plate Cast
-tconstruct:cast:0, Binding Cast
-tconstruct:cast:0, Axe Head Cast
-tconstruct:cast:0, Pickaxe Head Cast
-tconstruct:cast:0, Hammer Head Cast
-tconstruct:cast:0, Tough Tool Rod Cast
+tconstruct:cast:0, Cross Guard Cast
+tconstruct:cast:0, Pan Cast
+tconstruct:cast:0, Body Cast
+tconstruct:cast:0, Broad Axe Head Cast
 tconstruct:cast:0, Cord Cast
+tconstruct:cast:0, Battery Cell Cast
+tconstruct:cast:0, Arrow Head Cast
 tconstruct:cast_custom:0, Ingot Cast
 tconstruct:cast_custom:1, Nugget Cast
 tconstruct:cast_custom:2, Gem Cast
 tconstruct:cast_custom:3, Plate Cast
 tconstruct:cast_custom:4, Gear Cast
 tconstruct:clay_cast:0, item.tconstruct.clay_cast.blank
-tconstruct:clay_cast:0, Wide Guard Clay Cast
 tconstruct:clay_cast:0, Bowstring Clay Cast
-tconstruct:clay_cast:0, Broad Axe Head Clay Cast
-tconstruct:clay_cast:0, Sword Blade Clay Cast
-tconstruct:clay_cast:0, Chisel Head Clay Cast
-tconstruct:clay_cast:0, Cross Guard Clay Cast
-tconstruct:clay_cast:0, Knife Blade Clay Cast
-tconstruct:clay_cast:0, Shovel Head Clay Cast
 tconstruct:clay_cast:0, Bowlimb Clay Cast
-tconstruct:clay_cast:0, Excavator Head Clay Cast
-tconstruct:clay_cast:0, Small Plate Clay Cast
-tconstruct:clay_cast:0, Sledge Hammer Head Clay Cast
-tconstruct:clay_cast:0, Hand Guard Clay Cast
 tconstruct:clay_cast:0, Arrow Shaft Clay Cast
-tconstruct:clay_cast:0, Dart Tip Clay Cast
-tconstruct:clay_cast:0, Scythe Head Clay Cast
-tconstruct:clay_cast:0, Body Clay Cast
-tconstruct:clay_cast:0, Arcane Focus Clay Cast
+tconstruct:clay_cast:0, Chisel Head Clay Cast
+tconstruct:clay_cast:0, Sledge Hammer Head Clay Cast
+tconstruct:clay_cast:0, Small Plate Clay Cast
+tconstruct:clay_cast:0, Axe Head Clay Cast
+tconstruct:clay_cast:0, Hand Guard Clay Cast
 tconstruct:clay_cast:0, Tube Clay Cast
-tconstruct:clay_cast:0, Large Plate Clay Cast
-tconstruct:clay_cast:0, Battery Cell Clay Cast
-tconstruct:clay_cast:0, Kama Head Clay Cast
-tconstruct:clay_cast:0, Large Sword Blade Clay Cast
+tconstruct:clay_cast:0, Shovel Head Clay Cast
+tconstruct:clay_cast:0, Binding Clay Cast
 tconstruct:clay_cast:0, Tough Binding Clay Cast
+tconstruct:clay_cast:0, Mouthpiece Clay Cast
+tconstruct:clay_cast:0, Sword Blade Clay Cast
+tconstruct:clay_cast:0, Tough Tool Rod Clay Cast
+tconstruct:clay_cast:0, Excavator Head Clay Cast
+tconstruct:clay_cast:0, Large Sword Blade Clay Cast
+tconstruct:clay_cast:0, Hammer Head Clay Cast
+tconstruct:clay_cast:0, Axle Clay Cast
+tconstruct:clay_cast:0, Pickaxe Head Clay Cast
 tconstruct:clay_cast:0, Tool Rod Clay Cast
+tconstruct:clay_cast:0, Knife Blade Clay Cast
 tconstruct:clay_cast:0, Sharpening Kit Clay Cast
-tconstruct:clay_cast:0, Pan Clay Cast
+tconstruct:clay_cast:0, Pipe Piece Clay Cast
+tconstruct:clay_cast:0, Sign Plate Clay Cast
+tconstruct:clay_cast:0, Kama Head Clay Cast
+tconstruct:clay_cast:0, Large Plate Clay Cast
+tconstruct:clay_cast:0, Scythe Head Clay Cast
+tconstruct:clay_cast:0, Dart Tip Clay Cast
+tconstruct:clay_cast:0, Arcane Focus Clay Cast
+tconstruct:clay_cast:0, Wide Guard Clay Cast
 tconstruct:clay_cast:0, Laser Medium Clay Cast
 tconstruct:clay_cast:0, Shard Clay Cast
-tconstruct:clay_cast:0, Axle Clay Cast
-tconstruct:clay_cast:0, Pipe Piece Clay Cast
-tconstruct:clay_cast:0, Mouthpiece Clay Cast
-tconstruct:clay_cast:0, Arrow Head Clay Cast
-tconstruct:clay_cast:0, Sign Plate Clay Cast
-tconstruct:clay_cast:0, Binding Clay Cast
-tconstruct:clay_cast:0, Axe Head Clay Cast
-tconstruct:clay_cast:0, Pickaxe Head Clay Cast
-tconstruct:clay_cast:0, Hammer Head Clay Cast
-tconstruct:clay_cast:0, Tough Tool Rod Clay Cast
+tconstruct:clay_cast:0, Cross Guard Clay Cast
+tconstruct:clay_cast:0, Pan Clay Cast
+tconstruct:clay_cast:0, Body Clay Cast
+tconstruct:clay_cast:0, Broad Axe Head Clay Cast
 tconstruct:clay_cast:0, Cord Clay Cast
+tconstruct:clay_cast:0, Battery Cell Clay Cast
+tconstruct:clay_cast:0, Arrow Head Clay Cast
 tconstruct:stone_torch:0, Stone Torch
 tconstruct:stone_ladder:0, Stone Ladder
 tconstruct:punji:0, Punji Sticks
@@ -20053,9 +20059,6 @@ appliedenergistics2:facade:0, Cable Facade - Palm Wood
 appliedenergistics2:facade:0, Cable Facade - Deadwood Log
 appliedenergistics2:facade:0, Cable Facade - Palm Leaves
 appliedenergistics2:facade:0, Cable Facade - Deadwood Leaves
-appliedenergistics2:facade:0, Cable Facade - Spruce Bookshelf
-appliedenergistics2:facade:0, Cable Facade - Lit Redstone Lamp
-appliedenergistics2:facade:0, Cable Facade - Blaze Lantern
 appliedenergistics2:facade:0, Cable Facade - Polished Sandstone
 appliedenergistics2:facade:0, Cable Facade - Polished Stone
 appliedenergistics2:facade:0, Cable Facade - White Stained Planks
@@ -20104,6 +20107,9 @@ appliedenergistics2:facade:0, Cable Facade - Glowshroom
 appliedenergistics2:facade:0, Cable Facade - Sugar Block
 appliedenergistics2:facade:0, Cable Facade - Red Slime Block
 appliedenergistics2:facade:0, Cable Facade - Gravisand
+appliedenergistics2:facade:0, Cable Facade - Spruce Bookshelf
+appliedenergistics2:facade:0, Cable Facade - Lit Redstone Lamp
+appliedenergistics2:facade:0, Cable Facade - Blaze Lantern
 appliedenergistics2:facade:0, Cable Facade - Blood Bronze Block
 appliedenergistics2:facade:0, Cable Facade - Rock of Nilfheim
 appliedenergistics2:facade:0, Cable Facade - Rock of Muspelheim
@@ -20605,7 +20611,6 @@ appliedenergistics2:facade:0, Cable Facade - §5Block of Insanium
 appliedenergistics2:facade:0, Cable Facade - §5Block of Insanium Coal
 appliedenergistics2:facade:0, Cable Facade - Nether Star Crux
 appliedenergistics2:facade:0, Cable Facade - Dragon Egg Crux
-appliedenergistics2:facade:0, Cable Facade - Awakened Draconium Crux
 appliedenergistics2:facade:0, Cable Facade - Neutronium Crux
 appliedenergistics2:facade:0, Cable Facade - Topiary Grass
 appliedenergistics2:facade:0, Cable Facade - Bluegrass
@@ -20999,7 +21004,6 @@ appliedenergistics2:facade:0, Cable Facade - Redwood Bookshelf
 appliedenergistics2:facade:0, Cable Facade - Redwood Leaves
 appliedenergistics2:facade:0, Cable Facade - Redwood Log
 appliedenergistics2:facade:0, Cable Facade - Redwood Planks
-appliedenergistics2:facade:0, Cable Facade - Rocky Grass
 appliedenergistics2:facade:0, Cable Facade - Rocky Grass
 appliedenergistics2:facade:0, Cable Facade - Rocky Stone
 appliedenergistics2:facade:0, Cable Facade - Rowan Wood
@@ -21582,7 +21586,7 @@ appliedenergistics2:facade:0, Cable Facade - Ancient Block
 appliedenergistics2:facade:0, Cable Facade - Golden Sand
 appliedenergistics2:facade:0, Cable Facade - Argyrodite Ore
 appliedenergistics2:facade:0, Cable Facade - Galena Ore
-appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.osmium_sand.name
+appliedenergistics2:facade:0, Cable Facade - Osmium Sand
 appliedenergistics2:facade:0, Cable Facade - Block of NiAl
 appliedenergistics2:facade:0, Cable Facade - Block of Erosion Resistant Alloy
 appliedenergistics2:facade:0, Cable Facade - Block of Duraluminum
@@ -21687,12 +21691,13 @@ appliedenergistics2:facade:0, Cable Facade - Radioactive Ice
 appliedenergistics2:facade:0, Cable Facade - Block of Radioactive Ice Crystal
 appliedenergistics2:facade:0, Cable Facade - Kikeridan Ore
 appliedenergistics2:facade:0, Cable Facade - Block of Kikeridan
+appliedenergistics2:facade:0, Cable Facade - §4§rBlock of §4Kasarai§r
 appliedenergistics2:facade:0, Cable Facade - Xenotime Ore
 appliedenergistics2:facade:0, Cable Facade - Block of Dark Onyx
 appliedenergistics2:facade:0, Cable Facade - Bismuth Ore
 appliedenergistics2:facade:0, Cable Facade - Block of Bismuth
 appliedenergistics2:facade:0, Cable Facade - Block of Polonium
-appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.beryllium_ore.name
+appliedenergistics2:facade:0, Cable Facade - Beryllium Ore
 appliedenergistics2:facade:0, Cable Facade - Block of Beryllium
 appliedenergistics2:facade:0, Cable Facade - Tantalum Ore
 appliedenergistics2:facade:0, Cable Facade - Tantalum Niobium Ore
@@ -21708,7 +21713,7 @@ appliedenergistics2:facade:0, Cable Facade - Block of Selenium
 appliedenergistics2:facade:0, Cable Facade - Rhodium Ore
 appliedenergistics2:facade:0, Cable Facade - Block of Rhodium
 appliedenergistics2:facade:0, Cable Facade - Rhodplumsite Ore
-appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.rh_v_block.name
+appliedenergistics2:facade:0, Cable Facade - Rhodium Plated Vanadium Block
 appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.rh_v_eu_block.name
 appliedenergistics2:facade:0, Cable Facade - Block of Tellurium
 appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.tellurium_ore.name
@@ -21811,8 +21816,8 @@ appliedenergistics2:facade:0, Cable Facade - Vitrium Terrasteel Ore
 appliedenergistics2:facade:0, Cable Facade - Void Infused Waste
 appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.computer.name
 appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.particle1.name
-appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.bastnasite_ore.name
-appliedenergistics2:facade:0, Cable Facade - tile.contenttweaker.bastnasite_block.name
+appliedenergistics2:facade:0, Cable Facade - Bastnasite Ore
+appliedenergistics2:facade:0, Cable Facade - Block of Bastnasite
 appliedenergistics2:facade:0, Cable Facade - Fautly Alien Gearbox
 appliedenergistics2:facade:0, Cable Facade - Alien Sheetmetal
 appliedenergistics2:facade:0, Cable Facade - High Throughput Mana Pipe
@@ -23787,105 +23792,6 @@ atum:fish_jeweled, Jeweled Fish
 atum:fish_skeletal, Skeletal Fish
 atum:crunchy_scarab, Crunchy Scarab
 atum:crunchy_golden_scarab, Crunchy Golden Scarab
-quark:spruce_trapdoor, tile.spruce_trapdoor.name
-quark:birch_trapdoor, tile.birch_trapdoor.name
-quark:jungle_trapdoor, tile.jungle_trapdoor.name
-quark:acacia_trapdoor, tile.acacia_trapdoor.name
-quark:dark_oak_trapdoor, tile.dark_oak_trapdoor.name
-quark:paper_wall, tile.paper_wall.name
-quark:paper_wall_big, tile.paper_wall_big.name
-quark:paper_wall_sakura, tile.paper_wall_sakura.name
-quark:iron_ladder, tile.iron_ladder.name
-quark:paper_lantern:0, Paper Lamp
-quark:paper_lantern:1, Decorated Paper Lamp
-quark:colored_flowerpot_white, tile.colored_flowerpot_white.name
-quark:colored_flowerpot_orange, tile.colored_flowerpot_orange.name
-quark:colored_flowerpot_magenta, tile.colored_flowerpot_magenta.name
-quark:colored_flowerpot_light_blue, tile.colored_flowerpot_light_blue.name
-quark:colored_flowerpot_yellow, tile.colored_flowerpot_yellow.name
-quark:colored_flowerpot_lime, tile.colored_flowerpot_lime.name
-quark:colored_flowerpot_pink, tile.colored_flowerpot_pink.name
-quark:colored_flowerpot_gray, tile.colored_flowerpot_gray.name
-quark:colored_flowerpot_silver, tile.colored_flowerpot_silver.name
-quark:colored_flowerpot_cyan, tile.colored_flowerpot_cyan.name
-quark:colored_flowerpot_purple, tile.colored_flowerpot_purple.name
-quark:colored_flowerpot_blue, tile.colored_flowerpot_blue.name
-quark:colored_flowerpot_brown, tile.colored_flowerpot_brown.name
-quark:colored_flowerpot_green, tile.colored_flowerpot_green.name
-quark:colored_flowerpot_red, tile.colored_flowerpot_red.name
-quark:colored_flowerpot_black, tile.colored_flowerpot_black.name
-quark:custom_bookshelf:0, Spruce Bookshelf
-quark:custom_bookshelf:1, Birch Bookshelf
-quark:custom_bookshelf:2, Jungle Bookshelf
-quark:custom_bookshelf:3, Acacia Bookshelf
-quark:custom_bookshelf:4, Dark Oak Bookshelf
-quark:colored_item_frame:0, White Item Frame
-quark:colored_item_frame:1, Orange Item Frame
-quark:colored_item_frame:2, Magenta Item Frame
-quark:colored_item_frame:3, Light Blue Item Frame
-quark:colored_item_frame:4, Yellow Item Frame
-quark:colored_item_frame:5, Lime Item Frame
-quark:colored_item_frame:6, Pink Item Frame
-quark:colored_item_frame:7, Gray Item Frame
-quark:colored_item_frame:8, Light Gray Item Frame
-quark:colored_item_frame:9, Cyan Item Frame
-quark:colored_item_frame:10, Purple Item Frame
-quark:colored_item_frame:11, Blue Item Frame
-quark:colored_item_frame:12, Brown Item Frame
-quark:colored_item_frame:13, Green Item Frame
-quark:colored_item_frame:14, Red Item Frame
-quark:colored_item_frame:15, Black Item Frame
-quark:lit_lamp, tile.lit_lamp.name
-quark:custom_chest:0, Spruce Chest
-quark:custom_chest:1, Birch Chest
-quark:custom_chest:2, Jungle Chest
-quark:custom_chest:3, Acacia Chest
-quark:custom_chest:4, Dark Oak Chest
-quark:custom_chest_trap:0, Spruce Trapped Chest
-quark:custom_chest_trap:1, Birch Trapped Chest
-quark:custom_chest_trap:2, Jungle Trapped Chest
-quark:custom_chest_trap:3, Acacia Trapped Chest
-quark:custom_chest_trap:4, Dark Oak Trapped Chest
-quark:candle:0, White Candle
-quark:candle:1, Orange Candle
-quark:candle:2, Magenta Candle
-quark:candle:3, Light Blue Candle
-quark:candle:4, Yellow Candle
-quark:candle:5, Lime Candle
-quark:candle:6, Pink Candle
-quark:candle:7, Gray Candle
-quark:candle:8, Light Gray Candle
-quark:candle:9, Cyan Candle
-quark:candle:10, Purple Candle
-quark:candle:11, Blue Candle
-quark:candle:12, Brown Candle
-quark:candle:13, Green Candle
-quark:candle:14, Red Candle
-quark:candle:15, Black Candle
-quark:tallow, item.tallow.name
-quark:rope, tile.rope.name
-quark:blaze_lantern, tile.blaze_lantern.name
-quark:nether_brick_fence_gate, tile.nether_brick_fence_gate.name
-quark:leaf_carpet:0, Oak Leaf Carpet
-quark:leaf_carpet:1, Spruce Leaf Carpet
-quark:leaf_carpet:2, Birch Leaf Carpet
-quark:leaf_carpet:3, Jungle Leaf Carpet
-quark:leaf_carpet:4, Acacia Leaf Carpet
-quark:leaf_carpet:5, Dark Oak Leaf Carpet
-quark:leaf_carpet:6, Swamp Oak Leaf Carpet
-quark:leaf_carpet:7, Blossoming Leaf Carpet
-quark:spruce_pressure_plate, tile.spruce_pressure_plate.name
-quark:birch_pressure_plate, tile.birch_pressure_plate.name
-quark:jungle_pressure_plate, tile.jungle_pressure_plate.name
-quark:acacia_pressure_plate, tile.acacia_pressure_plate.name
-quark:dark_oak_pressure_plate, tile.dark_oak_pressure_plate.name
-quark:spruce_button, tile.spruce_button.name
-quark:birch_button, tile.birch_button.name
-quark:jungle_button, tile.jungle_button.name
-quark:acacia_button, tile.acacia_button.name
-quark:dark_oak_button, tile.dark_oak_button.name
-quark:grate, tile.grate.name
-quark:glass_item_frame, item.glass_item_frame.name
 quark:sandstone_new:0, Polished Sandstone
 quark:sandstone_new:1, Sandstone Bricks
 quark:sandstone_new:2, Polished Red Sandstone
@@ -24347,7 +24253,6 @@ quark:glowshroom, tile.glowshroom.name
 quark:glowshroom_block, tile.glowshroom_block.name
 quark:soul_bead, item.soul_bead.name
 quark:smoker, Smoker
-quark:witch_hat, item.witch_hat.name
 quark:chute, tile.chute.name
 quark:sugar_block, tile.sugar_block.name
 quark:redstone_randomizer, tile.redstone_randomizer.name
@@ -24364,6 +24269,106 @@ quark:redstone_inductor, tile.redstone_inductor.name
 quark:obsidian_pressure_plate, tile.obsidian_pressure_plate.name
 quark:rain_detector, tile.rain_detector.name
 quark:chain, item.chain.name
+quark:witch_hat, item.witch_hat.name
+quark:spruce_trapdoor, tile.spruce_trapdoor.name
+quark:birch_trapdoor, tile.birch_trapdoor.name
+quark:jungle_trapdoor, tile.jungle_trapdoor.name
+quark:acacia_trapdoor, tile.acacia_trapdoor.name
+quark:dark_oak_trapdoor, tile.dark_oak_trapdoor.name
+quark:paper_wall, tile.paper_wall.name
+quark:paper_wall_big, tile.paper_wall_big.name
+quark:paper_wall_sakura, tile.paper_wall_sakura.name
+quark:iron_ladder, tile.iron_ladder.name
+quark:paper_lantern:0, Paper Lamp
+quark:paper_lantern:1, Decorated Paper Lamp
+quark:colored_flowerpot_white, tile.colored_flowerpot_white.name
+quark:colored_flowerpot_orange, tile.colored_flowerpot_orange.name
+quark:colored_flowerpot_magenta, tile.colored_flowerpot_magenta.name
+quark:colored_flowerpot_light_blue, tile.colored_flowerpot_light_blue.name
+quark:colored_flowerpot_yellow, tile.colored_flowerpot_yellow.name
+quark:colored_flowerpot_lime, tile.colored_flowerpot_lime.name
+quark:colored_flowerpot_pink, tile.colored_flowerpot_pink.name
+quark:colored_flowerpot_gray, tile.colored_flowerpot_gray.name
+quark:colored_flowerpot_silver, tile.colored_flowerpot_silver.name
+quark:colored_flowerpot_cyan, tile.colored_flowerpot_cyan.name
+quark:colored_flowerpot_purple, tile.colored_flowerpot_purple.name
+quark:colored_flowerpot_blue, tile.colored_flowerpot_blue.name
+quark:colored_flowerpot_brown, tile.colored_flowerpot_brown.name
+quark:colored_flowerpot_green, tile.colored_flowerpot_green.name
+quark:colored_flowerpot_red, tile.colored_flowerpot_red.name
+quark:colored_flowerpot_black, tile.colored_flowerpot_black.name
+quark:custom_bookshelf:0, Spruce Bookshelf
+quark:custom_bookshelf:1, Birch Bookshelf
+quark:custom_bookshelf:2, Jungle Bookshelf
+quark:custom_bookshelf:3, Acacia Bookshelf
+quark:custom_bookshelf:4, Dark Oak Bookshelf
+quark:colored_item_frame:0, White Item Frame
+quark:colored_item_frame:1, Orange Item Frame
+quark:colored_item_frame:2, Magenta Item Frame
+quark:colored_item_frame:3, Light Blue Item Frame
+quark:colored_item_frame:4, Yellow Item Frame
+quark:colored_item_frame:5, Lime Item Frame
+quark:colored_item_frame:6, Pink Item Frame
+quark:colored_item_frame:7, Gray Item Frame
+quark:colored_item_frame:8, Light Gray Item Frame
+quark:colored_item_frame:9, Cyan Item Frame
+quark:colored_item_frame:10, Purple Item Frame
+quark:colored_item_frame:11, Blue Item Frame
+quark:colored_item_frame:12, Brown Item Frame
+quark:colored_item_frame:13, Green Item Frame
+quark:colored_item_frame:14, Red Item Frame
+quark:colored_item_frame:15, Black Item Frame
+quark:lit_lamp, tile.lit_lamp.name
+quark:custom_chest:0, Spruce Chest
+quark:custom_chest:1, Birch Chest
+quark:custom_chest:2, Jungle Chest
+quark:custom_chest:3, Acacia Chest
+quark:custom_chest:4, Dark Oak Chest
+quark:custom_chest_trap:0, Spruce Trapped Chest
+quark:custom_chest_trap:1, Birch Trapped Chest
+quark:custom_chest_trap:2, Jungle Trapped Chest
+quark:custom_chest_trap:3, Acacia Trapped Chest
+quark:custom_chest_trap:4, Dark Oak Trapped Chest
+quark:candle:0, White Candle
+quark:candle:1, Orange Candle
+quark:candle:2, Magenta Candle
+quark:candle:3, Light Blue Candle
+quark:candle:4, Yellow Candle
+quark:candle:5, Lime Candle
+quark:candle:6, Pink Candle
+quark:candle:7, Gray Candle
+quark:candle:8, Light Gray Candle
+quark:candle:9, Cyan Candle
+quark:candle:10, Purple Candle
+quark:candle:11, Blue Candle
+quark:candle:12, Brown Candle
+quark:candle:13, Green Candle
+quark:candle:14, Red Candle
+quark:candle:15, Black Candle
+quark:tallow, item.tallow.name
+quark:rope, tile.rope.name
+quark:blaze_lantern, tile.blaze_lantern.name
+quark:nether_brick_fence_gate, tile.nether_brick_fence_gate.name
+quark:leaf_carpet:0, Oak Leaf Carpet
+quark:leaf_carpet:1, Spruce Leaf Carpet
+quark:leaf_carpet:2, Birch Leaf Carpet
+quark:leaf_carpet:3, Jungle Leaf Carpet
+quark:leaf_carpet:4, Acacia Leaf Carpet
+quark:leaf_carpet:5, Dark Oak Leaf Carpet
+quark:leaf_carpet:6, Swamp Oak Leaf Carpet
+quark:leaf_carpet:7, Blossoming Leaf Carpet
+quark:spruce_pressure_plate, tile.spruce_pressure_plate.name
+quark:birch_pressure_plate, tile.birch_pressure_plate.name
+quark:jungle_pressure_plate, tile.jungle_pressure_plate.name
+quark:acacia_pressure_plate, tile.acacia_pressure_plate.name
+quark:dark_oak_pressure_plate, tile.dark_oak_pressure_plate.name
+quark:spruce_button, tile.spruce_button.name
+quark:birch_button, tile.birch_button.name
+quark:jungle_button, tile.jungle_button.name
+quark:acacia_button, tile.acacia_button.name
+quark:dark_oak_button, tile.dark_oak_button.name
+quark:grate, tile.grate.name
+quark:glass_item_frame, item.glass_item_frame.name
 quark:pickarang, item.pickarang.name
 quark:arrow_ender, item.arrow_ender.name
 quark:arrow_explosive, item.arrow_explosive.name
@@ -24416,6 +24421,14 @@ bloodtinker:bloody_thorn_ring, Bloodrose Ring
 bloodtinker:blood_bronze_block, Blood Bronze Block
 bonsaitrees:bonsaipot:0, Bonsai Pot
 bonsaitrees:bonsaipot:1, Hopping Bonsai Pot
+botaniverse:spark_nilfheim, item.spark_nilfheim.name
+botaniverse:spark_muspelheim, item.spark_muspelheim.name
+botaniverse:spark_alfheim, item.spark_alfheim.name
+botaniverse:spark_asgard, item.spark_asgard.name
+botaniverse:morerune:0, Rune of Nilfheim
+botaniverse:morerune:1, Rune of Muspelheim
+botaniverse:morerune:2, Rune of Alfheim
+botaniverse:morerune:3, Rune of Asgard
 botaniverse:morespreader:0, Nilfheim spreader
 botaniverse:morespreader:1, Muspelheim spreader
 botaniverse:morespreader:2, Alfheim spreader
@@ -24441,14 +24454,6 @@ botaniverse:morewood:4, Glowing wood of Nilfheim
 botaniverse:morewood:5, Glowing wood of Muspelheim
 botaniverse:morewood:6, Glowing wood of Alfheim
 botaniverse:morewood:7, Glowing wood of Asgard
-botaniverse:spark_nilfheim, item.spark_nilfheim.name
-botaniverse:spark_muspelheim, item.spark_muspelheim.name
-botaniverse:spark_alfheim, item.spark_alfheim.name
-botaniverse:spark_asgard, item.spark_asgard.name
-botaniverse:morerune:0, Rune of Nilfheim
-botaniverse:morerune:1, Rune of Muspelheim
-botaniverse:morerune:2, Rune of Alfheim
-botaniverse:morerune:3, Rune of Asgard
 buildinggadgets:buildingtool, Building Gadget
 buildinggadgets:exchangertool, Exchanging Gadget
 buildinggadgets:copypastetool, Copy-Paste Gadget
@@ -24474,41 +24479,41 @@ capsule:capsule:0, §rEmpty Capsule
 capsule:capsule:0, §rEmpty Capsule
 capsule:capsule:3, §r«§oTraveller's Base§r» Blueprint
 capsule:capsule:3, §rUnlabeled Blueprint
+capsule:capsule:3, §r«§oDarkcobble Corner Tower Top§r» Blueprint
+capsule:capsule:3, §r«§oIe-distillation§r» Blueprint
+capsule:capsule:3, §r«§oRune Cutter§r» Blueprint
+capsule:capsule:3, §r«§oIe-assembler§r» Blueprint
+capsule:capsule:3, §r«§oDarkcobble Corner Tower§r» Blueprint
+capsule:capsule:3, §r«§oIe-excavatordemo§r» Blueprint
+capsule:capsule:3, §r«§oIe-fermenter§r» Blueprint
+capsule:capsule:3, §r«§oIe-refinery§r» Blueprint
+capsule:capsule:3, §r«§oIe-bottlingmachine§r» Blueprint
 capsule:capsule:3, §r«§oIe-mixer§r» Blueprint
-capsule:capsule:3, §r«§oDarkcobble Wall§r» Blueprint
-capsule:capsule:3, §r«§oChicken Cooker§r» Blueprint
-capsule:capsule:3, §r«§oGp Gen§r» Blueprint
-capsule:capsule:3, §r«§oIp-pumpjack§r» Blueprint
-capsule:capsule:3, §r«§oIe-silo§r» Blueprint
-capsule:capsule:3, §r«§oIe-alloysmelter§r» Blueprint
 capsule:capsule:3, §r«§oResearch Station§r» Blueprint
 capsule:capsule:3, §r«§oIe-autoworkbench§r» Blueprint
 capsule:capsule:3, §r«§oSfa Pillar§r» Blueprint
-capsule:capsule:3, §r«§oDarkcobble Corner§r» Blueprint
-capsule:capsule:3, §r«§oIe-cokeoven§r» Blueprint
-capsule:capsule:3, §r«§oIe-blastfurnace§r» Blueprint
-capsule:capsule:3, §r«§oIe-blastfurnaceadvanced§r» Blueprint
-capsule:capsule:3, §r«§oIe-bottlingmachine§r» Blueprint
-capsule:capsule:3, §r«§oDarkcobble Gate§r» Blueprint
-capsule:capsule:3, §r«§oIe-squeezer§r» Blueprint
-capsule:capsule:3, §r«§oGarden Cloche§r» Blueprint
-capsule:capsule:3, §r«§oIe-arcfurnace§r» Blueprint
-capsule:capsule:3, §r«§oDarkcobble Corner Tower Top§r» Blueprint
-capsule:capsule:3, §r«§oIe-refinery§r» Blueprint
-capsule:capsule:3, §r«§oIe-crusher§r» Blueprint
-capsule:capsule:3, §r«§oIe-excavatordemo§r» Blueprint
-capsule:capsule:3, §r«§oRune Cutter§r» Blueprint
-capsule:capsule:3, §r«§oHeat Engine§r» Blueprint
-capsule:capsule:3, §r«§oIe-distillation§r» Blueprint
-capsule:capsule:3, §r«§oIe-lightningrod§r» Blueprint
-capsule:capsule:3, §r«§oHeat Exchanger§r» Blueprint
-capsule:capsule:3, §r«§oIe-sheetmetaltank§r» Blueprint
-capsule:capsule:3, §r«§oIe-fermenter§r» Blueprint
-capsule:capsule:3, §r«§oIe-metalpress§r» Blueprint
-capsule:capsule:3, §r«§oDarkcobble Corner Tower§r» Blueprint
-capsule:capsule:3, §r«§oIe-assembler§r» Blueprint
-capsule:capsule:3, §r«§oTar Pit§r» Blueprint
 capsule:capsule:3, §r«§oIe-dieselgenerator§r» Blueprint
+capsule:capsule:3, §r«§oIe-lightningrod§r» Blueprint
+capsule:capsule:3, §r«§oHeat Engine§r» Blueprint
+capsule:capsule:3, §r«§oHeat Exchanger§r» Blueprint
+capsule:capsule:3, §r«§oIe-cokeoven§r» Blueprint
+capsule:capsule:3, §r«§oGarden Cloche§r» Blueprint
+capsule:capsule:3, §r«§oIe-blastfurnaceadvanced§r» Blueprint
+capsule:capsule:3, §r«§oIe-blastfurnace§r» Blueprint
+capsule:capsule:3, §r«§oGp Gen§r» Blueprint
+capsule:capsule:3, §r«§oTar Pit§r» Blueprint
+capsule:capsule:3, §r«§oIe-crusher§r» Blueprint
+capsule:capsule:3, §r«§oIe-alloysmelter§r» Blueprint
+capsule:capsule:3, §r«§oIe-arcfurnace§r» Blueprint
+capsule:capsule:3, §r«§oIe-squeezer§r» Blueprint
+capsule:capsule:3, §r«§oIe-sheetmetaltank§r» Blueprint
+capsule:capsule:3, §r«§oIe-metalpress§r» Blueprint
+capsule:capsule:3, §r«§oIp-pumpjack§r» Blueprint
+capsule:capsule:3, §r«§oIe-silo§r» Blueprint
+capsule:capsule:3, §r«§oDarkcobble Wall§r» Blueprint
+capsule:capsule:3, §r«§oChicken Cooker§r» Blueprint
+capsule:capsule:3, §r«§oDarkcobble Gate§r» Blueprint
+capsule:capsule:3, §r«§oDarkcobble Corner§r» Blueprint
 capsule:capsule:2, §rUnlabeled Capsule
 capsule:capsule:5, §rOne Use Empty Capsule
 cathedral:cathedral_railing_various:0, Stone Railing
@@ -26993,7 +26998,6 @@ mysticalagriculture:end_crop, End Crop
 mysticalagriculture:experience_crop, Experience Crop
 mysticalagriculture:diamond_crop, Diamond Crop
 mysticalagriculture:emerald_crop, Emerald Crop
-mysticalagriculture:slime_crop, Slime Crop
 mysticalagriculture:silicon_crop, Silicon Crop
 mysticalagriculture:sulfur_crop, Sulfur Crop
 mysticalagriculture:aluminum_crop, Aluminum Crop
@@ -27022,7 +27026,6 @@ mysticalagriculture:tanzanite_crop, Tanzanite Crop
 mysticalagriculture:ardite_crop, Ardite Crop
 mysticalagriculture:cobalt_crop, Cobalt Crop
 mysticalagriculture:grains_of_infinity_crop, Grains of Infinity Crop
-mysticalagriculture:mystical_flower_crop, Mystical Flower Crop
 mysticalagriculture:terrasteel_crop, Terrasteel Crop
 mysticalagriculture:osmium_crop, Osmium Crop
 mysticalagriculture:marble_crop, Marble Crop
@@ -27031,11 +27034,9 @@ mysticalagriculture:basalt_crop, Basalt Crop
 mysticalagriculture:electrotine_crop, Electrotine Crop
 mysticalagriculture:steeleaf_crop, Steeleaf Crop
 mysticalagriculture:slimy_bone_crop, Slimy Bone Crop
-mysticalagriculture:lithium_crop, Lithium Crop
 mysticalagriculture:black_quartz_crop, Black Quartz Crop
 mysticalagriculture:menril_crop, Menril Crop
 mysticalagriculture:chimerite_crop, Chimerite Crop
-mysticalagriculture:moonstone_crop, Moonstone Crop
 mysticalagriculture:aquamarine_crop, Aquamarine Crop
 mysticalagriculture:starmetal_crop, Starmetal Crop
 mysticalagriculture:rock_crystal_crop, Rock Crystal Crop
@@ -27059,7 +27060,6 @@ mysticalagriculture:crafting:6, Nature Cluster
 mysticalagriculture:crafting:7, Dye Cluster
 mysticalagriculture:crafting:8, Nether Cluster
 mysticalagriculture:crafting:9, End Cluster
-mysticalagriculture:crafting:10, Mystical Flower Cluster
 mysticalagriculture:crafting:14, Blank Record
 mysticalagriculture:crafting:15, Blank Skull
 mysticalagriculture:crafting:16, Base Crafting Seed
@@ -27121,7 +27121,6 @@ mysticalagriculture:chunk:2, Tier 3 Mob Chunk
 mysticalagriculture:chunk:3, Tier 4 Mob Chunk
 mysticalagriculture:chunk:4, Tier 5 Mob Chunk
 mysticalagriculture:chunk:5, Experience Chunk
-mysticalagriculture:chunk:11, Slime Chunk
 mysticalagriculture:stone_essence, Stone Essence
 mysticalagriculture:dirt_essence, Dirt Essence
 mysticalagriculture:nature_essence, Nature Essence
@@ -27143,7 +27142,6 @@ mysticalagriculture:end_essence, End Essence
 mysticalagriculture:experience_essence, Experience Essence
 mysticalagriculture:diamond_essence, Diamond Essence
 mysticalagriculture:emerald_essence, Emerald Essence
-mysticalagriculture:slime_essence, Slime Essence
 mysticalagriculture:silicon_essence, Silicon Essence
 mysticalagriculture:sulfur_essence, Sulfur Essence
 mysticalagriculture:aluminum_essence, Aluminum Essence
@@ -27172,7 +27170,6 @@ mysticalagriculture:tanzanite_essence, Tanzanite Essence
 mysticalagriculture:ardite_essence, Ardite Essence
 mysticalagriculture:cobalt_essence, Cobalt Essence
 mysticalagriculture:grains_of_infinity_essence, Grains of Infinity Essence
-mysticalagriculture:mystical_flower_essence, Mystical Flower Essence
 mysticalagriculture:terrasteel_essence, Terrasteel Essence
 mysticalagriculture:osmium_essence, Osmium Essence
 mysticalagriculture:marble_essence, Marble Essence
@@ -27181,11 +27178,9 @@ mysticalagriculture:basalt_essence, Basalt Essence
 mysticalagriculture:electrotine_essence, Electrotine Essence
 mysticalagriculture:steeleaf_essence, Steeleaf Essence
 mysticalagriculture:slimy_bone_essence, Slimy Bone Essence
-mysticalagriculture:lithium_essence, Lithium Essence
 mysticalagriculture:black_quartz_essence, Black Quartz Essence
 mysticalagriculture:menril_essence, Menril Essence
 mysticalagriculture:chimerite_essence, Chimerite Essence
-mysticalagriculture:moonstone_essence, Moonstone Essence
 mysticalagriculture:aquamarine_essence, Aquamarine Essence
 mysticalagriculture:starmetal_essence, Starmetal Essence
 mysticalagriculture:rock_crystal_essence, Rock Crystal Essence
@@ -27224,7 +27219,6 @@ mysticalagriculture:end_seeds, End Seeds
 mysticalagriculture:experience_seeds, Experience Seeds
 mysticalagriculture:diamond_seeds, Diamond Seeds
 mysticalagriculture:emerald_seeds, Emerald Seeds
-mysticalagriculture:slime_seeds, Slime Seeds
 mysticalagriculture:silicon_seeds, Silicon Seeds
 mysticalagriculture:sulfur_seeds, Sulfur Seeds
 mysticalagriculture:aluminum_seeds, Aluminum Seeds
@@ -27253,7 +27247,6 @@ mysticalagriculture:tanzanite_seeds, Tanzanite Seeds
 mysticalagriculture:ardite_seeds, Ardite Seeds
 mysticalagriculture:cobalt_seeds, Cobalt Seeds
 mysticalagriculture:grains_of_infinity_seeds, Grains of Infinity Seeds
-mysticalagriculture:mystical_flower_seeds, Mystical Flower Seeds
 mysticalagriculture:terrasteel_seeds, Terrasteel Seeds
 mysticalagriculture:osmium_seeds, Osmium Seeds
 mysticalagriculture:marble_seeds, Marble Seeds
@@ -27262,11 +27255,9 @@ mysticalagriculture:basalt_seeds, Basalt Seeds
 mysticalagriculture:electrotine_seeds, Electrotine Seeds
 mysticalagriculture:steeleaf_seeds, Steeleaf Seeds
 mysticalagriculture:slimy_bone_seeds, Slimy Bone Seeds
-mysticalagriculture:lithium_seeds, Lithium Seeds
 mysticalagriculture:black_quartz_seeds, Black Quartz Seeds
 mysticalagriculture:menril_seeds, Menril Seeds
 mysticalagriculture:chimerite_seeds, Chimerite Seeds
-mysticalagriculture:moonstone_seeds, Moonstone Seeds
 mysticalagriculture:aquamarine_seeds, Aquamarine Seeds
 mysticalagriculture:starmetal_seeds, Starmetal Seeds
 mysticalagriculture:rock_crystal_seeds, Rock Crystal Seeds
@@ -27425,9 +27416,9 @@ mysticalagriculture:arkenium_seeds, item.ma.arkenium_seed.name
 mysticalagriculture:neodymium_crop, Neodymium Crop
 mysticalagriculture:neodymium_essence, Neodymium Essence
 mysticalagriculture:neodymium_seeds, Neodymium Seeds
-mysticalagriculture:prometheum_crop, tile.ma.prometheum_crop.name
-mysticalagriculture:prometheum_essence, item.ma.prometheum_essence.name
-mysticalagriculture:prometheum_seeds, item.ma.prometheum_seed.name
+mysticalagriculture:prometheum_crop, Prometheum Crop
+mysticalagriculture:prometheum_essence, Prometheum Essence
+mysticalagriculture:prometheum_seeds, Prometheum Seeds
 mysticalagriculture:karmesine_crop, Karmesine Crop
 mysticalagriculture:karmesine_essence, Karmesine Essence
 mysticalagriculture:karmesine_seeds, Karmesine Seeds
@@ -27440,9 +27431,9 @@ mysticalagriculture:uru_seeds, item.ma.uru_seed.name
 mysticalagriculture:meteorite_crop, tile.ma.meteorite_crop.name
 mysticalagriculture:meteorite_essence, item.ma.meteorite_essence.name
 mysticalagriculture:meteorite_seeds, item.ma.meteorite_seed.name
-mysticalagriculture:eezo_crop, tile.ma.eezo_crop.name
-mysticalagriculture:eezo_essence, item.ma.eezo_essence.name
-mysticalagriculture:eezo_seeds, item.ma.eezo_seed.name
+mysticalagriculture:eezo_crop, Eezo Crop
+mysticalagriculture:eezo_essence, Eezo Essence
+mysticalagriculture:eezo_seeds, Eezo Seeds
 mysticalagriculture:jauxum_crop, Jauxum Crop
 mysticalagriculture:jauxum_essence, Jauxum Essence
 mysticalagriculture:jauxum_seeds, Jauxum Seeds
@@ -27454,13 +27445,11 @@ mysticalagradditions:storage:1, §5Block of Insanium
 mysticalagradditions:storage:2, §5Block of Insanium Coal
 mysticalagradditions:special:0, Nether Star Crux
 mysticalagradditions:special:1, Dragon Egg Crux
-mysticalagradditions:special:4, Awakened Draconium Crux
 mysticalagradditions:special:5, Neutronium Crux
 mysticalagradditions:tinkering_table, Tinkering Table
 mysticalagradditions:tier6_inferium_crop, Tier 6 Inferium Crop
 mysticalagradditions:nether_star_crop, Nether Star Crop
 mysticalagradditions:dragon_egg_crop, Dragon Egg Crop
-mysticalagradditions:awakened_draconium_crop, Awakened Draconium Crop
 mysticalagradditions:neutronium_crop, Neutronium Crop
 mysticalagradditions:insanium:0, §5Insanium Essence
 mysticalagradditions:insanium:1, Tier 6 Crafting Seed
@@ -27475,12 +27464,10 @@ mysticalagradditions:stuff:3, Dragon Scale
 mysticalagradditions:stuff:69, Creative Essence
 mysticalagradditions:nether_star_essence, Nether Star Essence
 mysticalagradditions:dragon_egg_essence, Dragon Egg Essence
-mysticalagradditions:awakened_draconium_essence, Awakened Draconium Essence
 mysticalagradditions:neutronium_essence, Neutronium Essence
 mysticalagradditions:tier6_inferium_seeds, Inferium Seeds
 mysticalagradditions:nether_star_seeds, Nether Star Seeds
 mysticalagradditions:dragon_egg_seeds, Dragon Egg Seeds
-mysticalagradditions:awakened_draconium_seeds, Awakened Draconium Seeds
 mysticalagradditions:neutronium_seeds, Neutronium Seeds
 mysticalagradditions:charm:0, Charm: Mining AOE
 mysticalagradditions:inferium_paxel, §eInferium Paxel
@@ -28354,15 +28341,16 @@ modularmachinery:blockmanaproviderinput, Mana Input Hatch
 modularmachinery:blockmanaprovideroutput, Mana Output Hatch
 modularmachinery:research2_controller, tile.null.name
 modularmachinery:energy_infuser_controller, tile.null.name
-modularmachinery:biolab_controller, tile.null.name
+modularmachinery:large_washer_controller, tile.null.name
 modularmachinery:lava_fabricator_controller, tile.null.name
+modularmachinery:biolab_controller, tile.null.name
 modularmachinery:mana_bifuser_controller, tile.null.name
 modularmachinery:sin_burner_controller, tile.null.name
 modularmachinery:gp_gen_controller, tile.null.name
 modularmachinery:plant_station_controller, tile.null.name
 modularmachinery:mystical_alloyer_controller, tile.null.name
-modularmachinery:donut_controller, tile.null.name
 modularmachinery:will_machine_controller, tile.null.name
+modularmachinery:donut_controller, tile.null.name
 modularmachinery:space_assembler_controller, tile.null.name
 modularmachinery:essence_extractor_controller, tile.null.name
 modularmachinery:garden_cloche_factory_controller, tile.null.name
@@ -28371,8 +28359,8 @@ modularmachinery:regen_chamber_controller, tile.null.name
 modularmachinery:corrosive_digester_factory_controller, tile.null.name
 modularmachinery:corrosive_digester_controller, tile.null.name
 modularmachinery:generator_controller, tile.null.name
-modularmachinery:cosmic_crusher_controller, tile.null.name
 modularmachinery:blood_altar_controller, tile.null.name
+modularmachinery:cosmic_crusher_controller, tile.null.name
 modularmachinery:sf_infuser_controller, tile.null.name
 modularmachinery:luck_extractor_controller, tile.null.name
 modularmachinery:satellite_launch_pad_controller, tile.null.name
@@ -28388,13 +28376,15 @@ modularmachinery:rune_cutter_controller, tile.null.name
 modularmachinery:ingot_caster_controller, tile.null.name
 modularmachinery:large_enchanter_controller, tile.null.name
 modularmachinery:bug_hill_controller, tile.null.name
-modularmachinery:heat_engine_controller, tile.null.name
 modularmachinery:cincinnasite_blaster_controller, tile.null.name
+modularmachinery:heat_engine_controller, tile.null.name
 modularmachinery:sf_thinker_controller, tile.null.name
 modularmachinery:large_cobblegen_controller, tile.null.name
 modularmachinery:large_sifter_factory_controller, tile.null.name
 modularmachinery:large_sifter_controller, tile.null.name
+modularmachinery:neutronium_maker_controller, tile.null.name
 modularmachinery:pworld_oregen_controller, tile.null.name
+modularmachinery:large_crystallizer_controller, tile.null.name
 modularmachinery:plankton_tank_controller, tile.null.name
 modularmachinery:flower_controller, tile.null.name
 modularmachinery:druid_circle_controller, tile.null.name
@@ -28406,6 +28396,7 @@ modularmachinery:blood_meat_fermenter_controller, tile.null.name
 modularmachinery:tar_pit_controller, tile.null.name
 modularmachinery:gas_column_controller, tile.null.name
 modularmachinery:worm_pit_controller, tile.null.name
+modularmachinery:large_chemical_injector_controller, tile.null.name
 modularmachinery:explosion_compressor_controller, tile.null.name
 modularmachinery:stabilizer_controller, tile.null.name
 modularmachinery:tree_powered_compressor_controller, tile.null.name
@@ -28413,9 +28404,9 @@ modularmachinery:research_station_controller, tile.null.name
 modularmachinery:cooling_tower_controller, tile.null.name
 modularmachinery:sf_assembler_controller, tile.null.name
 modularmachinery:hydroponic_factory_controller, tile.null.name
+modularmachinery:starlight_pool_controller, tile.null.name
 modularmachinery:blood_meat_infuser_factory_controller, tile.null.name
 modularmachinery:blood_meat_infuser_controller, tile.null.name
-modularmachinery:starlight_pool_controller, tile.null.name
 modularmachinery:super_mixer_controller, tile.null.name
 modularmachinery:carmine_reactor_controller, tile.null.name
 modularmachinery:air_collector_controller, tile.null.name
@@ -28523,19 +28514,6 @@ mmce_complement:me_input_assembly, §bME Mechanical Input Assembly
 mmce_complement:me_inventory_input_assembly, §bME Mechanical Inventory Input Assembly
 mmce_complement:me_output_assembly, §bME Mechanical Output Assembly
 mmce_complement:me_full_exposure_assembly, §bME Mechanical Full Exposure Assembly
-mob_grinding_utils:fan, Mob Fan
-mob_grinding_utils:saw, Mob Masher
-mob_grinding_utils:absorption_hopper, Absorption Hopper
-mob_grinding_utils:spikes, Iron Spikes
-mob_grinding_utils:tank, Singularity Tank
-mob_grinding_utils:tank_sink, XP Drain Singularity Tank
-mob_grinding_utils:xp_tap, XP Tap
-mob_grinding_utils:wither_muffler, Wither Boss Death Muffler
-mob_grinding_utils:dragon_muffler, Ender Dragon Death Muffler
-mob_grinding_utils:dark_oak_stone, Dark Oak Stone
-mob_grinding_utils:entity_conveyor, Entity Conveyor
-mob_grinding_utils:ender_inhibitor_on, Ender Inhibitor Active
-mob_grinding_utils:ender_inhibitor_off, Ender Inhibitor Inactive
 mob_grinding_utils:fan_upgrade:0, Mob Fan Upgrade
 mob_grinding_utils:fan_upgrade:1, Mob Fan Upgrade
 mob_grinding_utils:fan_upgrade:2, Mob Fan Upgrade
@@ -28549,6 +28527,19 @@ mob_grinding_utils:saw_upgrade:5, Mob Masher Upgrade
 mob_grinding_utils:mob_swab, Mob Swab
 mob_grinding_utils:gm_chicken_feed, GM Chicken Feed
 mob_grinding_utils:null_sword, Imaginary Not Here Sword
+mob_grinding_utils:fan, Mob Fan
+mob_grinding_utils:saw, Mob Masher
+mob_grinding_utils:absorption_hopper, Absorption Hopper
+mob_grinding_utils:spikes, Iron Spikes
+mob_grinding_utils:tank, Singularity Tank
+mob_grinding_utils:tank_sink, XP Drain Singularity Tank
+mob_grinding_utils:xp_tap, XP Tap
+mob_grinding_utils:wither_muffler, Wither Boss Death Muffler
+mob_grinding_utils:dragon_muffler, Ender Dragon Death Muffler
+mob_grinding_utils:dark_oak_stone, Dark Oak Stone
+mob_grinding_utils:entity_conveyor, Entity Conveyor
+mob_grinding_utils:ender_inhibitor_on, Ender Inhibitor Active
+mob_grinding_utils:ender_inhibitor_off, Ender Inhibitor Inactive
 morefurnaces:upgrade:0, Furnace Upgrade: Stone To Iron
 morefurnaces:upgrade:1, Furnace Upgrade: Stone To Netherrack
 morefurnaces:upgrade:2, Furnace Upgrade: Iron To Gold
@@ -28565,6 +28556,9 @@ morefurnaces:furnaceblock:4, Netherrack Furnace
 morefurnaces:furnaceblock:5, Copper Furnace
 morefurnaces:furnaceblock:6, Silver Furnace
 moreplates:hammer, Hammer
+plustic:mirionnugget, Mirion Nugget
+plustic:mirioningot, Mirion Ingot
+plustic:mirionblock, Mirion Block
 plustic:pipe_piece:0, Dark Pipe Piece
 plustic:pipe_piece:0, Pipe Piece of the End
 plustic:pipe_piece:0, Fake-Iron Pipe Piece
@@ -28877,9 +28871,6 @@ plustic:battery_cell:0, Ebonite Battery Cell
 plustic:battery_cell:0, Ioximite Battery Cell
 plustic:laser_gun, Laser Gun
 plustic:katana, Katana
-plustic:mirionnugget, Mirion Nugget
-plustic:mirioningot, Mirion Ingot
-plustic:mirionblock, Mirion Block
 naturescompass:naturescompass, Nature's Compass
 netherblocks:crying_obsidian, Crying Obsidian
 netherblocks:lodestone, Lodestone
@@ -29023,6 +29014,9 @@ byg:ironwood_door, Ironwood Door
 byg:jacaranda_door, Jacaranda Door
 byg:kasai_chain_plating, Kasai Chain Plating
 byg:kasai_ingot, Kasai Ingot
+byg:kiwi_cooked, Cooked Kiwi Meat
+byg:kiwi_egg, Kiwi Egg
+byg:kiwi_raw, Raw Kiwi Meat
 byg:enchanted_stick, Enchanted Stick
 byg:latharium_gem, Latharium Gem
 byg:light_blue_crystals, Light Blue Crystals
@@ -29474,7 +29468,6 @@ byg:redwood_slab, Redwood Slab
 byg:richea, Richea
 byg:rowan_wood_wall, Rowan Wall
 byg:rocky_grass, Rocky Grass
-byg:rocky_grass_alps, Rocky Grass
 byg:rocky_stone, Rocky Stone
 byg:rose, Rose
 byg:rowan_fence, Rowan Fence
@@ -31376,12 +31369,12 @@ tcomplement:sledge_head:0, Emerald Sledge Hammer Head
 tcomplement:sledge_hammer, Sledge Hammer
 toolbelt:belt, Tool Belt
 toolbelt:pouch, Belt Pouch
-torchmaster:frozen_pearl, Frozen Pearl
 torchmaster:mega_torch:0, Mega Torch
 torchmaster:mega_torch:1, Unlit Mega Torch
 torchmaster:terrain_lighter, Terrain Lighter
 torchmaster:dread_lamp, Dread Lamp
 torchmaster:feral_flare_lantern, Feral Flare Lantern
+torchmaster:frozen_pearl, Frozen Pearl
 wct:wct, Wireless Crafting Terminal
 wct:wct_creative, Creative Wireless Crafting Terminal
 wct:magnet_card, Magnet Card
@@ -33272,7 +33265,7 @@ contenttweaker:basalt_dust, Basalt Dust Pile
 contenttweaker:umberstone_dust, Umberstone Dust Pile
 contenttweaker:limestone_dust, Limestone Dust
 contenttweaker:netherrack_dust, Netherrack Dust
-contenttweaker:holystone_dust, item.contenttweaker.holystone_dust.name
+contenttweaker:holystone_dust, Holystone Dust
 contenttweaker:endstone_dust, Endstone Dust
 contenttweaker:rich_clay, Enriched Clay
 contenttweaker:kaolin_clay, Kaolin Clay
@@ -33343,7 +33336,7 @@ contenttweaker:gold_sand:0, Golden Sand
 contenttweaker:argyrodite_ore:0, Argyrodite Ore
 contenttweaker:atum_lead_ore:0, Galena Ore
 contenttweaker:galena_dust, Galena Dust
-contenttweaker:osmium_sand:0, tile.contenttweaker.osmium_sand.name
+contenttweaker:osmium_sand:0, Osmium Sand
 contenttweaker:nial_ingot, NiAl Ingot
 contenttweaker:nial_block:0, Block of NiAl
 contenttweaker:nial_dust, NiAl Dust
@@ -33671,6 +33664,7 @@ contenttweaker:jauxum_pieces, Jauxum Pieces
 contenttweaker:jauxum_chunk, Jauxum Chunk
 contenttweaker:vibranium_pieces, Vibranium Pieces
 contenttweaker:vibranium_chunk, Vibranium Chunk
+contenttweaker:vibranium_plate, Vibranium Plate
 contenttweaker:osram_pieces, Osram Pieces
 contenttweaker:osram_chunk, Osram Chunk
 contenttweaker:osram_plate, Osram Plate
@@ -33931,6 +33925,11 @@ contenttweaker:kikeridan_crystal, Kikeridan Crystal
 contenttweaker:kikeridan_shard, Kikeridan Shard
 contenttweaker:kikeridan_cluster, Kikeridan Clump
 contenttweaker:kikeridan_dirty_dust, Dirty Kikeridan Dust
+contenttweaker:kasarai_ingot, §4Kasarai§r Ingot
+contenttweaker:kasarai_plate, §4Kasarai§r Plate
+contenttweaker:kasarai_rod, §4Kasarai§r Rod
+contenttweaker:kasarai_wire, §4Kasarai§r Wire
+contenttweaker:kasarai_block:0, §4§rBlock of §4Kasarai§r
 contenttweaker:vortexed_base, item.contenttweaker.vortexed_base.name
 contenttweaker:vortexed_ingot, item.contenttweaker.vortexed_ingot.name
 contenttweaker:xenotime, Xenotime
@@ -33948,9 +33947,9 @@ contenttweaker:bismuth_dust, Bismuth Dust
 contenttweaker:bismuth_block:0, Block of Bismuth
 contenttweaker:polonium_dust, Polonium Dust
 contenttweaker:polonium_block:0, Block of Polonium
-contenttweaker:beryllium_ore:0, tile.contenttweaker.beryllium_ore.name
-contenttweaker:beryllium_pieces, item.contenttweaker.beryllium_pieces.name
-contenttweaker:beryllium_chunk, item.contenttweaker.beryllium_chunk.name
+contenttweaker:beryllium_ore:0, Beryllium Ore
+contenttweaker:beryllium_pieces, Beryllium Pieces
+contenttweaker:beryllium_chunk, Beryllium Chunk
 contenttweaker:beryllium_dust, Beryllium Dust
 contenttweaker:beryllium_sheet, Beryllium Sheet
 contenttweaker:beryllium_block:0, Block of Beryllium
@@ -34009,8 +34008,8 @@ contenttweaker:rhodium_plate, Rhodium Plate
 contenttweaker:rhodplumsite_space_ore:0, Rhodplumsite Ore
 contenttweaker:rhodium1, Gar Gar Dust
 contenttweaker:rhodium2, Precious Gar Gar Dust
-contenttweaker:rh_v_block:0, tile.contenttweaker.rh_v_block.name
-contenttweaker:rh_v_plate, item.contenttweaker.rh_v_plate.name
+contenttweaker:rh_v_block:0, Rhodium Plated Vanadium Block
+contenttweaker:rh_v_plate, Rhodium Plated Vanadium Plate
 contenttweaker:rh_v_eu_block:0, tile.contenttweaker.rh_v_eu_block.name
 contenttweaker:rh_v_eu_plate, item.contenttweaker.rh_v_eu_plate.name
 contenttweaker:tellurium_block:0, Block of Tellurium
@@ -34234,7 +34233,7 @@ contenttweaker:worm_heart, item.contenttweaker.worm_heart.name
 contenttweaker:satellite_plating_base1, Secure Plating Assembly
 contenttweaker:satellite_plating_base2, Secure Plating
 contenttweaker:satellite_plating, Satellite Plating
-contenttweaker:satellite_plating2, item.contenttweaker.satellite_plating2.name
+contenttweaker:satellite_plating2, Sunnarium Satellite Plating
 contenttweaker:satellite_plating3, item.contenttweaker.satellite_plating3.name
 contenttweaker:satellite1, Basic Satellite
 contenttweaker:satellite2, item.contenttweaker.satellite2.name
@@ -34255,7 +34254,7 @@ contenttweaker:entangled_particles, Entangled Particles
 contenttweaker:entangled_matter_a, Entangled Matter
 contenttweaker:entangled_matter_b, Entangled Matter
 contenttweaker:entangled_matter, Entangled Matter Cluster
-contenttweaker:prism, item.contenttweaker.prism.name
+contenttweaker:prism, Prism
 contenttweaker:information_crystal, item.contenttweaker.information_crystal.name
 contenttweaker:circuit1, item.contenttweaker.circuit1.name
 contenttweaker:circuit3, item.contenttweaker.circuit3.name
@@ -34310,9 +34309,9 @@ contenttweaker:advanced_plating2_4, RadioToad Plating
 contenttweaker:radiotoad_target1, item.contenttweaker.radiotoad_target1.name
 contenttweaker:radiotoad_target2, item.contenttweaker.radiotoad_target2.name
 contenttweaker:radiotoad_target3, item.contenttweaker.radiotoad_target3.name
-contenttweaker:spider_plate, item.contenttweaker.spider_plate.name
-contenttweaker:spider_target_dusts, item.contenttweaker.spider_target_dusts.name
-contenttweaker:spider_target_metals, item.contenttweaker.spider_target_metals.name
+contenttweaker:spider_plate, RhodiumSpider Plate
+contenttweaker:spider_target_dusts, RhodiumSpider Target: Dusts
+contenttweaker:spider_target_metals, RhodiumSpider Target: Metals
 contenttweaker:nether_boat_plating, Magma Proof Plating
 contenttweaker:nether_boat_osram, Underlava Exploration Pod Goal: Unique Nether Ores
 contenttweaker:nether_boat_ores, Underlava Exploration Pod Goal: Nether Ores
@@ -34386,14 +34385,14 @@ contenttweaker:bloodhunter_leg, BloodHunter Leg
 contenttweaker:bloodhunter_body, BloodHunter Body
 contenttweaker:bloodhunter_head, BloodHunter Head
 contenttweaker:bloodhunter_mech, BloodHunter Mech
-contenttweaker:skyfinder_leg, item.contenttweaker.skyfinder_leg.name
-contenttweaker:skyfinder_body, item.contenttweaker.skyfinder_body.name
-contenttweaker:skyfinder_head, item.contenttweaker.skyfinder_head.name
-contenttweaker:skyfinder_mech, item.contenttweaker.skyfinder_mech.name
-contenttweaker:spider_mech_leg, item.contenttweaker.spider_mech_leg.name
-contenttweaker:spider_mech_body, item.contenttweaker.spider_mech_body.name
-contenttweaker:spider_mech_head, item.contenttweaker.spider_mech_head.name
-contenttweaker:spider_mech, item.contenttweaker.spider_mech.name
+contenttweaker:skyfinder_leg, SkyFinder Leg
+contenttweaker:skyfinder_body, SkyFinder Body
+contenttweaker:skyfinder_head, SkyFinder Head
+contenttweaker:skyfinder_mech, SkyFinder Mech
+contenttweaker:spider_mech_leg, RhodiumSpider Leg
+contenttweaker:spider_mech_body, RhodiumSpider Body
+contenttweaker:spider_mech_head, RhodiumSpider Head
+contenttweaker:spider_mech, RhodiumSpider Mech
 contenttweaker:secure_switch, Secure Switch
 contenttweaker:cursed_frame, Cursed Rib Cage
 contenttweaker:cursed_skull, Cursed Skull
@@ -34601,12 +34600,7 @@ contenttweaker:entwood_heart, Entwood Heart
 contenttweaker:transmut_gel, Druid Transmutation Gel
 contenttweaker:elemental_reduction, Elemental Reduction Powder
 contenttweaker:roving, Roving Cheese
-contenttweaker:runewood, item.contenttweaker.runewood.name
-contenttweaker:runewood_enchanted, item.contenttweaker.runewood_enchanted.name
-contenttweaker:runewood_rune1, item.contenttweaker.runewood_rune1.name
-contenttweaker:runewood_rune2, item.contenttweaker.runewood_rune2.name
-contenttweaker:runewood_rune3, item.contenttweaker.runewood_rune3.name
-contenttweaker:ancient_wood, item.contenttweaker.ancient_wood.name
+contenttweaker:ancient_wood, Ancient Wood
 contenttweaker:divine_mud:0, tile.contenttweaker.divine_mud.name
 contenttweaker:bonsai_sapling, Bonsai Chonky Oak Sapling
 contenttweaker:bonsai_mushroom_brown, Bonsai Brown Mushroom
@@ -34617,7 +34611,6 @@ contenttweaker:ice_bone, Ice Bone
 contenttweaker:nether_pest, Nether Pest
 contenttweaker:nitrall, Nitrall
 contenttweaker:nitrall_feed, Nitrall Feed
-contenttweaker:dry_dewgonia, item.contenttweaker.dry_dewgonia.name
 contenttweaker:forest_fire:0, Forest Fey Fire
 contenttweaker:inversion_dust, Inversion Dust
 contenttweaker:ferramic_gravel:0, Ferramic Gravel
@@ -34652,6 +34645,8 @@ contenttweaker:glowcrystal, Glow Crystal
 contenttweaker:diode1, Simple Diode
 contenttweaker:diode2, Electarite Diode
 contenttweaker:fishy_capacitor, Fishy Capacitor
+contenttweaker:fish_chip, Fish 'N' Chips Chip
+contenttweaker:artificial_fish, Artificial Fish
 contenttweaker:tube_processor, Vacuum Tube Processor
 contenttweaker:tube_computer, Vacuum Tube Computer
 contenttweaker:creosolon, Creosolon
@@ -34727,9 +34722,9 @@ contenttweaker:tar_light:0, Tar Light
 contenttweaker:cheesestone, Cheesestone
 contenttweaker:cheesestone_ore:0, Cheesestone Ore
 contenttweaker:cheesy_capacitor, Cheesy Capacitor
-contenttweaker:big_burger1, item.contenttweaker.big_burger1.name
-contenttweaker:big_burger2, item.contenttweaker.big_burger2.name
-contenttweaker:big_burger3, item.contenttweaker.big_burger3.name
+contenttweaker:big_burger1, Huge Burger
+contenttweaker:big_burger2, Colossal Burger
+contenttweaker:big_burger3, Mountainous Burger
 contenttweaker:cheesy_circuit, Cheesy Circuit
 contenttweaker:gold_circuit, item.contenttweaker.gold_circuit.name
 contenttweaker:soapart_dust, Soapart Dust
@@ -34833,6 +34828,7 @@ contenttweaker:boarsteel_block:0, Block of Boarsteel
 contenttweaker:gargeruby, Gargeruby
 contenttweaker:inverse_gargeruby, Inverted Gargeruby
 contenttweaker:twc, item.contenttweaker.twc.name
+contenttweaker:electric_meat, Electric Meat
 contenttweaker:deep_dark_core, Deep Dark Portal Core
 contenttweaker:blood_runic_dust, Bloody Runic Dust
 contenttweaker:blood_gem, Blood Gem
@@ -34871,7 +34867,7 @@ contenttweaker:reagent_bug, Bug Reagent
 contenttweaker:reagent_mushroom, Mushroom Reagent
 contenttweaker:reagent_glass, Glass Reagent
 contenttweaker:reagent_crystal, Crystal Reagent
-contenttweaker:reagent_pollution, item.contenttweaker.reagent_pollution.name
+contenttweaker:reagent_pollution, Pollution Reagent
 contenttweaker:reagent_ma, Mystical Reagent
 contenttweaker:reagent_potion, item.contenttweaker.reagent_potion.name
 contenttweaker:reagent_awakening, Reagent of Awakening
@@ -34968,7 +34964,7 @@ contenttweaker:rune_lightning, Rune of Lightning
 contenttweaker:rune_acid, Rune of Acid
 contenttweaker:rune_mushroom, item.contenttweaker.rune_mushroom.name
 contenttweaker:rune_bug, item.contenttweaker.rune_bug.name
-contenttweaker:rune_glass, item.contenttweaker.rune_glass.name
+contenttweaker:rune_glass, Rune of Glass
 contenttweaker:rune_mana_chip, Advanced Runic Chip
 contenttweaker:lazy_chip, Lazy Initialisation Chip
 contenttweaker:ultimate_rune, item.contenttweaker.ultimate_rune.name
@@ -35058,10 +35054,11 @@ contenttweaker:stealing_computer, Stealing Computer
 contenttweaker:conveyor, item.contenttweaker.conveyor.name
 contenttweaker:conveyor_block:0, tile.contenttweaker.conveyor_block.name
 contenttweaker:computer:0, tile.contenttweaker.computer.name
+contenttweaker:computer_dust, item.contenttweaker.computer_dust.name
 contenttweaker:particle1:0, tile.contenttweaker.particle1.name
 contenttweaker:magnetic_glass:0, Magnetic Confinement Glass
 contenttweaker:sunnarium_chunk, Sunnarium Chunk
-contenttweaker:sunnarium_core:0, tile.contenttweaker.sunnarium_core.name
+contenttweaker:sunnarium_core:0, Sunnarium Core
 contenttweaker:chad, Chad Pulp
 contenttweaker:chad2, High Quality Paper Pulp
 contenttweaker:space_paper_base, High Quality Paper Base
@@ -35075,9 +35072,9 @@ contenttweaker:sarahanium_compressed, Compressed Sarahanium
 contenttweaker:antenna_mk1:0, tile.contenttweaker.antenna_mk1.name
 contenttweaker:antenna_mk2:0, tile.contenttweaker.antenna_mk2.name
 contenttweaker:antenna_mk3:0, tile.contenttweaker.antenna_mk3.name
-contenttweaker:bastnasite_ore:0, tile.contenttweaker.bastnasite_ore.name
-contenttweaker:bastnasite, item.contenttweaker.bastnasite.name
-contenttweaker:bastnasite_block:0, tile.contenttweaker.bastnasite_block.name
+contenttweaker:bastnasite_ore:0, Bastnasite Ore
+contenttweaker:bastnasite, Bastnasite
+contenttweaker:bastnasite_block:0, Block of Bastnasite
 contenttweaker:temperature_control, item.contenttweaker.temperature_control.name
 contenttweaker:quartz_clock, item.contenttweaker.quartz_clock.name
 contenttweaker:state_detector, item.contenttweaker.state_detector.name
@@ -35095,7 +35092,7 @@ contenttweaker:alien_motor, item.contenttweaker.alien_motor.name
 contenttweaker:alien_gearbox:0, Fautly Alien Gearbox
 contenttweaker:alien_sheetmetal:0, Alien Sheetmetal
 contenttweaker:mana_pipe:0, High Throughput Mana Pipe
-contenttweaker:electric_core:0, tile.contenttweaker.electric_core.name
+contenttweaker:electric_core:0, Electric Core
 contenttweaker:superconductor1_ingot, Nb₃Ge-Based Low Temprature Superconductor Ingot
 contenttweaker:superconductor1_plate, Nb₃Ge-Based Low Temprature Superconductor Plate
 contenttweaker:superconductor1_block:0, Block of Nb₃Ge-Based Low Temprature Superconductor
@@ -35124,7 +35121,7 @@ contenttweaker:barion3, item.contenttweaker.barion3.name
 contenttweaker:barion4, item.contenttweaker.barion4.name
 contenttweaker:barion5, item.contenttweaker.barion5.name
 contenttweaker:vacuum, item.contenttweaker.vacuum.name
-contenttweaker:tribute, item.contenttweaker.tribute.name
+contenttweaker:tribute, Tribute to The Dark Lord
 contenttweaker:diamond_wire, Rare-Diamond Alloy Wire
 contenttweaker:diamond4, Wrapped RDA Composite
 contenttweaker:lree, item.contenttweaker.lree.name
@@ -35137,9 +35134,9 @@ contenttweaker:inert_glass:0, tile.contenttweaker.inert_glass.name
 contenttweaker:varec, Kelp Ash (Varec)
 contenttweaker:iodine, Iodine
 contenttweaker:ceria, Ceria
-contenttweaker:pentadiene, item.contenttweaker.pentadiene.name
-contenttweaker:cyclopentadiene, item.contenttweaker.cyclopentadiene.name
-contenttweaker:dicyclopentadiene, item.contenttweaker.dicyclopentadiene.name
+contenttweaker:pentadiene, Pentadiene
+contenttweaker:cyclopentadiene, Cyclopentadiene
+contenttweaker:dicyclopentadiene, Dicyclopentadiene
 contenttweaker:propylene, Propylene
 contenttweaker:tartaric_acid, Tartaric Acid
 contenttweaker:ethylantraquinone, Ethylantraquinone
@@ -35187,8 +35184,12 @@ contenttweaker:formamide, item.contenttweaker.formamide.name
 contenttweaker:alanine, item.contenttweaker.alanine.name
 contenttweaker:arginine, item.contenttweaker.arginine.name
 contenttweaker:histidine, item.contenttweaker.histidine.name
-contenttweaker:cp2zrcl2, item.contenttweaker.cp2zrcl2.name
-contenttweaker:cp2zrhcl, item.contenttweaker.cp2zrhcl.name
+contenttweaker:nacp, Sodium Cyclopentadienide
+contenttweaker:vpo, Vanadium Phosphorus Oxide
+contenttweaker:maleic_anhydride, Maleic Anhydride
+contenttweaker:tetrahydrofuran, Tetrahydrofuran
+contenttweaker:cp2zrcl2, Zirconocene Dichloride
+contenttweaker:irco, Tetrairidium Dodecacarbonyl
 contenttweaker:ethylene_oxide, Ethylene Oxide
 contenttweaker:ethylene_glycol, Ethylene Glycol
 contenttweaker:dioxane, 1,4-Dioxane
@@ -35221,14 +35222,14 @@ contenttweaker:methylamine, Methylamine
 contenttweaker:mai, Methylammonium Iodide
 contenttweaker:mapbi3, Methylammonium Lead Triiodide
 contenttweaker:phli, Phenyllithium
-contenttweaker:ph3sb, item.contenttweaker.ph3sb.name
-contenttweaker:ph3sbcl2, item.contenttweaker.ph3sbcl2.name
-contenttweaker:ph5sb, item.contenttweaker.ph5sb.name
-contenttweaker:pph3, item.contenttweaker.pph3.name
-contenttweaker:phchn, item.contenttweaker.phchn.name
+contenttweaker:ph3sb, Triphenylantimony
+contenttweaker:ph3sbcl2, Dichlorotriphenylantimony
+contenttweaker:ph5sb, Pentaphenylantimony
+contenttweaker:pph3, Triphenylphosphine
+contenttweaker:phchn, Phenyldiazomethane
 contenttweaker:pcy3, item.contenttweaker.pcy3.name
-contenttweaker:cyclohexyl_bromide, item.contenttweaker.cyclohexyl_bromide.name
-contenttweaker:dibromoethane, item.contenttweaker.dibromoethane.name
+contenttweaker:cyclohexyl_bromide, Cyclohexane Bromide
+contenttweaker:dibromoethane, Dibromoethane
 contenttweaker:simes, item.contenttweaker.simes.name
 contenttweaker:rucl3h2o, item.contenttweaker.rucl3h2o.name
 contenttweaker:rucl2_pph3_3, item.contenttweaker.rucl2_pph3_3.name
@@ -35264,11 +35265,17 @@ contenttweaker:quantum_circuit2, item.contenttweaker.quantum_circuit2.name
 contenttweaker:quantum_circuit3, item.contenttweaker.quantum_circuit3.name
 contenttweaker:quantum_core, item.contenttweaker.quantum_core.name
 contenttweaker:portal:0, tile.contenttweaker.portal.name
-contenttweaker:hollow_star, item.contenttweaker.hollow_star.name
+contenttweaker:hollow_star, §5Hollow Star
+contenttweaker:nuke2, §6Star Catalysing Nuke
+contenttweaker:phantasmagorial_star, §5Phantasmagorial Star
+contenttweaker:phantasmagorial_dust, §5Phantasmagorial Dust
+contenttweaker:star_core, §5Star Core
 contenttweaker:luck_chip, Gambling Token
 contenttweaker:luck_crystal_base, Luck Crystal Base
 contenttweaker:luck_crystal, Luck Crystal
 contenttweaker:luck_particle, Luck Particle
+contenttweaker:neutronium_positive, Positively Charged Neutronium Nugget
+contenttweaker:neutronium_negative, Negatively Charged Neutronium Nugget
 contenttweaker:lucky_gearbox:0, tile.contenttweaker.lucky_gearbox.name
 contenttweaker:eye_corner:0, tile.contenttweaker.eye_corner.name
 contenttweaker:eye_side:0, tile.contenttweaker.eye_side.name
@@ -35328,6 +35335,9 @@ contenttweaker:research_magic1, item.contenttweaker.research_magic1.name
 contenttweaker:research_magic2, Research: How To Bleed Efficiently
 contenttweaker:research_soul, Research: How To Denaturate Soul
 contenttweaker:research_ball, item.contenttweaker.research_ball.name
+contenttweaker:hybrid_ball0, Singularity Enhanced Balloy Grinding Ball
+contenttweaker:hybrid_ball1, Hybrid Grinding Ball MK1
+contenttweaker:hybrid_ball2, Hybrid Grinding Ball MK2
 contenttweaker:research_oreberry, Research: How to Grow Exotic Berries
 contenttweaker:antivenom_token, Anti-Venom Research Token
 contenttweaker:plantoil_token, Plant Oil Research Token
@@ -35451,6 +35461,16 @@ ae2fc:wireless_fluid_pattern_terminal, Wireless Fluid Pattern Terminal
 ae2fc:gas_drop, Gas Drop of %s
 ae2fc:gas_packet, Gas Packet
 ae2fc:part_trio_interface, ME Trio Interface
+tconevo:earth_material_block:0, Pink Slimy Mud
+tconevo:metal_block:0, Wyvern Metal Block
+tconevo:metal_block:1, Draconic Metal Block
+tconevo:metal_block:2, Chaotic Metal Block
+tconevo:metal_block:3, Essence-Infused Metal Block
+tconevo:metal_block:4, Primal Metal Block
+tconevo:metal_block:5, Bound Metal Block
+tconevo:metal_block:6, Sentient Metal Block
+tconevo:metal_block:7, Energium Metal Block
+tconevo:metal_block:8, UU-Metal Block
 tconevo:material:0, Coalescence Matrix
 tconevo:material:1, Pink Slime Crystal
 tconevo:material:2, Plate of Unsealing
@@ -35489,16 +35509,6 @@ tconevo:edible:0, Raw Meat Ingot
 tconevo:edible:1, Cooked Meat Ingot
 fluiddrawers:tank:0, Basic Tank
 fluiddrawers:tank_custom:0, Framed Tank
-tconevo:earth_material_block:0, Pink Slimy Mud
-tconevo:metal_block:0, Wyvern Metal Block
-tconevo:metal_block:1, Draconic Metal Block
-tconevo:metal_block:2, Chaotic Metal Block
-tconevo:metal_block:3, Essence-Infused Metal Block
-tconevo:metal_block:4, Primal Metal Block
-tconevo:metal_block:5, Bound Metal Block
-tconevo:metal_block:6, Sentient Metal Block
-tconevo:metal_block:7, Energium Metal Block
-tconevo:metal_block:8, UU-Metal Block
 tconevo:mana_giver, Internal Item
 tconevo:part_arcane_focus:0, Stone Arcane Focus
 tconevo:part_arcane_focus:0, Silver Arcane Focus
@@ -35551,7 +35561,7 @@ tconevo:part_arcane_focus:0, Platinum Arcane Focus
 tconevo:part_arcane_focus:0, Lumium Arcane Focus
 tconevo:part_arcane_focus:0, Enderium Arcane Focus
 tconevo:tool_sceptre, Sceptre
-ometweaks:kikeridan_capacitor, item.ometweaks.kikeridan_capacitor.name
+ometweaks:kikeridan_capacitor, Kikeridan Capacitor
 ometweaks:neutronium_capacitor, item.ometweaks.neutronium_capacitor.name
 ometweaks:cake_capacitor, Cake Capacitor
 ometweaks:mushroom_capacitor, Mushroomite Capacitor

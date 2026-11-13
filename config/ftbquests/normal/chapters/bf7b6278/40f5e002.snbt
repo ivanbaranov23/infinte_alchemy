@@ -1,0 +1,14 @@
+{
+	x: 3.0d,
+	y: -5.0d,
+	dependencies: [
+		"e9c61b22"
+	],
+	tasks: [{
+		uid: "caab0b6b",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device0"
+		}]
+	}]
+}

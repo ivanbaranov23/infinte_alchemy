@@ -65,7 +65,7 @@ function addFishRec1(fout as IItemStack, cat as IItemStack){
             
     for i in 0 to 6{
         rec.addItemOutput(fout);
-        rec.setChance( 0.75 - (0.05 * i) );
+        rec.setChance( 0.95 - (0.05 * i) );
     }
     
 
@@ -87,7 +87,7 @@ function addFishRec2(fout as IItemStack, cat as IItemStack, fluid as ILiquidStac
             
     for i in 0 to 6{
         rec.addItemOutput(fout);
-        rec.setChance( 0.75 - (0.05 * i) );
+        rec.setChance( 0.95 - (0.05 * i) );
     }
     
 
@@ -118,9 +118,11 @@ addFishRec1(<atum:fish_forsaken>, <harvestcraft:tacoitem>);
 //my
 addFishRec2(<contenttweaker:oil_fish>, <thermalfoundation:bait:1>, <liquid:lubricant> * 100, 1);
 
+addFishRec2(<contenttweaker:basalt_anchovy>, <prodigytech:ash> * 4, <liquid:andesite> * 1000, 1);
 addFishRec2(<contenttweaker:obsidian_trout>, <mekanism:nugget> * 3, <liquid:andesite_magma> * 100, 3);
 addFishRec2(<contenttweaker:fire_jellyfish>, <minecraft:magma>, <liquid:tasty_lava> * 500, 4);
 
+addFishRec2(<contenttweaker:diamond_crab>, <minecraft:emerald>, <liquid:tasty_lava> * 1000, 16);
 
 addFishRec2(<contenttweaker:joker_fish>, <minecraft:fish:2> * 3, <liquid:society> * 2000, 16);
 
@@ -179,7 +181,11 @@ mods.exnihilocreatio.Sieve.addFlintMeshRecipe(<alchemistry:wet_sand>, <biomesopl
 mods.exnihilocreatio.Sieve.addFlintMeshRecipe(<alchemistry:wet_sand>, <biomesoplenty:coral:3>, 0.1);
 
 {
-    mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:oil_fish>, <contenttweaker:artificial_fish>, <liquid:fish_oil> * 4000, 1000 * 1000);
+    mods.thermalexpansion.Transposer.addFillRecipe(
+        <contenttweaker:oil_fish>, 
+        <contenttweaker:artificial_fish>, <liquid:fish_oil> * 4000, 
+        10 * 1000 * 1000
+    );
 
     recipes.addShapeless("ia_cutting_oil_fish", <immersivepetroleum:material> * 2, [
         <harvestcraft:cuttingboarditem>.reuse(),
@@ -189,15 +195,22 @@ mods.exnihilocreatio.Sieve.addFlintMeshRecipe(<alchemistry:wet_sand>, <biomesopl
 
 }
 {
+    //making in roots
     recipes.addShapeless("ia_cutting_diamond_crab", <minecraft:diamond>, [
         <harvestcraft:cuttingboarditem>.reuse(),
         <contenttweaker:diamond_crab>
     ]);
-    scripts.helper.addSawRecipe(<contenttweaker:diamond_crab>, <mekanism:otherdust> * 3);
+    scripts.helper.addSawRecipe(<contenttweaker:diamond_crab>, <mekanism:otherdust> * 2);
 
 
 }
 {//lava
+    mods.thermalexpansion.InductionSmelter.addRecipe(
+        <contenttweaker:obsidian_trout>, 
+        <contenttweaker:artificial_fish>, <netherblocks:crying_obsidian> * 64, 
+        1000 * 1000 * 10
+    );
+
     recipes.addShapeless("ia_cutting_obsidian_trout", <thermalfoundation:material:770> * 2, [
         <harvestcraft:cuttingboarditem>.reuse(),
         <contenttweaker:obsidian_trout>
@@ -209,6 +222,11 @@ mods.exnihilocreatio.Sieve.addFlintMeshRecipe(<alchemistry:wet_sand>, <biomesopl
     );
 
 
+    mods.thermalexpansion.InductionSmelter.addRecipe(
+        <contenttweaker:basalt_anchovy>, 
+        <contenttweaker:artificial_fish>, <contenttweaker:basalt_dust> * 64, 
+        1000 * 1000 * 10
+    );
     recipes.addShapeless("ia_cutting_basalt_anchovy", <contenttweaker:basalt_dust> * 2, [
         <harvestcraft:cuttingboarditem>.reuse(),
         <contenttweaker:basalt_anchovy>
@@ -216,6 +234,11 @@ mods.exnihilocreatio.Sieve.addFlintMeshRecipe(<alchemistry:wet_sand>, <biomesopl
     scripts.helper.addSawRecipe(<contenttweaker:basalt_anchovy>, <contenttweaker:basalt_dust> * 4);
 
     
+    recipes.addShaped("ia_fire_jellyfish", <contenttweaker:fire_jellyfish>, [
+        [null, <harvestcraft:jellyfishrawitem>, null], 
+        [<harvestcraft:jellyfishrawitem>, <liquid:high_heat_lava> * 1000, <harvestcraft:jellyfishrawitem>], 
+        [null, <harvestcraft:jellyfishrawitem>, null]
+    ]);
     recipes.addShapeless("ia_cutting_fire_jellyfish", <minecraft:blaze_powder> * 3, [
         <harvestcraft:cuttingboarditem>.reuse(),
         <contenttweaker:fire_jellyfish>

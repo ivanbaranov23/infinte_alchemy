@@ -1,0 +1,18 @@
+{
+	x: 16.5d,
+	y: 1.0d,
+	text: [
+		"Made from top grade rock crystal"
+	],
+	dependencies: [
+		"501a09f7",
+		"6a0dc85f"
+	],
+	tasks: [{
+		uid: "32e68933",
+		type: "item",
+		items: [{
+			item: "contenttweaker:prism"
+		}]
+	}]
+}

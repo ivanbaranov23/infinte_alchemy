@@ -52,22 +52,22 @@ furnace.addRecipe(<taiga:jauxum_nugget> * 3, <oreberries:jauxum_oreberry_bush>);
 
 for liq, ansddifn in {
     <liquid:stone> * 576: {
-        <oreberries:iron_oreberry> * 2:     <exnihilocreatio:item_ore_iron>,
-        <oreberries:copper_oreberry> * 2:   <exnihilocreatio:item_ore_copper>,
-        <oreberries:tin_oreberry> * 2:      <exnihilocreatio:item_ore_tin>,
-        <oreberries:aluminum_oreberry> * 2: <exnihilocreatio:item_ore_aluminum>,
-        <oreberries:nickel_oreberry> * 2:   <exnihilocreatio:item_ore_nickel>,
-        <oreberries:zinc_oreberry> * 2:     <exnihilocreatio:item_ore_zinc>,
+        <oreberries:iron_oreberry>:     <exnihilocreatio:item_ore_iron>,
+        <oreberries:copper_oreberry>:   <exnihilocreatio:item_ore_copper>,
+        <oreberries:tin_oreberry>:      <exnihilocreatio:item_ore_tin>,
+        <oreberries:aluminum_oreberry>: <exnihilocreatio:item_ore_aluminum>,
+        <oreberries:nickel_oreberry>:   <exnihilocreatio:item_ore_nickel>,
+        <oreberries:zinc_oreberry>:     <exnihilocreatio:item_ore_zinc>,
 
-        <oreberries:cobalt_oreberry> * 2:   <exnihilocreatio:item_ore_cobalt>,
-        <oreberries:ardite_oreberry> * 2:   <exnihilocreatio:item_ore_ardite>,
-        <oreberries:antimony_oreberry> * 2: <contenttweaker:antimony_pieces>
+        <oreberries:cobalt_oreberry>:   <exnihilocreatio:item_ore_cobalt>,
+        <oreberries:ardite_oreberry>:   <exnihilocreatio:item_ore_ardite>,
+        <oreberries:antimony_oreberry>: <contenttweaker:antimony_pieces>
     },
     <liquid:concrete> * 1000: {
-        <oreberries:gold_oreberry> * 2:     <exnihilocreatio:item_ore_gold>,
-        <oreberries:silver_oreberry> * 2:   <exnihilocreatio:item_ore_silver>,
-        <oreberries:osmium_oreberry> * 2:   <exnihilocreatio:item_ore_osmium>,
-        <oreberries:lead_oreberry> * 2:     <exnihilocreatio:item_ore_lead>,
+        <oreberries:gold_oreberry>:     <exnihilocreatio:item_ore_gold>,
+        <oreberries:silver_oreberry>:   <exnihilocreatio:item_ore_silver>,
+        <oreberries:osmium_oreberry>:   <exnihilocreatio:item_ore_osmium>,
+        <oreberries:lead_oreberry>:     <exnihilocreatio:item_ore_lead>,
     }
 } as IItemStack[IItemStack][ILiquidStack] {
     for berry,piece in ansddifn{
@@ -75,6 +75,9 @@ for liq, ansddifn in {
             piece,
             berry, liq,
             2000
+        );
+        mods.tconstruct.Casting.addTableRecipe(
+            piece, berry, liq, liq.amount, true
         );
     }
 }

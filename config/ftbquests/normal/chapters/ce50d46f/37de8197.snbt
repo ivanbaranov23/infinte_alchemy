@@ -1,6 +1,6 @@
 {
-	x: 25.5d,
-	y: 5.0d,
+	x: 27.5d,
+	y: 9.0d,
 	dependencies: [
 		"6d856180"
 	],
@@ -11,5 +11,10 @@
 		items: [{
 			item: "modularmachinery:blockparallelcontroller 1 2"
 		}]
+	}],
+	rewards: [{
+		uid: "1cd00360",
+		type: "item",
+		item: "modularmachinery:blockparallelcontroller 1 2"
 	}]
 }

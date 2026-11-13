@@ -1,6 +1,9 @@
 {
-	x: 21.5d,
-	y: 0.0d,
+	x: 22.5d,
+	y: -1.0d,
+	text: [
+		"A mirror for Weakly Interacting Massive Particles"
+	],
 	dependencies: [
 		"38fb3e1a",
 		"ed1b38d9"

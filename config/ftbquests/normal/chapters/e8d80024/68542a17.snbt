@@ -6,6 +6,7 @@
 		"215bf48d",
 		"aa653386"
 	],
+	optional: true,
 	tasks: [{
 		uid: "1cf29557",
 		type: "item",

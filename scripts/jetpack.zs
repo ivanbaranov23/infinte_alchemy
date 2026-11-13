@@ -34,7 +34,7 @@ recipes.remove(<simplyjetpacks:metaitemmods:20>);
 recipes.addShaped("ia_te_thruster1", <simplyjetpacks:metaitemmods:20>, [
 	[<ore:plateLead>, <enderio:block_reservoir>, <ore:plateLead>], 
 	[<immersiveengineering:metal_device0:5>, <immersiveengineering:metal_decoration0:6>, <immersiveengineering:metal_device0:5>], 
-	[<ore:plateLead>, <ore:gearRedstoneAlloy>, <ore:plateLead>]
+	[<ore:plateLead>, <moreplates:red_alloy_gear>, <ore:plateLead>]
 ]);
 recipes.remove(<simplyjetpacks:metaitemmods:21>);
 recipes.addShaped("ia_te_thruster2", <simplyjetpacks:metaitemmods:21>, [

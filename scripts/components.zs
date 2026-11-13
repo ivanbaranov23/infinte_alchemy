@@ -1166,16 +1166,28 @@ mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:power_core_active
 	);
 }
 
-scripts.content_machines.addAssemblerRecipe(
-	[<contenttweaker:nuke>], 
-	[
-		<contenttweaker:rtg> * 3,
-		<contenttweaker:irradiated_compound> * 64,
-		<contenttweaker:neutronium_mirror> * 24,
-		<contenttweaker:secure_switch>
-	], null,
-	20, 10000
-);
+{//nukes
+	scripts.content_machines.addAssemblerRecipe(
+		[<contenttweaker:nuke>], 
+		[
+			<contenttweaker:rtg> * 3,
+			<contenttweaker:irradiated_compound> * 64,
+			<contenttweaker:neutronium_mirror> * 24,
+			<contenttweaker:secure_switch>
+		], null,
+		20, 10000
+	);
+	scripts.content_machines.addAssemblerRecipe(
+		[<contenttweaker:nuke2>], 
+		[
+			<contenttweaker:nuke> * 4,
+			<contenttweaker:dark_matter> * 16,
+			<contenttweaker:plutonium_block> * 64,
+			<contenttweaker:octonitrocubane> * 64
+		], null,
+		20, 10000
+	);
+}
 
 {//grinding wheel
 	scripts.content_machines.addFluidAlloyerRecipe(
@@ -1683,6 +1695,12 @@ mods.actuallyadditions.Empowerer.addRecipe(
 		30, 256
 	);
 }
+recipes.addShaped("ia_electric_core", <contenttweaker:electric_core>, [
+	[null, <contenttweaker:ev_coil>, null], 
+	[<contenttweaker:ev_coil>, <contenttweaker:rune_lightning>, <contenttweaker:ev_coil>], 
+	[null, <contenttweaker:ev_coil>, null]
+]);
+
 mods.enderio.AlloySmelter.addRecipe(<contenttweaker:medical_alloy_coil>, 
     [
         <contenttweaker:medical_alloy_wire> * 16,
@@ -1703,11 +1721,6 @@ scripts.content_machines.addAssemblerRecipe(
         <contenttweaker:imperomite_catalyst> * 2
     ], <liquid:tignalum> * 576, 40, 10000
 );
-/*recipes.addShaped("ia_conductive_alloy_coil", <contenttweaker:conductive_alloy_coil>, [
-	[<contenttweaker:conductive_alloy_wire>, <contenttweaker:tungsten_coil>, <contenttweaker:conductive_alloy_wire>], 
-	[<immersiveengineering:wirecoil:2>, <botania:manaresource:3>, <immersiveengineering:wirecoil:2>], 
-	[<contenttweaker:conductive_alloy_wire>, <contenttweaker:tungsten_coil>, <contenttweaker:conductive_alloy_wire>]
-]);*/
 
 
 mods.mekanism.reaction.addRecipe(
@@ -1812,7 +1825,8 @@ mods.mekanism.reaction.addRecipe(
 
         rec.addItemInput(<contenttweaker:carminium_sheet> * 8);
         rec.addItemInput(<contenttweaker:perfect_mirror_array>);
-        rec.addItemInput(<extendedcrafting:singularity:35> * 2);
+        rec.addItemInput(<extendedcrafting:singularity:35> * 1);
+		rec.addItemInput(<contenttweaker:irco> * 256);
 		rec.addItemInput(<contenttweaker:satellite_plating_base2> * 3);
         rec.addItemInput(<contenttweaker:explosion_device_full> * 4);
 
@@ -2191,7 +2205,7 @@ scripts.content_machines.addAssemblerRecipe(
 			<botania:manaresource:22> * 3,
 			<contenttweaker:advanced_circuit_plate> * 4,
 			<contenttweaker:conductive_alloy_coil> * 2
-		], 50000
+		], 500000
 	);
 
 	mods.botania.RuneAltar.addRecipe(<contenttweaker:very_advanced_circuit>,
@@ -2377,7 +2391,7 @@ scripts.content_machines.addAssemblerRecipe(
 			<contenttweaker:cursed_skull> * 5,
 			<contenttweaker:cursed_frame>,
 			<contenttweaker:laser> * 4,
-			<extendedcrafting:storage:2> * 4,
+			<additionalcompression:itemnetherstar_compressed> * 4,
 			<contenttweaker:tablet_evil> * 3,
 			<contenttweaker:secure_switch>
 		], [
@@ -2441,6 +2455,37 @@ scripts.content_machines.addAssemblerRecipe(
 );
 
 {//space
+	scripts.content_machines.addAssemblerRecipe(
+		[<contenttweaker:satellite_chip>.withTag({data: "none"})], 
+		[
+			<contenttweaker:star_polymer>,
+			<contenttweaker:elf_mana_circuit> * 2,
+			<contenttweaker:neuronium_plate>,
+			<contenttweaker:nitinol_wire> * 4,
+			<contenttweaker:conductive_alloy_wire> * 16,
+			<contenttweaker:gambrosium_processor> * 4
+		],
+		<liquid:polyethylene> * 1000, 40, 4096
+	);
+    recipes.addShapeless("ia_sat_chip_reset", <contenttweaker:satellite_chip>.withTag({data: "none"}),
+        [<contenttweaker:satellite_chip>]
+    );
+
+	{
+		var rec = RecipeBuilder.newBuilder("space_circuit1", "space_assembler", 200);
+		rec.addEnergyPerTickInput(10 * 1000 * 1000);
+
+		rec.addFluidInput(<liquid:circuit> * 10000);
+		rec.addFluidInput(<liquid:alien_polymer> * 10000);
+		rec.addFluidInput(<liquid:rocket_fuel> * 10000);
+
+		rec.addItemInput(<contenttweaker:satellite_chip>);
+		rec.addItemInput(<contenttweaker:layered_processor> * 16);
+		rec.addItemInput(<contenttweaker:entangled_matter> * 4);
+		
+		rec.addItemOutput(<contenttweaker:circuit1>);
+		rec.build();
+	}
 
 	infuser.addRecipe("SARAHANIUM", 20, <contenttweaker:circuit1> * 3, <contenttweaker:circuit3>);
 

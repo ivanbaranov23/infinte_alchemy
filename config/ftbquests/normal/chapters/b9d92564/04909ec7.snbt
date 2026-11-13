@@ -1,0 +1,11 @@
+{
+	x: -3.0d,
+	y: 5.0d,
+	tasks: [{
+		uid: "3cbad4bc",
+		type: "item",
+		items: [{
+			item: "contenttweaker:phantasmagorial_star"
+		}]
+	}]
+}

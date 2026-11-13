@@ -1,6 +1,6 @@
 {
-	x: 16.5d,
-	y: 0.0d,
+	x: 17.5d,
+	y: -1.0d,
 	dependencies: [
 		"b031a7e7"
 	],
@@ -10,5 +10,10 @@
 		items: [{
 			item: "contenttweaker:perfect_mirror"
 		}]
+	}],
+	rewards: [{
+		uid: "976444f5",
+		type: "item",
+		item: "contenttweaker:perfect_mirror"
 	}]
 }

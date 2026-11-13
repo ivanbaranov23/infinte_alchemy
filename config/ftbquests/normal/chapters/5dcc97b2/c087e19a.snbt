@@ -1,0 +1,14 @@
+{
+	x: 2.0d,
+	y: -5.0d,
+	dependencies: [
+		"e1b0494b"
+	],
+	tasks: [{
+		uid: "9a272a7f",
+		type: "item",
+		items: [{
+			item: "mysticalagriculture:sulfur_seeds"
+		}]
+	}]
+}

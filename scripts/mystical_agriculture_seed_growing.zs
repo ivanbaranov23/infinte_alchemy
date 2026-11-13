@@ -62,7 +62,7 @@ addSeeds(<mysticalagriculture:sky_stone_essence>, <mysticalagriculture:sky_stone
 
 addSeeds(<mysticalagriculture:fertilizer_essence>, <mysticalagriculture:fertilizer_seeds>, 1);
 
-//t1 metals
+//tier 2
 addSeeds(<mysticalagriculture:iron_essence>, <mysticalagriculture:iron_seeds>, 2);
 addSeeds(<mysticalagriculture:copper_essence>, <mysticalagriculture:copper_seeds>, 2);
 addSeeds(<mysticalagriculture:tin_essence>, <mysticalagriculture:tin_seeds>, 2);
@@ -79,16 +79,26 @@ addSeeds(<mysticalagriculture:jauxum_essence>, <mysticalagriculture:jauxum_seeds
 
 addSeeds(<mysticalagriculture:saltpeter_essence>, <mysticalagriculture:saltpeter_seeds>, 2);
 addSeeds(<mysticalagriculture:silicon_essence>, <mysticalagriculture:silicon_seeds>, 2);
+addSeeds(<mysticalagriculture:sulfur_essence>, <mysticalagriculture:sulfur_seeds>, 2);
 
 addSeeds(<mysticalagriculture:coal_essence>, <mysticalagriculture:coal_seeds>, 2);
 addSeeds(<mysticalagriculture:nether_quartz_essence>, <mysticalagriculture:nether_quartz_seeds>, 2);
 addSeeds(<mysticalagriculture:certus_quartz_essence>, <mysticalagriculture:certus_quartz_seeds>, 2);
 addSeeds(<mysticalagriculture:lapis_lazuli_essence>, <mysticalagriculture:lapis_lazuli_seeds>, 2);
+addSeeds(<mysticalagriculture:jade_essence>, <mysticalagriculture:jade_seeds>, 2);
 
+addSeeds(<mysticalagriculture:redstone_essence>, <mysticalagriculture:redstone_seeds>, 2);
+addSeeds(<mysticalagriculture:electrotine_essence>, <mysticalagriculture:electrotine_seeds>, 2);
+addSeeds(<mysticalagriculture:glowstone_essence>, <mysticalagriculture:glowstone_seeds>, 2);
+addSeeds(<mysticalagriculture:grains_of_infinity_essence>, <mysticalagriculture:grains_of_infinity_seeds>, 2);
 
+//tier 3
 addSeeds(<mysticalagriculture:gold_essence>, <mysticalagriculture:gold_seeds>, 3);
 addSeeds(<mysticalagriculture:osmium_essence>, <mysticalagriculture:osmium_seeds>, 3);
 addSeeds(<mysticalagriculture:osram_essence>, <mysticalagriculture:osram_seeds>, 3);
+
+
+//tier 4
 
 addSeeds(<mysticalagriculture:palladium_essence>, <mysticalagriculture:palladium_seeds>, 4);
 

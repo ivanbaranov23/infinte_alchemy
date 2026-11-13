@@ -141,6 +141,9 @@ key.draconicevolution.toggleShields
 key.draconicevolution.toggleDislocator
 key.draconicevolution.toolConfig
 
+ESM:Legacy
+Open sound muffler screen
+
 key.effortlessbuilding.category
 key.effortlessbuilding.altplacement.desc
 key.effortlessbuilding.hud.desc
@@ -316,6 +319,12 @@ key.toolbelt.cycle.right
 
 Universal Tweaks
 keybind.universaltweaks.clear_toasts
+
+visualores.keycategory
+visualores.key.action
+visualores.button.neromantic
+visualores.button.excavator
+visualores.button.starlight
 
 Xtones
 key.xtones.scroll

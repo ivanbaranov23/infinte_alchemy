@@ -37,3 +37,11 @@ tile.ma.jauxum_crop.name=Jauxum Crop
 item.ma.palladium_essence.name=Palladium Essence
 item.ma.palladium_seed.name=Palladium Seeds
 tile.ma.palladium_crop.name=Palladium Crop
+
+item.ma.prometheum_essence.name=Prometheum Essence
+item.ma.prometheum_seed.name=Prometheum Seeds
+tile.ma.prometheum_crop.name=Prometheum Crop
+
+item.ma.eezo_essence.name=Eezo Essence
+item.ma.eezo_seed.name=Eezo Seeds
+tile.ma.eezo_crop.name=Eezo Crop

@@ -1,0 +1,14 @@
+{
+	x: -1.0d,
+	y: 7.0d,
+	dependencies: [
+		"04909ec7"
+	],
+	tasks: [{
+		uid: "6ecc8c7b",
+		type: "item",
+		items: [{
+			item: "contenttweaker:phantasmagorial_dust"
+		}]
+	}]
+}

@@ -8,7 +8,7 @@
 		uid: "0cd409a6",
 		type: "item",
 		items: [{
-			item: "contenttweaker:dicyclopentadiene"
+			item: "contenttweaker:cyclopentadiene"
 		}]
 	}]
 }

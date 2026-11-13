@@ -1,6 +1,6 @@
 {
 	x: 23.5d,
-	y: 8.0d,
+	y: 7.0d,
 	dependencies: [
 		"bd6cbf81"
 	],

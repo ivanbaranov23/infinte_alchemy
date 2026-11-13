@@ -1,0 +1,14 @@
+{
+	x: 5.5d,
+	y: -6.5d,
+	dependencies: [
+		"45788cd6"
+	],
+	tasks: [{
+		uid: "59f3eee3",
+		type: "item",
+		items: [{
+			item: "mysticalagriculture:jade_seeds"
+		}]
+	}]
+}

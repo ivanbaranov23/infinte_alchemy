@@ -124,6 +124,7 @@ addFluidConv(<alchemistry:compound:213>, <liquid:formaldehyde>);
 
 addFluidConv(<contenttweaker:tartaric_acid>, <liquid:tartaric_acid>);
 addFluidConv(<contenttweaker:ethylene_oxide>, <liquid:ethylene_oxide>);
+<contenttweaker:ethylene_oxide>.addTooltip("C₂H₄O");
 
 addItemConv(<contenttweaker:starch>, <alchemistry:compound:19>, 8);
 addItemConv(<contenttweaker:sodium_bicarbonate>, <alchemistry:compound:220>, 8);
@@ -151,6 +152,11 @@ addItemConv(<contenttweaker:sodium_bicarbonate>, <alchemistry:compound:220>, 8);
     addChemicalRecipe(
         [<contenttweaker:pph3>, <alchemistry:compound:6> * 6],
         [<contenttweaker:chlorobenzene> * 3, <alchemistry:compound:1206>, <alchemistry:element:11> * 6],
+        []
+    );
+    addChemicalRecipe(
+        [<contenttweaker:pph3>, <alchemistry:compound:216> * 3],
+        [<alchemistry:compound:1206>, <contenttweaker:phli> * 3],
         []
     );
     <contenttweaker:pph3>.addTooltip("PPh₃");
@@ -300,12 +306,14 @@ addItemConv(<contenttweaker:sodium_bicarbonate>, <alchemistry:compound:220>, 8);
         [<contenttweaker:cyclohexene>, <alchemistry:element:1> * 2],
         [<extendedcrafting:singularity_custom:30>]
     );
+    <contenttweaker:cyclohexane>.addTooltip("C₆H₁₂");
 
     addChemicalRecipe(
         [<contenttweaker:cyclohexene>],
         [<contenttweaker:benzene>, <alchemistry:element:1> * 4],
         [<extendedcrafting:singularity_custom:30>]
     );
+    <contenttweaker:cyclohexene>.addTooltip("C₆H₁₀");
 
     addChemicalRecipe(
         [<contenttweaker:pcy3>, <alchemistry:compound:501>],
@@ -320,6 +328,8 @@ addItemConv(<contenttweaker:sodium_bicarbonate>, <alchemistry:compound:220>, 8);
         [<contenttweaker:cyclohexene>, <contenttweaker:h2o2> * 4],
         []
     );
+    <contenttweaker:adipic_acid>.addTooltip("C₆H₁₀O₄");
+    <contenttweaker:adipic_acid>.addTooltip("COOH-C₄H₈-COOH");
 }
 {//H2IMes
     addChemicalRecipe(
@@ -518,6 +528,7 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
         [<contenttweaker:ethylantrahydroquinone>, <alchemistry:element:8> * 2],
         []
     );
+    <contenttweaker:h2o2>.addTooltip("H₂O₂");
 }
 {//dioxane
     addChemicalRecipe(
@@ -531,6 +542,21 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
         [<alchemistry:compound:211>]
     );
 
+}
+{//furan
+    addChemicalRecipe(
+        [<contenttweaker:maleic_anhydride>, <alchemistry:compound:7> * 4],
+        [<alchemistry:compound:37>, <alchemistry:element:8> * 7],
+        [<contenttweaker:vpo>]
+    );
+    <contenttweaker:maleic_anhydride>.addTooltip("C₄H₂O₃");
+
+    addChemicalRecipe(
+        [<contenttweaker:tetrahydrofuran>, <alchemistry:compound:7> * 2],
+        [<contenttweaker:maleic_anhydride>, <alchemistry:element:1> * 8],
+        []
+    );
+    <contenttweaker:tetrahydrofuran>.addTooltip("C₄H₈O");
 }
 {//cubane
     addChemicalRecipe(
@@ -637,8 +663,27 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
     );
     <contenttweaker:phli>.addTooltip("PhLi");
 }
+{//carbon
+    Combiner.removeRecipe(<alchemistry:compound:225>);
+    Combiner.addRecipe(<alchemistry:compound:225>, [
+        null, <alchemistry:element:6>, <alchemistry:element:8> * 2
+    ]);
+
+    Combiner.removeRecipe(<alchemistry:compound:12>);
+    Combiner.addRecipe(<alchemistry:compound:12>, [
+        null, null, <alchemistry:element:6>, <alchemistry:element:8> * 3
+    ]);
+}
 {//sodium
     addItemConv(<contenttweaker:nacn>, <alchemistry:compound:223>, 8);
+
+    addChemicalRecipe(
+        [<contenttweaker:nacp>, <alchemistry:element:1> * 2],
+        [<alchemistry:compound:517>, <contenttweaker:cyclopentadiene>],
+        []
+    );
+    <contenttweaker:nacp>.addTooltip("NaC₅H₅");
+    <contenttweaker:nacp>.addTooltip("NaCp");
 }
 {//phosporous
     addFluidConv(<alchemistry:compound:217>, <liquid:phosphoric_acid>);
@@ -669,6 +714,14 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
     addItemConv(<contenttweaker:quicklime>, <alchemistry:compound:218>);
     addItemConv(<contenttweaker:monocalcium_phosphate>, <alchemistry:compound:222>);
 }
+{//vanadium
+     addChemicalRecipe(
+        [<contenttweaker:vpo>, <alchemistry:compound:7> * 3, <alchemistry:element:8>],
+        [<alchemistry:compound:503>, <alchemistry:compound:217> * 2],
+        [<alchemistry:compound:26>]
+    );
+    <contenttweaker:vpo>.addTooltip("(VO)₂P₂O₇");
+}
 {//germanium
 
 }
@@ -683,6 +736,7 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
         [<contenttweaker:cyclohexene>, <alchemistry:compound:502>],
         []
     );
+    <contenttweaker:cyclohexyl_bromide>.addTooltip("(CH₂)₅CHBr");
 
     Combiner.addRecipe(<contenttweaker:dibromoethane>, [
         <alchemistry:element:35> * 2, <alchemistry:compound:205>
@@ -727,6 +781,8 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
         [<alchemistry:compound:509>, <contenttweaker:phli> * 3],
         []
     );
+    <contenttweaker:ph3sb>.addTooltip("SbPh₃");
+
     Combiner.addRecipe(<contenttweaker:ph3sbcl2>, [
         <contenttweaker:ph3sb>, <alchemistry:element:17> * 2
     ]);
@@ -754,6 +810,14 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
         ]
     );
 }
+{//zirconium ₀₁₂₃₄₅₆₇₈₉
+    addChemicalRecipe(
+        [<contenttweaker:cp2zrcl2>, <alchemistry:compound:6> * 2],
+        [<alchemistry:compound:505>, <contenttweaker:nacp> * 2],
+        [<contenttweaker:tetrahydrofuran>]
+    );
+    <contenttweaker:cp2zrcl2>.addTooltip("Cp₂ZrCl₂");
+}
 {//iodine
     Dissolver.addRecipe(<contenttweaker:iodine>, false, 1,
         [
@@ -780,8 +844,16 @@ addChemicalRecipe([<contenttweaker:methylamine>], [
 {//cerium
     mods.mekanism.compressor.addRecipe(<alchemistry:ingot:58>, <gas:oxygen>, <contenttweaker:ceria>);
 }
+{//iridium
+    addChemicalRecipe(
+        [<contenttweaker:irco>, <alchemistry:compound:225> * 6, <alchemistry:compound:203> * 12],
+        [<alchemistry:compound:519> * 4, <alchemistry:compound:518> * 18, <alchemistry:compound:7> * 6],
+        [<extendedcrafting:singularity_custom:88>]
+    );
+    <contenttweaker:irco>.addTooltip("Ir₄(CO)₁₂");
+}
 {//mercury
-    
+
 }
 
 {//ruthenium thing
@@ -851,10 +923,17 @@ mods.mekanism.reaction.addRecipe(
 
     scripts.content_machines.addBioAssemblerRecipe(
         [<contenttweaker:self_healing_polymer>], null, 
-        [<contenttweaker:star_polymer> * 3, <contenttweaker:dicyclopentadiene> * 16, <contenttweaker:grubbs2> * 16], [
+        [<contenttweaker:star_polymer> * 3, <contenttweaker:dicyclopentadiene> * 16, <contenttweaker:grubbs2> * 16, <contenttweaker:living_steel_plate>], [
             <liquid:dragon_yolk> * 2000,
 
         ], null,
         20, 1000000
+    );
+}
+{//neutronium
+    Dissolver.addRecipe(<contenttweaker:neutronium_dust>, false, 1,
+        [
+            [100, <contenttweaker:neutronium_element> * 4]
+        ]
     );
 }

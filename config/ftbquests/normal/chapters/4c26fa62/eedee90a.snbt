@@ -1,0 +1,14 @@
+{
+	x: -4.0d,
+	y: -0.5d,
+	dependencies: [
+		"7bc682a4"
+	],
+	tasks: [{
+		uid: "b707e021",
+		type: "item",
+		items: [{
+			item: "contenttweaker:cp2zrcl2"
+		}]
+	}]
+}

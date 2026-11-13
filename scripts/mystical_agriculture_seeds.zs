@@ -164,13 +164,19 @@ var seed_items as IItemStack[][IItemStack][int] = {
         <mysticalagriculture:jauxum_seeds>: [<extendedcrafting:singularity_custom:86> * 4, <mysticalagriculture:iron_essence> * 64],
 
         <mysticalagriculture:saltpeter_seeds>: [<thermalfoundation:material:772> * 256, <thermalfoundation:material:1026> * 256],
-        <mysticalagriculture:silicon_seeds>: [<projectred-core:resource_item:301> * 64, <mysticalagriculture:saltpeter_essence> * 64],
+        <mysticalagriculture:silicon_seeds>: [<appliedenergistics2:material:5> * 256, <projectred-core:resource_item:301> * 64, <mysticalagriculture:saltpeter_essence> * 64],
+        <mysticalagriculture:sulfur_seeds>: [<thermalfoundation:material:771> * 256, <contenttweaker:cool_sulfur> * 64, <mysticalagriculture:saltpeter_essence> * 64],
 
         <mysticalagriculture:coal_seeds>: [<extendedcrafting:singularity> * 4],
         <mysticalagriculture:nether_quartz_seeds>: [<extendedcrafting:singularity_custom:25> * 4, <mysticalagriculture:coal_essence> * 64, <mysticalagriculture:nether_essence> * 64],
         <mysticalagriculture:certus_quartz_seeds>: [<extendedcrafting:singularity_custom:26> * 4, <mysticalagriculture:coal_essence> * 64],
         <mysticalagriculture:lapis_lazuli_seeds>: [<extendedcrafting:singularity:2> * 4, <mysticalagriculture:coal_essence> * 64],
+        <mysticalagriculture:jade_seeds>: [<extendedcrafting:singularity_custom:6> * 4, <mysticalagriculture:coal_essence> * 64],
 
+        <mysticalagriculture:redstone_seeds>: [<extendedcrafting:singularity:3> * 4, <mysticalagriculture:saltpeter_essence> * 64],
+        <mysticalagriculture:electrotine_seeds>: [<extendedcrafting:singularity_custom:28> * 4, <mysticalagriculture:redstone_essence> * 64],
+        <mysticalagriculture:glowstone_seeds>: [<extendedcrafting:singularity:4> * 4, <mysticalagriculture:redstone_essence> * 64],
+        <mysticalagriculture:grains_of_infinity_seeds>: [<enderio:item_material:20> * 256, <mysticalagriculture:redstone_essence> * 64]
     },
     3: {
         <mysticalagriculture:gold_seeds>: [<extendedcrafting:singularity:5> * 4],

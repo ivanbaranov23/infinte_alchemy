@@ -291,6 +291,16 @@ function addRuneRecipes(rune as IItemStack, cracked as IItemStack, inps as IIngr
         );
     }*/
 }
+{//other
+    addRuneRecipes(<contenttweaker:rune_glass>, <contenttweaker:rune_glass_cracked>, [
+        <contenttweaker:reagent_glass>,
+        <contenttweaker:glass_star>,
+        <contenttweaker:zirconium_lens>,
+        <contenttweaker:shadowglass_block>,
+        <mekanism:machineblock2:13>
+    ], 1, 50000);
+}
+
 
 {
     RuneAltar.addRecipe(<botaniverse:morerune>, [

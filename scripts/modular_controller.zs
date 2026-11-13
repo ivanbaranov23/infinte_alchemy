@@ -459,7 +459,19 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <modularmachinery:satellite_lau
 	rec.build();
 }
 
-
+{
+	mods.extendedcrafting.TableCrafting.addShaped(0, <modularmachinery:neutronium_maker_controller>, [
+		[<contenttweaker:ma_essence7>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:ma_essence7>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <contenttweaker:vanadium_alloy_block>, <avaritia:resource:2>, <contenttweaker:phantasmagorial_dust>, <avaritia:resource:2>, <contenttweaker:vanadium_alloy_block>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <avaritia:resource:2>, <contenttweaker:electricium>, <contenttweaker:electricium>, <contenttweaker:electricium>, <avaritia:resource:2>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <contenttweaker:phantasmagorial_dust>, <contenttweaker:electricium>, <contenttweaker:chemical_core>, <contenttweaker:electricium>, <contenttweaker:phantasmagorial_dust>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <avaritia:resource:2>, <contenttweaker:electricium>, <contenttweaker:electricium>, <contenttweaker:electricium>, <avaritia:resource:2>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <contenttweaker:vanadium_alloy_block>, <avaritia:resource:2>, <contenttweaker:phantasmagorial_dust>, <avaritia:resource:2>, <contenttweaker:vanadium_alloy_block>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+		[<contenttweaker:ma_essence7>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:ma_essence7>]
+	]);
+}
 
 
 //whack

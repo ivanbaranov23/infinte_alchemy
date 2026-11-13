@@ -1,0 +1,14 @@
+{
+	x: 17.5d,
+	y: 5.0d,
+	dependencies: [
+		"501a09f7"
+	],
+	tasks: [{
+		uid: "4d967487",
+		type: "item",
+		items: [{
+			item: "modularmachinery:space_assembler_controller"
+		}]
+	}]
+}

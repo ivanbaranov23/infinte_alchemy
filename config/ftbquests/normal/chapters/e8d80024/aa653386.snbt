@@ -8,6 +8,7 @@
 		"6c1559c4",
 		"f7bd3a5e"
 	],
+	optional: true,
 	tasks: [{
 		uid: "6df2ec76",
 		type: "item",

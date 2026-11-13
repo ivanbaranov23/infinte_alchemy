@@ -1,4 +1,5 @@
 {
+	icon: "modularmachinery:fish_tank_controller",
 	x: 10.0d,
 	y: -3.0d,
 	dependencies: [
@@ -10,6 +11,27 @@
 		type: "item",
 		items: [{
 			item: "modularmachinery:fish_tank_controller"
+		}]
+	},
+	{
+		uid: "b1e9f96c",
+		type: "item",
+		items: [{
+			item: "chisel:glass 1 9"
+		}]
+	},
+	{
+		uid: "1f23dad1",
+		type: "item",
+		items: [{
+			item: "alchemistry:wet_sand"
+		}]
+	},
+	{
+		uid: "e6925740",
+		type: "item",
+		items: [{
+			item: "minecraft:sea_lantern"
 		}]
 	}]
 }

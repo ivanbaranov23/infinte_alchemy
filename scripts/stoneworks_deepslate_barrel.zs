@@ -96,6 +96,7 @@ for ore,sing in {
     <taiga:eezo_ore>: <extendedcrafting:singularity_custom:34>,
     <atum:relic_ore>: <extendedcrafting:singularity_custom:32>,
     <netherendingores:ore_other_1:6>: <extendedcrafting:singularity_custom:36>,
+    <erebus:ore_jade>: <extendedcrafting:singularity_custom:6>,
 
     <contenttweaker:germanium_ore>: <extendedcrafting:singularity_custom:102>,
     <contenttweaker:arsenic_ore>: <extendedcrafting:singularity_custom:111>,

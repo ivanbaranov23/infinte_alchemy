@@ -552,7 +552,8 @@ recipes.addShaped("ia_hot_energion", <contenttweaker:hot_energion> * 8, [
 	rotarygrinder.addRecipe(<contenttweaker:duraluminum_ingot>, <contenttweaker:duraluminum_dust>); //duraluminum
 	rotarygrinder.addRecipe(<contenttweaker:watertight_steel_ingot>, <contenttweaker:watertight_steel_dust>); //watertight_steel
 
-	rotarygrinder.addRecipe(<minecraft:dye:4>, <enderio:item_material:32>);						//manyullyn
+	rotarygrinder.addRecipe(<minecraft:dye:4>, <enderio:item_material:32>);						//lapis
+	rotarygrinder.addRecipe(<erebus:materials:1>, <contenttweaker:jade_dust>);					//jade
 }
 {//m reass
 	magneticreassembler.addRecipe(<enderio:item_material:32>, <minecraft:dye:4>);

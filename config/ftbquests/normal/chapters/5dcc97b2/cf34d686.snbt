@@ -1,0 +1,14 @@
+{
+	x: 2.0d,
+	y: -7.0d,
+	dependencies: [
+		"a0cef8fe"
+	],
+	tasks: [{
+		uid: "3bcc1081",
+		type: "item",
+		items: [{
+			item: "mysticalagriculture:glowstone_seeds"
+		}]
+	}]
+}

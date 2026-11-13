@@ -58,6 +58,10 @@ import mods.modularmachinery.RecipeBuilder;
         <contenttweaker:ldpe>, <liquid:liquidoxygen> * 100, <gas:ethene> * 50, 
         null, <gas:polyethylene> * 25, 50000, 60
     );
+    mods.mekanism.reaction.addRecipe(
+        <contenttweaker:cp2zrcl2>, <liquid:liquidoxygen> * 1000, <gas:ethene> * 500, 
+        <contenttweaker:cp2zrcl2>, <gas:polyethylene> * 1500, 50000, 60
+    );
 }
 
 {//ldpe

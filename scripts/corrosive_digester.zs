@@ -69,7 +69,7 @@ MMEvents.onControllerGUIRender("corrosive_digester", function(event as Controlle
             waste: event.controller.customData.waste.asInt()
         };
     });
-            
+    rec.addRecipeTooltip("+10 to corrosiveness");
 
     rec.build();
 }
@@ -88,6 +88,7 @@ MMEvents.onControllerGUIRender("corrosive_digester", function(event as Controlle
             waste: 0
         };
     });
+    rec.addRecipeTooltip("resets corrosiveness", "and waste");
             
 
     rec.build();

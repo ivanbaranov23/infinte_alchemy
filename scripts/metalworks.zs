@@ -1431,7 +1431,10 @@ static all_metals as IItemStack[string][string] = {
         ingot: <contenttweaker:orichalcum_ingot>,
         plate: <contenttweaker:orichalcum_plate>,
         gear: <contenttweaker:orichalcum_gear>,
-        block: <contenttweaker:orichalcum_block>
+        block: <contenttweaker:orichalcum_block>,
+
+        element: <alchemistry:element:121>,
+        singularity: <extendedcrafting:singularity_custom:58>
     },
     orichalconite: {
         ingot: <contenttweaker:orichalconite_ingot>,
@@ -3375,7 +3378,7 @@ mods.thermalexpansion.Crucible.addRecipe(<liquid:gravitite> * 144, <aether_legac
                 <contenttweaker:soy_ingot> * 64: 1.25,
 
                 <contenttweaker:duraluminumwood_ingot> * 64: 1.2,
-                <moretcon:ingotrunesteel> * 64: 1.2,
+                <moretcon:ingotrunesteel> * 16: 1.25,
                 <contenttweaker:flower_steel_ingot> * 64: 1.2,
 
                 <contenttweaker:living_steel_ingot> * 32: 1.35,
@@ -4699,6 +4702,13 @@ add3alloy(3, "solar_lubarium", 4,
         <ore:dustDraconium>,
         <enderio:block_infinity_fog>, <liquid:high_heat_lava> * 1000
     ]);
+    recipes.addShapeless("ia_bedrockium_alloy_mix2", <contenttweaker:bedrockium_alloy_mix> * 6, [
+        <contenttweaker:bedrockium_fine_powder>, <contenttweaker:bedrockium_fine_powder>, 
+        <projectred-core:resource_item:200>, <projectred-core:resource_item:201>, 
+        <ore:dustDraconium>,
+        <enderio:block_infinity_fog>, <avaritia:resource:2>, <liquid:high_heat_lava> * 1000
+    ]);
+    
 
     mods.enderio.AlloySmelter.addRecipe(<contenttweaker:bedrockium_alloy_ingot>, 
         [
@@ -5042,7 +5052,18 @@ add3alloy(3, "ender_ingot", 2,
     }
 
     {//conductive alloy
-        mods.bloodmagic.AlchemyTable.addRecipe(<contenttweaker:conductive_alloy_ingot> * 4, 
+        mods.bloodmagic.AlchemyTable.addRecipe(<contenttweaker:conductive_alloy_ingot> * 2, 
+            [
+                <contenttweaker:imperomite_catalyst>,
+                <redstonearsenal:material:224>,
+                <contenttweaker:electricium>,
+                <extendedcrafting:singularity:17>,
+                <extendedcrafting:singularity_custom:28>,
+                <enderio:block_alloy_endergy:2>
+            ], 
+            50000, 40, 2
+        );
+        mods.bloodmagic.AlchemyTable.addRecipe(<contenttweaker:conductive_alloy_ingot> * 8, 
             [
                 <contenttweaker:super_alloy_base_ingot>,
                 <redstonearsenal:material:224>,
@@ -5419,7 +5440,7 @@ scripts.content_machines.addAdvancedMixerRecipe(
 
     {//neuronium
         mods.extendedcrafting.CombinationCrafting.addRecipe(
-            <contenttweaker:neuronium_ingot> * 2, 1024 * 200, 1024, <contenttweaker:glass_ingot>, 
+            <contenttweaker:neuronium_ingot> * 8, 1024 * 200, 1024, <contenttweaker:glass_ingot>, 
             [
                 <contenttweaker:neuro_crystal>, <contenttweaker:neuro_crystal>,
                 <contenttweaker:chlorasteel_ingot>,
@@ -5431,7 +5452,7 @@ scripts.content_machines.addAdvancedMixerRecipe(
             ]
         );
         mods.extendedcrafting.CombinationCrafting.addRecipe(
-            <contenttweaker:neuronium_ingot> * 2, 1024 * 200, 1024, <contenttweaker:glass_ingot>, 
+            <contenttweaker:neuronium_ingot> * 4, 1024 * 200, 1024, <contenttweaker:glass_ingot>, 
             [
                 <contenttweaker:neuro_crystal>, <contenttweaker:neuro_crystal>,
                 <contenttweaker:viking_metal>,
@@ -5806,101 +5827,6 @@ scripts.content_machines.addAdvancedMixerRecipe(
 }
 
 
-
-{//endgame
-
-    {//neutronium
-
-        recipes.addShaped("ia_neutronium_sheetmetal", <contenttweaker:neutronium_sheetmetal> * 4, [
-            [null, <moreplates:neutronium_plate>, null], 
-            [<moreplates:neutronium_plate>, <contenttweaker:living_steel_sheetmetal>, <moreplates:neutronium_plate>], 
-            [null, <moreplates:neutronium_plate>, null]
-        ]);
-
-        recipes.remove(<avaritia:resource:2>);
-        recipes.remove(<avaritia:resource:3>);
-        Melting.removeRecipe(<liquid:neutronium>, <avaritia:resource:2>);
-
-        recipes.addShaped("ia_neutronium_dust", <contenttweaker:neutronium_dust>, [
-            [<avaritia:resource:2>, <avaritia:resource:2>, <avaritia:resource:2>],
-            [<avaritia:resource:2>, <avaritia:resource:2>, <avaritia:resource:2>],
-            [<avaritia:resource:2>, <avaritia:resource:2>, <avaritia:resource:2>]
-        ]);
-
-        {
-            var rec = RecipeBuilder.newBuilder("neutronium", "tignalum_oven", 10 * 20);
-            rec.addEnergyPerTickInput(128 * 1000 * 1000);
-
-            rec.addItemOutput(<avaritia:resource:3>).setChance(0.0);
-            rec.addItemOutput(<avaritia:resource:3>).setChance(0.0);
-            rec.addItemOutput(<avaritia:resource:3>).setChance(0.0);
-            rec.addItemOutput(<avaritia:resource:3>).setChance(0.0);
-
-            rec.addInput(<avaritia:resource:2>);
-            rec.addInput(<contenttweaker:vanadium_alloy_ingot>);
-            rec.addInput(<liquid:kikeridan> * 16);
-            rec.addInput(<liquid:pride> * 100);
-            rec.addGasInput(<gas:neutron_active> * 100);
-
-            
-            for item,stat in {
-                <mysticalagradditions:neutronium_essence>: 0.25,
-                <contenttweaker:neutron>: 0.25,
-                <contenttweaker:neutronium_element>: 0.25
-            } as float[IItemStack]
-            {
-                rec.addCatalystInput(
-                        item,
-                        ["Output item chance +" ~ stat*100 ~ "%"],
-                        [RecipeModifierBuilder.create(
-                            "modularmachinery:item", "output", stat, 0, true
-                        ).build()]
-                ).setChance(0.5);
-            }
-
-            
-
-            rec.build();
-        }
-    }
-
-    //ultimate
-    mods.enderio.SagMill.addRecipe(
-        [<extendedcrafting:material:32> * 64, <extendedcrafting:material:32> * 32, <contenttweaker:gularity> * 32], 
-        [1.0, 0.5, 0.5], 
-        <extendedcrafting:singularity_ultimate>, "CHANCE_ONLY", 250 * 1000 * 1000
-    );
-
-    mods.extendedcrafting.CombinationCrafting.addRecipe(
-        <contenttweaker:ssa_ingot>, 1024000 * 100, 1024000 * 5, <contenttweaker:super_alloy_base_ingot>,
-        [
-            <extendedcrafting:singularity_custom:52>,
-            <contenttweaker:draconic_gem>,
-            <extendedcrafting:material:32>,
-            <contenttweaker:ma_essence6>,
-
-            <avaritia:resource:4>,
-            
-            <avaritia:resource:4>,
-            <avaritia:resource:4>,
-            <avaritia:resource:4>
-        ]
-    );
-    mods.extendedcrafting.CombinationCrafting.addRecipe(
-        <contenttweaker:ssa_ingot> * 3, 1024000 * 100, 1024000 * 5, <contenttweaker:super_alloy_base_ingot>,
-        [
-            <extendedcrafting:singularity_custom:52>,
-            <contenttweaker:draconic_gem>,
-            <extendedcrafting:material:32>,
-            <contenttweaker:ma_essence6>,
-            <tconevo:metal:10>,
-
-            <avaritia:resource:4>,
-            <avaritia:resource:4>,
-            <avaritia:resource:4>
-        ]
-    );
-}
 
 
 {//taiga metals

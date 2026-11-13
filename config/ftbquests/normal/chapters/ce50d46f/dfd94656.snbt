@@ -10,5 +10,10 @@
 		items: [{
 			item: "contenttweaker:sunnarium_chunk"
 		}]
+	}],
+	rewards: [{
+		uid: "00476737",
+		type: "item",
+		item: "contenttweaker:sunnarium_chunk"
 	}]
 }

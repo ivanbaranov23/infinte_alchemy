@@ -2550,13 +2550,6 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("roving").register();
     
 
-    VanillaFactory.createItem("runewood").register();//todo evilwood?
-    VanillaFactory.createItem("runewood_enchanted").register();
-
-    VanillaFactory.createItem("runewood_rune1").register();
-    VanillaFactory.createItem("runewood_rune2").register();
-    VanillaFactory.createItem("runewood_rune3").register();
-
     VanillaFactory.createItem("ancient_wood").register();
 
     
@@ -2590,7 +2583,6 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("nether_pest").register();
     add_living("nitrall");
     VanillaFactory.createItem("nitrall_feed").register();
-    VanillaFactory.createItem("dry_dewgonia").register();
 
     var forest_fire = VanillaFactory.createBlock("forest_fire", <blockmaterial:rock>);
     forest_fire.setFullBlock(false);
@@ -3458,6 +3450,7 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("rune_envy_cracked").register();
     VanillaFactory.createItem("rune_pride_cracked").register();
 
+
     VanillaFactory.createItem("terra_base").register();
     VanillaFactory.createItem("terra_base_dust").register();
     VanillaFactory.createBlock("terrasteel_ore", <blockmaterial:rock>).register();
@@ -3545,8 +3538,9 @@ VanillaFactory.createItem("honeyspice_ingot").register();
 
     VanillaFactory.createItem("conveyor").register();
     addGlass("conveyor_block");
-    //VanillaFactory.createBlock("arm_block", <blockmaterial:rock>).register();
+    
     VanillaFactory.createBlock("computer", <blockmaterial:rock>).register();
+    VanillaFactory.createItem("computer_dust").register();
 
     VanillaFactory.createBlock("particle1", <blockmaterial:rock>).register();
     
@@ -3783,9 +3777,13 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("arginine").register();
     VanillaFactory.createItem("histidine").register();
 
+    VanillaFactory.createItem("nacp").register();
+    VanillaFactory.createItem("vpo").register();
+    VanillaFactory.createItem("maleic_anhydride").register();
+    VanillaFactory.createItem("tetrahydrofuran").register();
     VanillaFactory.createItem("cp2zrcl2").register();
-    VanillaFactory.createItem("cp2zrhcl").register();
 
+    VanillaFactory.createItem("irco").register();
 
     //VanillaFactory.createItem("").register();
     VanillaFactory.createItem("ethylene_oxide").register();
@@ -3900,10 +3898,19 @@ addWater("brain_matter");
 
     VanillaFactory.createItem("hollow_star").register();
 
+    VanillaFactory.createItem("nuke2").register();
+    VanillaFactory.createItem("phantasmagorial_star").register();
+    VanillaFactory.createItem("phantasmagorial_dust").register();
+    addWater("phantasm");
+    VanillaFactory.createItem("star_core").register();
+
     VanillaFactory.createItem("luck_chip").register();
     VanillaFactory.createItem("luck_crystal_base").register();
     addItem("luck_crystal", "rare", 1);
     addItem("luck_particle", "rare", 64);
+
+    VanillaFactory.createItem("neutronium_positive").register();
+    VanillaFactory.createItem("neutronium_negative").register();
 
     VanillaFactory.createBlock("lucky_gearbox", <blockmaterial:rock>).register();
 
@@ -4019,6 +4026,9 @@ function addResearchBook(name as string, msg as string){
 
     VanillaFactory.createItem("research_soul").register();
     VanillaFactory.createItem("research_ball").register();
+    VanillaFactory.createItem("hybrid_ball0").register();
+    VanillaFactory.createItem("hybrid_ball1").register();
+    VanillaFactory.createItem("hybrid_ball2").register();
     VanillaFactory.createItem("research_oreberry").register();
 
     VanillaFactory.createItem("antivenom_token").register();

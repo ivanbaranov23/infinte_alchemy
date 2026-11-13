@@ -1,0 +1,14 @@
+{
+	x: -4.0d,
+	y: 3.5d,
+	dependencies: [
+		"a817726b"
+	],
+	tasks: [{
+		uid: "ef34313d",
+		type: "item",
+		items: [{
+			item: "contenttweaker:irco"
+		}]
+	}]
+}

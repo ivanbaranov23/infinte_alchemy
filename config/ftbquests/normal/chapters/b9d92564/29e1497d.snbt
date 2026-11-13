@@ -2,7 +2,8 @@
 	x: 0.0d,
 	y: 2.0d,
 	dependencies: [
-		"b9cce776"
+		"b9cce776",
+		"49ae2754"
 	],
 	tasks: [{
 		uid: "0ee2e7c3",

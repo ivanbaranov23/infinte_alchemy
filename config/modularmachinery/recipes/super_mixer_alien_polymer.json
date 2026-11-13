@@ -38,7 +38,7 @@
             "type": "gas",
             "io-type": "input",
             "gas": "polyethylene",
-            "amount": 10000
+            "amount": 20000
         },
         {
             "type": "fluid",
@@ -50,13 +50,13 @@
             "type": "fluid",
             "io-type": "input",
             "fluid": "essence_slurp",
-            "amount": 10000
+            "amount": 20000
         },
         {
             "type": "fluid",
             "io-type": "input",
             "fluid": "vapor_of_levity",
-            "amount": 400
+            "amount": 4000
         },
         
         

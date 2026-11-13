@@ -9,7 +9,8 @@
 		type: "item",
 		items: [{
 			item: "contenttweaker:satellite_chip"
-		}]
+		}],
+		ignore_nbt: 1b
 	}],
 	rewards: [{
 		uid: "32f7c5fb",

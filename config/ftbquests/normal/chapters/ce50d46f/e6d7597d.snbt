@@ -1,0 +1,14 @@
+{
+	x: 21.5d,
+	y: 5.0d,
+	dependencies: [
+		"736cea51"
+	],
+	tasks: [{
+		uid: "613f3ddb",
+		type: "item",
+		items: [{
+			item: "contenttweaker:circuit1"
+		}]
+	}]
+}

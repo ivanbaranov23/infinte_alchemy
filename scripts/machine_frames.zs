@@ -111,10 +111,23 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:mana_frame>, [
 //frame 14
 mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:star_frame>, [
 	[<moreplates:stellar_alloy_plate>, <moreplates:stellar_alloy_plate>, <contenttweaker:night_glass>, <botania:rune:12>, <contenttweaker:night_glass>, <moreplates:stellar_alloy_plate>, <moreplates:stellar_alloy_plate>], 
-	[<moreplates:stellar_alloy_plate>, <contenttweaker:elf_mana_circuit>, null, <contenttweaker:cursed_star>, null, <contenttweaker:elf_mana_circuit>, <moreplates:stellar_alloy_plate>], 
+	[<moreplates:stellar_alloy_plate>, <contenttweaker:elf_mana_circuit>, <contenttweaker:plasma_gen>, <contenttweaker:cursed_star>, <contenttweaker:plasma_gen>, <contenttweaker:elf_mana_circuit>, <moreplates:stellar_alloy_plate>], 
 	[<contenttweaker:night_glass>, null, null, <contenttweaker:star_alloy_plate>, null, null, <contenttweaker:night_glass>], 
 	[<contenttweaker:night_glass>, <contenttweaker:laser>, <contenttweaker:reagent_crystal>, <contenttweaker:mana_frame>, <contenttweaker:reagent_crystal>, <contenttweaker:laser>, <contenttweaker:night_glass>], 
 	[<contenttweaker:night_glass>, null, null, <contenttweaker:star_alloy_plate>, null, null, <contenttweaker:night_glass>], 
-	[<contenttweaker:starmetal_plate>, <contenttweaker:elf_mana_circuit>, null, <contenttweaker:plasma_gen>, null, <contenttweaker:elf_mana_circuit>, <contenttweaker:starmetal_plate>], 
+	[<contenttweaker:starmetal_plate>, <contenttweaker:elf_mana_circuit>, <contenttweaker:plasma_gen>, <contenttweaker:cursed_star>, <contenttweaker:plasma_gen>, <contenttweaker:elf_mana_circuit>, <contenttweaker:starmetal_plate>], 
 	[<contenttweaker:starmetal_plate>, <contenttweaker:starmetal_plate>, <contenttweaker:night_glass>, <botania:rune:12>, <contenttweaker:night_glass>, <contenttweaker:starmetal_plate>, <contenttweaker:starmetal_plate>]
+]);
+
+//frame 15
+mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:chemical_core>, [
+	[<contenttweaker:hollow_star>, <extendedcrafting:singularity:24>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <extendedcrafting:singularity:24>, <contenttweaker:hollow_star>], 
+	[<extendedcrafting:singularity:24>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <contenttweaker:rtg2>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <extendedcrafting:singularity:24>], 
+	[<mekanism:basicblock:8>, <mekanism:electrolyticcore>, <contenttweaker:circuit3>, <avaritia:resource>, <contenttweaker:kasarai_rod>, <avaritia:resource>, <contenttweaker:circuit3>, <mekanism:electrolyticcore>, <mekanism:basicblock:8>], 
+	[<mekanism:basicblock:8>, <mekanism:electrolyticcore>, <avaritia:resource>, null, <contenttweaker:kasarai_rod>, null, <avaritia:resource>, <mekanism:electrolyticcore>, <mekanism:basicblock:8>], 
+	[<mekanism:basicblock:8>, <ometweaks:kikeridan_capacitor>, <contenttweaker:kasarai_rod>, <contenttweaker:kasarai_rod>, <contenttweaker:star_frame>, <contenttweaker:kasarai_rod>, <contenttweaker:kasarai_rod>, <ometweaks:kikeridan_capacitor>, <mekanism:basicblock:8>], 
+	[<mekanism:basicblock:8>, <mekanism:electrolyticcore>, <avaritia:resource>, null, <contenttweaker:kasarai_rod>, null, <avaritia:resource>, <mekanism:electrolyticcore>, <mekanism:basicblock:8>], 
+	[<mekanism:basicblock:8>, <mekanism:electrolyticcore>, <contenttweaker:circuit3>, <avaritia:resource>, <contenttweaker:kasarai_rod>, <avaritia:resource>, <contenttweaker:circuit3>, <mekanism:electrolyticcore>, <mekanism:basicblock:8>], 
+	[<extendedcrafting:singularity:24>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <contenttweaker:rtg2>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <mekanism:electrolyticcore>, <extendedcrafting:singularity:24>], 
+	[<contenttweaker:hollow_star>, <extendedcrafting:singularity:24>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <mekanism:basicblock:8>, <extendedcrafting:singularity:24>, <contenttweaker:hollow_star>]
 ]);

@@ -1,0 +1,22 @@
+{
+	x: 2.0d,
+	y: -5.0d,
+	text: [
+		"Make some Battery Alloy or Balloy for short"
+	],
+	dependencies: [
+		"20c75db3"
+	],
+	tasks: [{
+		uid: "838adf6d",
+		type: "item",
+		items: [{
+			item: "contenttweaker:balloy_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "5f2ae1d1",
+		type: "item",
+		item: "contenttweaker:balloy_block"
+	}]
+}

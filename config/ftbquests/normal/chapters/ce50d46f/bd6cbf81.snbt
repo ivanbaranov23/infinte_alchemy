@@ -1,7 +1,8 @@
 {
-	x: 21.5d,
+	x: 22.5d,
 	y: 6.0d,
 	dependencies: [
+		"e6d7597d",
 		"e4d31258"
 	],
 	tasks: [{

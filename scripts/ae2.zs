@@ -4,27 +4,6 @@ import crafttweaker.item.IItemStack;
 
 <ore:ingotFluixsteel>.add(<contenttweaker:fluix_steel_ingot>);
 
-recipes.remove(<appliedenergistics2:quartz_glass>);
-mods.thermalexpansion.Transposer.addFillRecipe(
-    <appliedenergistics2:quartz_glass>, 
-    <betternether:quartz_glass>, 
-    <liquid:platinum> * 288, 5000
-);
-mods.enderio.AlloySmelter.addRecipe(<appliedenergistics2:quartz_glass> * 4, 
-    [
-		<betternether:quartz_glass> * 4,
-        <appliedenergistics2:material:1> * 3,
-        <thermalfoundation:coin:70> * 2
-	]
-);
-recipes.remove(<appliedenergistics2:quartz_vibrant_glass>);
-mods.enderio.AlloySmelter.addRecipe(<appliedenergistics2:quartz_vibrant_glass>, 
-    [
-		<appliedenergistics2:quartz_glass> * 2,
-        <erebus:materials:12> * 3,
-        <thermalfoundation:coin:102> * 2
-	]
-);
 
 {//chips
 	recipes.remove(<appliedenergistics2:material:43>);

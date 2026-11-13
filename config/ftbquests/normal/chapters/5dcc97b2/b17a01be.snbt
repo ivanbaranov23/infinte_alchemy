@@ -1,0 +1,14 @@
+{
+	x: 1.0d,
+	y: -6.0d,
+	dependencies: [
+		"a0cef8fe"
+	],
+	tasks: [{
+		uid: "26ca1727",
+		type: "item",
+		items: [{
+			item: "mysticalagriculture:electrotine_seeds"
+		}]
+	}]
+}

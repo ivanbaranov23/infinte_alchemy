@@ -3155,7 +3155,7 @@ item.contenttweaker.kasarai_ingot.name=§4Kasarai§r Ingot
 item.contenttweaker.kasarai_plate.name=§4Kasarai§r Plate
 item.contenttweaker.kasarai_rod.name=§4Kasarai§r Rod
 item.contenttweaker.kasarai_wire.name=§4Kasarai§r Wire
-tile.contenttweaker.kasarai_block.name=Block of §4Kasarai§r
+tile.contenttweaker.kasarai_block.name=§4§rBlock of §4Kasarai§r
 
 tile.contenttweaker.bastnasite_ore.name=Bastnasite Ore
 item.contenttweaker.bastnasite.name=Bastnasite
@@ -3175,3 +3175,73 @@ fluid.burger=Liquid Burger
 item.ometweaks.kikeridan_capacitor.name=Kikeridan Capacitor
 
 item.contenttweaker.holystone_dust.name=Holystone Dust
+
+item.contenttweaker.fish_chip.name=Fish 'N' Chips Chip
+item.contenttweaker.artificial_fish.name=Artificial Fish
+
+
+tile.contenttweaker.rh_v_block.name=Rhodium Plated Vanadium Block
+item.contenttweaker.rh_v_plate.name=Rhodium Plated Vanadium Plate
+
+item.contenttweaker.spider_plate.name=RhodiumSpider Plate
+item.contenttweaker.spider_target_dusts.name=RhodiumSpider Target: Dusts
+item.contenttweaker.spider_target_metals.name=RhodiumSpider Target: Metals
+
+item.contenttweaker.spider_mech_leg.name=RhodiumSpider Leg
+item.contenttweaker.spider_mech_body.name=RhodiumSpider Body
+item.contenttweaker.spider_mech_head.name=RhodiumSpider Head
+item.contenttweaker.spider_mech.name=RhodiumSpider Mech
+
+item.contenttweaker.ancient_wood.name=Ancient Wood
+
+item.contenttweaker.skyfinder_leg.name=SkyFinder Leg
+item.contenttweaker.skyfinder_body.name=SkyFinder Body
+item.contenttweaker.skyfinder_head.name=SkyFinder Head
+item.contenttweaker.skyfinder_mech.name=SkyFinder Mech
+
+item.contenttweaker.hollow_star.name=§5Hollow Star
+item.contenttweaker.phantasmagorial_star.name=§5Phantasmagorial Star
+item.contenttweaker.phantasmagorial_dust.name=§5Phantasmagorial Dust
+item.contenttweaker.star_core.name=§5Star Core
+item.contenttweaker.nuke2.name=§6Star Catalysing Nuke
+
+fluid.alien_polymer=Alien Polymer
+tile.contenttweaker.sunnarium_core.name=Sunnarium Core
+item.contenttweaker.satellite_plating2.name=Sunnarium Satellite Plating
+
+item.contenttweaker.phchn.name=Phenyldiazomethane
+item.contenttweaker.cyclohexyl_bromide.name=Cyclohexane Bromide
+item.contenttweaker.dibromoethane.name=Dibromoethane
+item.contenttweaker.pentadiene.name=Pentadiene
+item.contenttweaker.cyclopentadiene.name=Cyclopentadiene
+item.contenttweaker.dicyclopentadiene.name=Dicyclopentadiene
+
+item.contenttweaker.ph3sb.name=Triphenylantimony
+item.contenttweaker.ph3sbcl2.name=Dichlorotriphenylantimony
+item.contenttweaker.ph5sb.name=Pentaphenylantimony
+
+item.contenttweaker.pph3.name=Triphenylphosphine
+
+item.contenttweaker.nacp.name=Sodium Cyclopentadienide
+item.contenttweaker.vpo.name=Vanadium Phosphorus Oxide
+item.contenttweaker.maleic_anhydride.name=Maleic Anhydride
+item.contenttweaker.tetrahydrofuran.name=Tetrahydrofuran
+item.contenttweaker.cp2zrcl2.name=Zirconocene Dichloride
+item.contenttweaker.irco.name=Tetrairidium Dodecacarbonyl
+
+item.contenttweaker.prism.name=Prism
+
+item.contenttweaker.neutronium_positive.name=Positively Charged Neutronium Nugget
+item.contenttweaker.neutronium_negative.name=Negatively Charged Neutronium Nugget
+
+item.contenttweaker.tribute.name=Tribute to The Dark Lord
+
+item.contenttweaker.hybrid_ball0.name=Singularity Enhanced Balloy Grinding Ball
+item.contenttweaker.hybrid_ball1.name=Hybrid Grinding Ball MK1
+item.contenttweaker.hybrid_ball2.name=Hybrid Grinding Ball MK2
+
+item.contenttweaker.reagent_pollution.name=Pollution Reagent
+
+item.contenttweaker.rune_glass.name=Rune of Glass
+
+tile.contenttweaker.electric_core.name=Electric Core

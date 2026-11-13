@@ -1,6 +1,6 @@
 {
-	x: 2.0d,
-	y: -2.0d,
+	x: -4.0d,
+	y: 4.0d,
 	text: [
 		"Put input block on top, fire or blue fire below and see as the block transforms!"
 	],

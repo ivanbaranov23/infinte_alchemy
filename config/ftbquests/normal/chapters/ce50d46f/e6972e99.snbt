@@ -1,6 +1,6 @@
 {
-	x: 17.5d,
-	y: 3.0d,
+	x: 18.5d,
+	y: 2.0d,
 	dependencies: [
 		"501a09f7"
 	],
@@ -10,5 +10,10 @@
 		items: [{
 			item: "contenttweaker:information_crystal"
 		}]
+	}],
+	rewards: [{
+		uid: "f254bf5e",
+		type: "item",
+		item: "contenttweaker:information_crystal"
 	}]
 }

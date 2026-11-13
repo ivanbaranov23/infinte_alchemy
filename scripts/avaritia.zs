@@ -306,4 +306,15 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <avaritiaddons:avaritiaddons_ch
 
 
 
-
+mods.avaritia.ExtremeCrafting.remove(<avaritia:neutron_collector>);
+mods.extendedcrafting.TableCrafting.addShaped(0, <avaritia:neutron_collector>, [
+	[<moreplates:crystal_matrix_gear>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <moreplates:crystal_matrix_gear>], 
+	[<contenttweaker:neutronium_mirror2>, <moreplates:crystal_matrix_gear>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:ma_essence7>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <moreplates:crystal_matrix_gear>, <contenttweaker:neutronium_mirror2>], 
+	[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <moreplates:crystal_matrix_gear>, <alchemistry:fission_casing>, <alchemistry:fission_casing>, <alchemistry:fission_casing>, <moreplates:crystal_matrix_gear>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+	[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <alchemistry:fusion_casing>, <contenttweaker:computer>, <alchemistry:fission_controller>, <contenttweaker:computer>, <alchemistry:fusion_casing>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+	[<contenttweaker:neutronium_mirror2>, <contenttweaker:ma_essence7>, <alchemistry:fusion_casing>, <alchemistry:fusion_controller>, <contenttweaker:star_core>, <alchemistry:fusion_controller>, <alchemistry:fusion_casing>, <contenttweaker:ma_essence7>, <contenttweaker:neutronium_mirror2>], 
+	[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <alchemistry:fusion_casing>, <contenttweaker:computer>, <alchemistry:fission_controller>, <contenttweaker:computer>, <alchemistry:fusion_casing>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+	[<contenttweaker:neutronium_mirror2>, <contenttweaker:self_healing_polymer>, <moreplates:crystal_matrix_gear>, <alchemistry:fission_casing>, <alchemistry:fission_casing>, <alchemistry:fission_casing>, <moreplates:crystal_matrix_gear>, <contenttweaker:self_healing_polymer>, <contenttweaker:neutronium_mirror2>], 
+	[<contenttweaker:neutronium_mirror2>, <moreplates:crystal_matrix_gear>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <contenttweaker:ma_essence7>, <contenttweaker:self_healing_polymer>, <contenttweaker:self_healing_polymer>, <moreplates:crystal_matrix_gear>, <contenttweaker:neutronium_mirror2>], 
+	[<moreplates:crystal_matrix_gear>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <contenttweaker:neutronium_mirror2>, <moreplates:crystal_matrix_gear>]
+]);

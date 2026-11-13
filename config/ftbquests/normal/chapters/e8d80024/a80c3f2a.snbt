@@ -1,0 +1,15 @@
+{
+	x: 25.0d,
+	y: 4.0d,
+	dependencies: [
+		"68542a17"
+	],
+	optional: true,
+	tasks: [{
+		uid: "3bac0dd3",
+		type: "item",
+		items: [{
+			item: "botaniverse:morepool 1 3"
+		}]
+	}]
+}

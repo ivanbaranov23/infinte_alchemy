@@ -1,0 +1,14 @@
+{
+	x: 30.5d,
+	y: 5.0d,
+	dependencies: [
+		"b78780e0"
+	],
+	tasks: [{
+		uid: "2a52a309",
+		type: "item",
+		items: [{
+			item: "contenttweaker:computer"
+		}]
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: -1.0d,
+	y: 3.0d,
+	dependencies: [
+		"04909ec7"
+	],
+	tasks: [{
+		uid: "468fa32c",
+		type: "item",
+		items: [{
+			item: "contenttweaker:star_core"
+		}]
+	}]
+}

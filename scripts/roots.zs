@@ -669,26 +669,26 @@ function Chrysopoeia_addRecipe(name as string, inp as IItemStack, outp as IItemS
     Chrysopoeia.removeRecipeByOutput(<minecraft:gold_ingot>);
 
     //tier 1
-    Chrysopoeia_addRecipe("iron_tin", <minecraft:iron_ingot> * 4, <thermalfoundation:material:129> * 4);
-    Chrysopoeia_addRecipe("tin_cpr", <thermalfoundation:material:129> * 4, <thermalfoundation:material:128> * 4);
-    Chrysopoeia_addRecipe("cpr_iron", <thermalfoundation:material:128> * 4, <minecraft:iron_ingot> * 4);
+    Chrysopoeia_addRecipe("iron_tin", <minecraft:iron_ingot> * 8, <thermalfoundation:material:129> * 8);
+    Chrysopoeia_addRecipe("tin_cpr", <thermalfoundation:material:129> * 8, <thermalfoundation:material:128> * 8);
+    Chrysopoeia_addRecipe("cpr_iron", <thermalfoundation:material:128> * 8, <minecraft:iron_ingot> * 8);
 
-    Chrysopoeia_addRecipe("al_znc", <thermalfoundation:material:132> * 4, <contenttweaker:zinc_ingot> * 4);
-    Chrysopoeia_addRecipe("znc_nkl", <contenttweaker:zinc_ingot> * 4, <thermalfoundation:material:133> * 4);
-    Chrysopoeia_addRecipe("nkl_al", <thermalfoundation:material:133> * 4, <thermalfoundation:material:132> * 4);
+    Chrysopoeia_addRecipe("al_znc", <thermalfoundation:material:132> * 8, <contenttweaker:zinc_ingot> * 8);
+    Chrysopoeia_addRecipe("znc_nkl", <contenttweaker:zinc_ingot> * 8, <thermalfoundation:material:133> * 8);
+    Chrysopoeia_addRecipe("nkl_al", <thermalfoundation:material:133> * 8, <thermalfoundation:material:132> * 8);
 
     //tier 2
-    Chrysopoeia_addRecipe("gold_lead", <minecraft:gold_ingot> * 4, <thermalfoundation:material:131> * 4);
-    Chrysopoeia_addRecipe("lead_osm", <thermalfoundation:material:131> * 4, <mekanism:ingot:1> * 4);
-    Chrysopoeia_addRecipe("osm_slv", <mekanism:ingot:1> * 4, <thermalfoundation:material:130> * 4);
-    Chrysopoeia_addRecipe("slv_gold", <thermalfoundation:material:130> * 4, <minecraft:gold_ingot> * 4);
+    Chrysopoeia_addRecipe("gold_lead", <minecraft:gold_ingot> * 8, <thermalfoundation:material:131> * 8);
+    Chrysopoeia_addRecipe("lead_osm", <thermalfoundation:material:131> * 8, <mekanism:ingot:1> * 8);
+    Chrysopoeia_addRecipe("osm_slv", <mekanism:ingot:1> * 8, <thermalfoundation:material:130> * 8);
+    Chrysopoeia_addRecipe("slv_gold", <thermalfoundation:material:130> * 8, <minecraft:gold_ingot> * 8);
 
-    Chrysopoeia_addRecipe("cob_ard", <tconstruct:ingots> * 4, <tconstruct:ingots:1> * 4);
-    Chrysopoeia_addRecipe("ard_cob", <tconstruct:ingots:1> * 4, <tconstruct:ingots> * 4);
+    Chrysopoeia_addRecipe("cob_ard", <tconstruct:ingots> * 8, <tconstruct:ingots:1> * 8);
+    Chrysopoeia_addRecipe("ard_cob", <tconstruct:ingots:1> * 8, <tconstruct:ingots> * 8);
 
-    Chrysopoeia_addRecipe("kar_ov", <taiga:karmesine_ingot> * 4, <taiga:ovium_ingot> * 4);
-    Chrysopoeia_addRecipe("ov_jax", <taiga:ovium_ingot> * 4, <taiga:jauxum_ingot> * 4);
-    Chrysopoeia_addRecipe("jax_ov", <taiga:jauxum_ingot> * 4, <taiga:karmesine_ingot> * 4);
+    Chrysopoeia_addRecipe("kar_ov", <taiga:karmesine_ingot> * 8, <taiga:ovium_ingot> * 8);
+    Chrysopoeia_addRecipe("ov_jax", <taiga:ovium_ingot> * 8, <taiga:jauxum_ingot> * 8);
+    Chrysopoeia_addRecipe("jax_ov", <taiga:jauxum_ingot> * 8, <taiga:karmesine_ingot> * 8);
 
     //transmut
     Chrysopoeia.addRecipe("transmut1", <contenttweaker:singularity_dust>, <contenttweaker:transmut_gel> * 2);
@@ -741,12 +741,6 @@ function Chrysopoeia_addRecipe(name as string, inp as IItemStack, outp as IItemS
     Chrysopoeia_addRecipe("netherrack2", <betternether:netherrack_moss>, <biomesoplenty:grass:6>);
     Chrysopoeia_addRecipe("netherrack3", <biomesoplenty:grass:6>, <betternether:netherrack_moss>);
 
-}
-{//forest runes
-    mods.appliedenergistics2.Inscriber.addRecipe(<contenttweaker:runewood>, 
-        <contenttweaker:fine_wooden_board>, false, 
-        <contenttweaker:wildwood_pulp>, <contenttweaker:steelwood_ingot>
-    );
-    Chrysopoeia.addRecipe("runewood_activation", <contenttweaker:runewood>, <contenttweaker:runewood_enchanted>);
-    
+    Chrysopoeia_addRecipe("crab", <harvestcraft:crabrawitem> * 4, <contenttweaker:diamond_crab>);
+
 }
