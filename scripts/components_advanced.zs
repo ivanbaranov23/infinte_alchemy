@@ -77,6 +77,18 @@ scripts.content_machines.addAssemblerRecipe(
 	],
 	<liquid:mekanized_steel> * 1000, 40, 1024
 );
+addAssemblerRecipe(
+	[<contenttweaker:accel_grid>],
+	[
+		<immersiveengineering:railgun>,
+		<contenttweaker:pulse_generator> * 8,
+		<thermalfoundation:material:515> * 16,
+		<immersiveengineering:metal_device1:8>,
+		<exnihilocreatio:item_mesh:3> * 2
+	],
+	null, 40, 1024
+);
+
 
 addAssemblerRecipe([<contenttweaker:temperature_control>], [
 	<contenttweaker:cooling_system>,

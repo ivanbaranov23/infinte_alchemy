@@ -5,7 +5,7 @@ import crafttweaker.item.WeightedItemStack;
 import crafttweaker.oredict.IOreDictEntry;
 import crafttweaker.liquid.ILiquidStack;
 
-function addBarrelRecipe(out as IItemStack, cat as IItemStack, iin as WeightedItemStack[], fin as ILiquidStack, time_tick as int, energy as int){
+function addBarrelRecipe(out as IItemStack, cat as IItemStack, iin as WeightedItemStack[], fin as ILiquidStack[], time_tick as int, energy as int){
     var rec = RecipeBuilder.newBuilder(out.name, "deepslate_barrel", time_tick);
     if (energy != 0) {rec.addEnergyPerTickInput(energy);}
 
@@ -20,24 +20,90 @@ function addBarrelRecipe(out as IItemStack, cat as IItemStack, iin as WeightedIt
         rec.addItemInput(i.stack);
 		rec.setChance(i.chance);
     }
-    if (fin){
-        rec.addFluidInput(fin);
+    for ffin in fin{
+        rec.addFluidInput(ffin);
     }
     rec.build();
 }
 
+addBarrelRecipe(<minecraft:cobblestone> * 16, <minecraft:cobblestone>, [], [<liquid:lava> * 250, <liquid:water> * 250], 10, 0);
+addBarrelRecipe(<minecraft:stone> * 16, <minecraft:stone>, [], [<liquid:lava> * 250, <liquid:water> * 250], 10, 0);
+addBarrelRecipe(<minecraft:obsidian> * 16, <minecraft:obsidian>, [], [<liquid:lava> * 250, <liquid:water> * 250], 10, 0);
 
-addBarrelRecipe(<quark:marble> * 16, <quark:marble>, [<prodigytech:ash>], <liquid:andesite> * 250, 10, 0);
-addBarrelRecipe(<quark:limestone> * 16, <quark:limestone>, [<prodigytech:ash>], <liquid:andesite> * 250, 10, 0);
-addBarrelRecipe(<quark:jasper> * 16, null, [<minecraft:hardened_clay>], <liquid:clay> * 144, 10, 0);
-addBarrelRecipe(<quark:slate> * 16, <quark:slate>, [<prodigytech:ash>], <liquid:andesite> * 250, 10, 0);
+addBarrelRecipe(<minecraft:purpur_block> * 16, null, [<minecraft:chorus_fruit_popped> * 4], [<liquid:andesite> * 250], 10, 0);
 
-addBarrelRecipe(<quark:biome_cobblestone> * 16, null, [<tconstruct:seared:1>, <thermalfoundation:material:771>], <liquid:andesite> * 250, 10, 0);
-addBarrelRecipe(<quark:biome_cobblestone:1> * 16, null, [<tconstruct:seared:1>, <mod_lavacow:shattered_ice>], <liquid:andesite> * 250, 10, 0);
+addBarrelRecipe(<minecraft:clay> * 8, null, [<exnihilocreatio:block_dust> * 4], [<liquid:water> * 1000], 10, 0);
+addBarrelRecipe(<appliedenergistics2:sky_stone_block> * 4, null, [<appliedenergistics2:material:45> * 3], [<liquid:lava> * 1000], 10, 0);
 
-addBarrelRecipe(<minecraft:purpur_block> * 16, null, [<minecraft:chorus_fruit_popped> * 4], <liquid:andesite> * 250, 10, 0);
+addBarrelRecipe(<caves_n_cliffs:cobbled_deepslate> * 16, null, [<quark:slate>, <minecraft:cobblestone>], [], 10, 0);
+addBarrelRecipe(<caves_n_cliffs:dripstone_block> * 16, null, [<minecraft:hardened_clay>, <chisel:waterstone>], [], 10, 0);
+addBarrelRecipe(<caves_n_cliffs:calcite> * 16, <caves_n_cliffs:calcite>, [<prodigytech:ash>], [<liquid:andesite> * 250], 10, 0);
 
-addBarrelRecipe(<quark:elder_prismarine> * 16, <quark:elder_prismarine>, [<contenttweaker:prismatic_clay>], null, 10, 0);
+addBarrelRecipe(<quark:marble> * 16, <quark:marble>, [<prodigytech:ash>], [<liquid:andesite> * 250], 10, 0);
+addBarrelRecipe(<quark:limestone> * 16, <quark:limestone>, [<prodigytech:ash>], [<liquid:andesite> * 250], 10, 0);
+addBarrelRecipe(<quark:jasper> * 16, null, [<minecraft:hardened_clay>], [<liquid:clay> * 144], 10, 0);
+addBarrelRecipe(<quark:slate> * 16, <quark:slate>, [<prodigytech:ash>], [<liquid:andesite> * 250], 10, 0);
+
+addBarrelRecipe(<quark:biome_cobblestone> * 16, null, [<tconstruct:seared:1>, <thermalfoundation:material:771>], [<liquid:andesite> * 250], 10, 0);
+addBarrelRecipe(<quark:biome_cobblestone:1> * 16, null, [<tconstruct:seared:1>, <mod_lavacow:shattered_ice>], [<liquid:andesite> * 250], 10, 0);
+
+
+addBarrelRecipe(<quark:elder_prismarine> * 16, <quark:elder_prismarine>, [<contenttweaker:prismatic_clay>], [], 10, 0);
+addBarrelRecipe(<quark:gravisand> * 16, <quark:gravisand>, [<minecraft:sand>], [<liquid:ender> * 250], 10, 0);
+
+addBarrelRecipe(<contenttweaker:iron_sand> * 8, null, [<minecraft:sand> * 4], [<liquid:rot> * 1000], 10, 0);
+addBarrelRecipe(<contenttweaker:gold_sand> * 8, null, [<contenttweaker:dried_gravel> * 4], [<liquid:andesite> * 1000], 10, 0);
+
+addBarrelRecipe(<contenttweaker:burned_slimedirt> * 16, <contenttweaker:burned_slimedirt>, [], [<liquid:lava> * 250, <liquid:blueslime> * 250], 10, 0);
+
+{
+    var rec = RecipeBuilder.newBuilder("rot", "deepslate_barrel", 10);
+
+    rec.addOutput(<liquid:rot> * 1000);
+    
+    rec.addItemInput(<biomesoplenty:flesh>);
+    rec.setChance(0.0);
+
+    rec.addFluidInput( <liquid:water> * 1000);
+    
+    rec.build();
+}
+{
+    var rec = RecipeBuilder.newBuilder("witchwater", "deepslate_barrel", 10);
+
+    rec.addOutput(<liquid:witchwater> * 1000);
+    
+    rec.addItemInput(<minecraft:mycelium>);
+    rec.setChance(0.0);
+
+    rec.addFluidInput( <liquid:water> * 1000);
+    
+    rec.build();
+}
+{
+    var rec = RecipeBuilder.newBuilder("rot", "deepslate_barrel", 10);
+
+    rec.addOutput(<liquid:rot> * 1000);
+    
+    rec.addItemInput(<biomesoplenty:flesh>);
+    rec.setChance(0.0);
+
+    rec.addFluidInput( <liquid:water> * 1000);
+    
+    rec.build();
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 for ore,sing in {

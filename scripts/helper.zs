@@ -5,7 +5,8 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.liquid.ILiquidStack;
 
 import mods.modularmachinery.RecipeBuilder;
-import extrautilities2.Tweaker.IMachine;
+import mods.modularmachinery.RecipeModifierBuilder;
+
 
 import mods.actuallyadditions.Crusher as AACrusher;
 import mods.thermalexpansion.RedstoneFurnace;
@@ -61,11 +62,26 @@ static HOA_time as int[] = [5, 10, 20, 40, 120, 300];
 static HOA_energy as int[] = [32, 256, 1000, 10000, 100000, 1000000];
 
 function addHighOvenAlloy(rname as string, level as int, output as IItemStack[], inputs as IItemStack[]){
-    scripts.modular_machines.addMMRecipe(
-        rname, "high_oven", HOA_time[level] * 20, HOA_energy[level],
-        output,
-        inputs, [], [], []
-    );    
+	var rec = RecipeBuilder.newBuilder(rname, "high_oven", HOA_time[level] * 20);
+	rec.addEnergyPerTickInput(HOA_energy[level]);
+
+    for o in output{
+        rec.addItemOutput(o);
+    }
+
+    for i in inputs{
+        rec.addItemInput(i);
+    }
+    
+	rec.addCatalystInput(
+        <extrautils2:ingredients:4>,
+        ["Speed x3"],
+        [
+            RecipeModifierBuilder.create("modularmachinery:duration", "input", 0.33333, 1, false).build()
+        ]
+    ).setChance(0.5);
+	
+    rec.build(); 
 }
 function addHighOvenSmelting(output as IItemStack[], inputs as IItemStack[], fluids as ILiquidStack[], time as int, energy as int){
 	var rec = RecipeBuilder.newBuilder("high_oven_" + output[0].name, "high_oven", time);

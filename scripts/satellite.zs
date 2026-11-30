@@ -87,8 +87,8 @@ function getColor(v as double){
 
 
 <contenttweaker:satellite1>.addTooltip("Satellite Power: 10");
-<contenttweaker:satellite2>.addTooltip("Satellite Power: 1000");
-<contenttweaker:satellite3>.addTooltip("Satellite Power: 100000");
+<contenttweaker:satellite2>.addTooltip("Satellite Power: 1 000");
+<contenttweaker:satellite3>.addTooltip("Satellite Power: 100 000");
 
 
 
@@ -124,28 +124,28 @@ function getColor(v as double){
 	scripts.content_machines.addAssemblerRecipe(
 		[<contenttweaker:satellite_plating>],
 		[
-			<contenttweaker:satellite_plating_base2> * 8,
+			<contenttweaker:satellite_plating_base2> * 4,
             <contenttweaker:living_steel_plate>,
 			<contenttweaker:star_polymer>,
 			<contenttweaker:nitinol_plate>,
 			<contenttweaker:starmetal_plate> * 2,
-            <botania:manaresource:22> * 8
+            <botania:manaresource:22> * 4
 		],
-		<liquid:mirion2> * 576, 40, 4096
+		<liquid:mirion2> * 144, 40, 4096
 	);
     scripts.content_machines.addAssemblerRecipe(
 		[<contenttweaker:satellite_plating2>],
 		[
 			<contenttweaker:satellite_plating> * 4,
-            <contenttweaker:bedrockium_alloy_plate> * 16,
-            <contenttweaker:fluxed_invar_plate> * 4,
+            <contenttweaker:bedrockium_alloy_plate> * 4,
+            <contenttweaker:fluxed_invar_plate> * 2,
             <contenttweaker:sunnarium_core>,
             <contenttweaker:pandemonium_plate>,
             <contenttweaker:moon_plate> * 3
 		],
 		<liquid:alien_polymer> * 1000, 40, 4096
 	);
-
+    //t3 in living2.zs
 	
 
     //satellite
@@ -154,24 +154,39 @@ function getColor(v as double){
         [
             <contenttweaker:signal_reciever>,
             <contenttweaker:satellite_plating> * 2,
-            <contenttweaker:satellite_chip> * 2,
+            <contenttweaker:satellite_chip>.withTag({data: "none"}) * 2,
             <solarflux:solar_panel_6> * 16,
             <contenttweaker:robot_brain> * 4,
             <contenttweaker:rtg>
         ],
-        <liquid:mirion2> * (8 * 144), 40, 4096
+        <liquid:mirion2> * (2 * 144), 40, 4096
     );
 	scripts.content_machines.addAssemblerRecipe(
         [<contenttweaker:satellite2>],
         [
             <contenttweaker:satellite1> * 8,
             <contenttweaker:satellite_plating2> * 4,
-            <contenttweaker:satellite_chip> * 2,
+            <contenttweaker:satellite_chip>.withTag({data: "none"}) * 2,
             <solarflux:custom_solar_panel_zirconium> * 8,
-            <contenttweaker:atomic_clock> * 8
+            <contenttweaker:atomic_clock> * 8,
+            <contenttweaker:rocket_engine> * 2
         ],
-        <liquid:mirion2> * (8 * 144), 40, 4096
+        <liquid:mirion2> * (4 * 144), 40, 4096
     );
+    {
+        var rec = RecipeBuilder.newBuilder("satellite3", "space_assembler", 200);
+		rec.addEnergyPerTickInput(10 * 1000 * 1000);
+
+		rec.addFluidInput(<liquid:circuit> * 40000);
+		rec.addItemInput(<solarflux:solar_panel_wyvern> * 4);
+		rec.addItemInput(<contenttweaker:satellite2> * 8);
+        rec.addItemInput(<contenttweaker:satellite_plating3> * 8);
+        rec.addInput(<contenttweaker:rocket_engine2> * 4);
+        rec.addInput(<contenttweaker:rtg2> * 2);
+		
+		rec.addItemOutput(<contenttweaker:satellite3>);
+		rec.build();
+    }
 
 
     scripts.content_machines.addAssemblerRecipe(
@@ -179,7 +194,7 @@ function getColor(v as double){
         [
             <contenttweaker:signal_reciever> * 3,
             <contenttweaker:satellite_plating> * 2,
-            <contenttweaker:satellite_chip> * 4,
+            <contenttweaker:satellite_chip>.withTag({data: "none"}) * 4,
             <contenttweaker:mana_star>,
             <botania:managlass> * 16
         ],
@@ -191,17 +206,28 @@ function getColor(v as double){
         [null, null, <contenttweaker:signal_reciever>, null, null], 
         [null, null, <contenttweaker:signal_reciever>, null, null], 
         [<contenttweaker:signal_reciever>, null, <contenttweaker:signal_reciever>, null, <contenttweaker:signal_reciever>], 
-        [<contenttweaker:satellite_chip>, <contenttweaker:zirconium_mirror>, <contenttweaker:zirconium_mirror>, <contenttweaker:zirconium_mirror>, <contenttweaker:satellite_chip>], 
-        [<contenttweaker:satellite_chip>, <contenttweaker:satellite_plating>, <contenttweaker:satellite_plating>, <contenttweaker:satellite_plating>, <contenttweaker:satellite_chip>]
+        [<contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:zirconium_mirror>, <contenttweaker:zirconium_mirror>, <contenttweaker:zirconium_mirror>, <contenttweaker:satellite_chip>.withTag({data: "none"})], 
+        [<contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating>, <contenttweaker:satellite_plating>, <contenttweaker:satellite_plating>, <contenttweaker:satellite_chip>.withTag({data: "none"})]
     ]);
     mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:antenna_mk2>, [
         [null, null, null, <contenttweaker:signal_reciever>, null, null, null], 
         [null, null, null, <contenttweaker:signal_reciever>, null, null, null], 
         [<contenttweaker:signal_reciever>, null, null, <contenttweaker:signal_reciever>, null, null, <contenttweaker:signal_reciever>], 
         [<contenttweaker:signal_reciever>, null, null, <contenttweaker:signal_reciever>, null, null, <contenttweaker:signal_reciever>], 
-        [<contenttweaker:satellite_plating2>, <contenttweaker:satellite_chip>, <contenttweaker:satellite_chip>, <contenttweaker:information_crystal>, <contenttweaker:satellite_chip>, <contenttweaker:satellite_chip>, <contenttweaker:satellite_plating2>], 
+        [<contenttweaker:satellite_plating2>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:information_crystal>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating2>], 
         [<contenttweaker:satellite_plating2>, <contenttweaker:circuit1>, <contenttweaker:information_crystal>, <contenttweaker:vortexed_ingot>, <contenttweaker:information_crystal>, <contenttweaker:circuit1>, <contenttweaker:satellite_plating2>], 
-        [<contenttweaker:satellite_plating2>, <contenttweaker:satellite_chip>, <contenttweaker:satellite_chip>, <contenttweaker:information_crystal>, <contenttweaker:satellite_chip>, <contenttweaker:satellite_chip>, <contenttweaker:satellite_plating2>]
+        [<contenttweaker:satellite_plating2>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:information_crystal>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating2>]
+    ]);
+    mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:antenna_mk3>, [
+        [null, null, null, null, <contenttweaker:signal_reciever>, null, null, null, null], 
+        [null, null, null, null, <contenttweaker:signal_reciever>, null, null, null, null], 
+        [<contenttweaker:signal_reciever>, null, null, null, <contenttweaker:signal_reciever>, null, null, null, <contenttweaker:signal_reciever>], 
+        [<contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, null, null, <contenttweaker:signal_reciever>, null, null, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>], 
+        [null, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, <contenttweaker:signal_reciever>, null], 
+        [<contenttweaker:satellite_plating3>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:information_crystal>, <contenttweaker:information_crystal>, <contenttweaker:information_crystal>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating3>], 
+        [<contenttweaker:satellite_plating3>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:circuit3>, <contenttweaker:information_crystal>, <contenttweaker:rtg2>, <contenttweaker:information_crystal>, <contenttweaker:circuit3>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating3>], 
+        [<contenttweaker:satellite_plating3>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:circuit3>, <contenttweaker:information_crystal>, <contenttweaker:rtg2>, <contenttweaker:information_crystal>, <contenttweaker:circuit3>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating3>], 
+        [<contenttweaker:satellite_plating3>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:information_crystal>, <contenttweaker:information_crystal>, <contenttweaker:information_crystal>, <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_chip>.withTag({data: "none"}), <contenttweaker:satellite_plating3>]
     ]);
 
     //drone
@@ -212,7 +238,7 @@ function getColor(v as double){
             <contenttweaker:mechanical_eye>,
             <contenttweaker:rtg> * 4,
             <contenttweaker:robot_arm> * 2,
-            <contenttweaker:satellite_chip> * 2
+            <contenttweaker:satellite_chip>.withTag({data: "none"}) * 2
         ],
         <liquid:mirion2> * (8 * 144), 40, 4096
     );
@@ -257,7 +283,7 @@ function getColor(v as double){
 		[
 			<contenttweaker:crawler> * 8,
             <contenttweaker:nitinol_wire> * 8,
-            <contenttweaker:satellite_chip> * 2
+            <contenttweaker:satellite_chip>.withTag({data: "none"}) * 2
 		],
 		<liquid:mirion2> * 576, 40, 4096
 	);
@@ -269,9 +295,20 @@ function getColor(v as double){
             <contenttweaker:signal_reciever> * 3,
             <biomesoplenty:biome_finder>,
             <contenttweaker:mana_star>,
-            <contenttweaker:satellite_chip> * 2
+            <contenttweaker:satellite_chip>.withTag({data: "none"}) * 2
         ],
         null, 20, 1024
+    );
+
+    recipes.addShapeless("ia_program_space_navigator", <contenttweaker:space_navigator>,
+        [
+            <contenttweaker:space_navigator>,
+            <contenttweaker:satellite_chip>.withTag({data: "none"}),
+            <contenttweaker:space_data>.marked("mark")
+        ],function(out, ins, cInfo){
+            return out.withTag(ins.mark.tag);
+        }, 
+        null
     );
 }
 
@@ -540,13 +577,6 @@ function addSatelliteChip(chip_data_in as string, sel_item as IItemStack, chip_d
     satelliteController.addRecipe(recipe);
 }
 function addDroneMiningRecipe(chip_data_in as string, out as IItemStack, time_t as int, rft as int, cat as IItemStack = <contenttweaker:pressure_cutter>, notconsume as bool = true){
-    recipes.addShapeless("ia_program_space_navigator_" ~ chip_data_in, <contenttweaker:space_navigator>.withTag({target: chip_data_in}),
-        [
-            <contenttweaker:space_navigator>,
-            <contenttweaker:satellite_chip>,
-            <contenttweaker:space_data>.withTag({data: chip_data_in})
-        ]
-    );
 
     var rec = RecipeBuilder.newBuilder(chip_data_in ~ "_drone", "satellite_launch_pad", time_t);
 	rec.addEnergyPerTickInput(rft);
@@ -588,13 +618,7 @@ function addDroneBattleRecipe(
     time_t as int, rft as int, 
     cat as IItemStack = <contenttweaker:pressure_cutter>, notconsume as bool = true
 ){
-    recipes.addShapeless("ia_program_space_navigator_" ~ chip_data_in, <contenttweaker:space_navigator>.withTag({target: chip_data_in}),
-        [
-            <contenttweaker:space_navigator>,
-            <contenttweaker:satellite_chip>,
-            <contenttweaker:space_data>.withTag({data: chip_data_in})
-        ]
-    );
+    
 
     var rec = RecipeBuilder.newBuilder(chip_data_in ~ "_battle_drone", "satellite_launch_pad", time_t);
 	rec.addEnergyPerTickInput(rft);
@@ -690,7 +714,7 @@ addDroneBattleRecipe("alien_large_outpost", "alien_wreck", <contenttweaker:alien
         rec.addEnergyPerTickInput(100 * 1000 * 1000);
 
         rec.addItemInput(<contenttweaker:space_navigator>.withTag({target: "dead_adult_titanakor"}));
-        rec.addItemOutput(<contenttweaker:space_navigator>.withTag({target: "dead_adult_titanakor"}));
+        rec.addItemOutput(<contenttweaker:space_navigator>.withTag({target: "dead_adult_titanakor"})).setChance(0.98);
 
         rec.addItemInput(<contenttweaker:drone>);
         //rec.addItemInput(<contenttweaker:nuke>);
@@ -700,8 +724,6 @@ addDroneBattleRecipe("alien_large_outpost", "alien_wreck", <contenttweaker:alien
         
 
         rec.addItemOutput(<contenttweaker:titanakor_flesh>);
-        rec.addItemOutput(<contenttweaker:titanakor_flesh>).setChance(0.0);
-        rec.addItemOutput(<contenttweaker:titanakor_flesh>).setChance(-1.0);
 
 
         rec.build();
@@ -1005,13 +1027,7 @@ addDroneBattleRecipe("alien_large_outpost", "alien_wreck", <contenttweaker:alien
 
 
 
-recipes.addShapeless("ia_program_space_navigator_energy_vortex", <contenttweaker:space_navigator>.withTag({target: "energy_vortex"}),
-    [
-        <contenttweaker:space_navigator>,
-        <contenttweaker:satellite_chip>,
-        <contenttweaker:space_data>.withTag({data: "energy_vortex"})
-    ]
-);
+
 addDroneVortexRecipe(<contenttweaker:worm_glass> * 4, <contenttweaker:sick_worm>, 20 * 60, 10 * 1000 * 1000);
 addDroneVortexRecipe(<openblocks:tank>.withTag({tank: {FluidName: "data", Amount: 16000}}), <contenttweaker:information_crystal>, 20 * 60, 10 * 1000 * 1000);
 addDroneVortexRecipe(<botania:quartz:6>, <contenttweaker:sunnarium_chunk>, 20 * 60, 10 * 1000 * 1000);

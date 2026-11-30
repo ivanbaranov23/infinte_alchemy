@@ -57,5 +57,10 @@
 		items: [{
 			item: "contenttweaker:delicate_tanzanite"
 		}]
+	}],
+	rewards: [{
+		uid: "8f2759e0",
+		type: "item",
+		item: "thermalexpansion:augment 1 129"
 	}]
 }

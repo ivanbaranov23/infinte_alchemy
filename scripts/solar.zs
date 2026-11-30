@@ -1,6 +1,8 @@
 import scripts.content_machines.addAssemblerRecipe;
 import scripts.content_machines.addBioAssemblerRecipe;
 
+import mods.modularmachinery.RecipeBuilder;
+
 recipes.removeByMod("solarflux");
 
 {//photovoltaic
@@ -356,11 +358,33 @@ recipes.removeByMod("solarflux");
 			<contenttweaker:zirconium_mirror> * 3,
 			<solarflux:custom_solar_panel_chitin> * 6,
 			<contenttweaker:light_cell> * 2,
-			<contenttweaker:perovskite2_plate> * 4,
+			<contenttweaker:inverted_gem_ingot> * 4,
 			<contenttweaker:star_frame>
 		], [], null,
 		20, 300000
 	);
+
+	{
+		var rec = RecipeBuilder.newBuilder("solar_draconic", "space_assembler", 200);
+		rec.addEnergyPerTickInput(10 * 1000 * 1000);
+
+
+		//rec.addGasInput(<gas:nitrogen> * 20000);
+		//rec.addGasInput(<gas:fluorine> * 20000);
+		//rec.addFluidInput(<liquid:zirconium> * 4000);
+		rec.addFluidInput(<liquid:circuit> * 40000);
+		rec.addItemInput(<solarflux:custom_solar_panel_zirconium> * 6);
+		rec.addItemInput(<contenttweaker:zblan_fiber> * 16);
+		rec.addItemInput(<contenttweaker:dralladium_plate> * 32);
+		rec.addItemInput(<moreplates:draconium_plate> * 32);
+		rec.addItemInput(<draconicevolution:wyvern_core> * 3);
+		
+		rec.addItemOutput(<solarflux:solar_panel_wyvern> * 3);
+		
+		
+
+		rec.build();
+	}
 }
 
 

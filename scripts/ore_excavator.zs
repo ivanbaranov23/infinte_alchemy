@@ -389,6 +389,8 @@ function addFluidReservoir(
     <ore:oreHellSilver>.add(<netherendingores:ore_nether_modded_1:7>);
     <ore:oreHellOsmium>.add(<netherendingores:ore_nether_modded_1:11>);
     <ore:oreHellLead>.add(<netherendingores:ore_nether_modded_1:3>);
+
+    <ore:oreHellUranium>.add(<netherendingores:ore_nether_modded_1:12>);
     //<ore:oreHell>.add();
 
     <ore:oreHellQuartz>.add(<minecraft:quartz_ore>);
@@ -426,34 +428,46 @@ function addFluidReservoir(
 var mil as int = 1000000;
 
 {//overworld
-    addExcavator("Iron", 30, ["oreOverworldIron", "oreOverworldNickel"], [0.8, 0.2], [0, -11325]);
-    addExcavator("Copper", 30, ["oreOverworldCopper", "oreOverworldGold"], [0.8, 0.2], [0, -11325]);
-    addExcavator("Tin", 30, ["oreOverworldTin", "oreOverworldSilver"], [0.8, 0.2], [0, -11325]);
-    addExcavator("Electrum", 30, ["oreOverworldGold", "oreOverworldSilver", "oreOverworldElectrotine"], [0.45, 0.45, 0.1], [0, -11325]);
-    addExcavator("Nickel", 30, ["oreOverworldNickel", "oreOverworldIron", "oreOverworldPlatinum"], [0.75, 0.2, 0.05], [0, -11325]);
-    addExcavator("BauxiteVein", 20, ["oreOverworldBauxite", "oreOverworldAluminum", "oreOverworldGallium"], [0.78, 0.2, 0.02], [0, -11325]);
+    addExcavator("OW Iron", 30, ["oreOverworldIron", "oreOverworldNickel"], [0.8, 0.2], [0, -11325]);
+    addExcavator("OW Copper", 30, ["oreOverworldCopper", "oreOverworldGold"], [0.8, 0.2], [0, -11325]);
+    addExcavator("OW Tin", 30, ["oreOverworldTin", "oreOverworldSilver"], [0.8, 0.2], [0, -11325]);
+    addExcavator("OW Nickel", 30, ["oreOverworldNickel", "oreOverworldIron", "oreOverworldPlatinum"], [0.75, 0.2, 0.05], [0, -11325]);
+    addExcavator("OW BauxiteVein", 20, ["oreOverworldBauxite", "oreOverworldAluminum", "oreOverworldGallium"], [0.78, 0.2, 0.02], [0, -11325]);
+    addExcavator("OW Aluminum", 20, ["oreOverworldAluminum", "oreOverworldBauxite", "oreOverworldGallium"], [0.78, 0.2, 0.02], [0, -11325]);
 
-    addExcavator("Karmesine", 20, ["oreOverworldKarmesine", "oreOverworldCopper", "oreOverworldRedstone"], [0.65, 0.2, 0.15], [0, -11325]);
-
-
-    addExcavator("Coal1", 30, ["oreOverworldCoal"], [1], [0, -11325]);
-    addExcavator("Coal2", 20, ["oreOverworldCoal", "oreOverworldDiamond"], [0.99, 0.01], [0, -11325]);
-    addExcavator("Coal3", 20, ["oreOverworldCoal", "oreOverworldDiamond"], [0.95, 0.05], [0, -11325]);
-    addExcavator("Redstone", 20, ["oreOverworldRedstone", "oreOverworldRuby"], [0.97, 0.03], [0, -11325]);
-
-    addExcavator("Lapis1", 20, ["oreOverworldLapis", "oreOverworldElectrotine", "dustSulfur"], [0.85, 0.1, 0.05], [0, -11325]);
-    addExcavator("Lapis2", 20, ["oreOverworldLapis", "oreOverworldCertusQuartz"], [0.85, 0.15], [0, -11325]);
-    addExcavator("Quartz", 10, ["oreOverworldQuartz", "oreOverworldCertusQuartz", "oreOverworldBlackQuartz"], [0.65, 0.3, 0.05], [0, -11325]);
-    addExcavator("Certus Quartz", 10, ["oreOverworldCertusQuartz", "oreOverworldChargedCertusQuartz", "oreOverworldBlackQuartz"], [0.65, 0.25, 0.1], [0, -11325]);
+    addExcavator("OW Karmesine", 20, ["oreOverworldKarmesine", "oreOverworldCopper", "oreOverworldRedstone"], [0.65, 0.2, 0.15], [0, -11325]);
+    addExcavator("OW Ovium", 20, ["oreOvium", "oreOverworldLapis"], [0.85, 0.15], [0, -11325]);
+    addExcavator("OW Jauxum", 20, ["oreJauxum", "oreOverworldUranium"], [0.98, 0.02], [0, -11325]);
     
-    addExcavator("Amber and Amber", 10, ["oreOverworldAmber", "blockErebusAmber"], [0.75, 0.25], [0, -11325]);
 
-    addExcavator("Titanium and Garbage", 5, ["oreOverworldTitanium", "oreOverworldSapphire", "oreOverworldNeodymium", "oreOverworldVibranium"], [0.90, 0.07, 0.02, 0.01], [0, -11325]);
+    addExcavator("OW Gold", 20, ["oreOverworldGold", "blockGlowstone"], [0.9, 0.1], [0, -11325]);
+    addExcavator("OW Silver", 20, ["oreOverworldSilver", "oreOverworldGalena"], [0.9, 0.1], [0, -11325]);
+    addExcavator("OW Lead", 20, ["oreOverworldLead", "oreOverworldGalena"], [0.9, 0.1], [0, -11325]);
+    addExcavator("OW Osmium", 20, ["oreOverworldOsmium", "oreOverworldLapis"], [0.95, 0.05], [0, -11325]);
 
-    addExcavator("Chrome", 10, ["oreOverworldChrome", "oreOverworldRuby", "oreOverworldRedstone"], [0.8, 0.1, 0.1], [0, -11325]);
+    addExcavator("OW Galena", 20, ["oreOverworldGalena", "oreOverworldSilver", "oreOverworldLead"], [0.6, 0.2, 0.2], [0, -11325]);
+    addExcavator("OW Lesmium", 20, ["oreOverworldOsmium", "oreOverworldLead"], [0.5, 0.5], [0, -11325]);
 
-    addFluidReservoir("Oil", 35, <liquid:oil>, 5*mil, 10*mil, 6, [0, -11325, 7]);
-    addFluidReservoir("Rich Oil", 5, <liquid:oil>, 50*mil, 100*mil, 30, [0, -11325, 7]);
+    addExcavator("OW Electrum", 20, ["oreOverworldGold", "oreOverworldSilver", "oreOverworldElectrotine"], [0.45, 0.45, 0.1], [0, -11325]);
+
+    addExcavator("OW Coal1", 30, ["oreOverworldCoal"], [1], [0, -11325]);
+    addExcavator("OW Coal2", 20, ["oreOverworldCoal", "oreOverworldDiamond"], [0.99, 0.01], [0, -11325]);
+    addExcavator("OW Coal3", 20, ["oreOverworldCoal", "oreOverworldDiamond"], [0.95, 0.05], [0, -11325]);
+    addExcavator("OW Redstone", 20, ["oreOverworldRedstone", "oreOverworldRuby"], [0.97, 0.03], [0, -11325]);
+
+    addExcavator("OW Lapis1", 20, ["oreOverworldLapis", "oreOverworldElectrotine", "dustSulfur"], [0.85, 0.1, 0.05], [0, -11325]);
+    addExcavator("OW Lapis2", 20, ["oreOverworldLapis", "oreOverworldCertusQuartz"], [0.85, 0.15], [0, -11325]);
+    addExcavator("OW Quartz", 10, ["oreOverworldQuartz", "oreOverworldCertusQuartz", "oreOverworldBlackQuartz"], [0.65, 0.3, 0.05], [0, -11325]);
+    addExcavator("OW Certus Quartz", 10, ["oreOverworldCertusQuartz", "oreOverworldChargedCertusQuartz", "oreOverworldBlackQuartz"], [0.65, 0.25, 0.1], [0, -11325]);
+    
+    addExcavator("OW Amber and Amber", 10, ["oreOverworldAmber", "blockErebusAmber"], [0.75, 0.25], [0, -11325]);
+
+    addExcavator("OW Titanium and Garbage", 5, ["oreOverworldTitanium", "oreOverworldSapphire", "oreOverworldNeodymium", "oreOverworldVibranium"], [0.90, 0.07, 0.02, 0.01], [0, -11325]);
+
+    addExcavator("OW Chrome", 10, ["oreOverworldChrome", "oreOverworldRuby", "oreOverworldRedstone"], [0.8, 0.1, 0.1], [0, -11325]);
+
+    addFluidReservoir("OW Oil", 35, <liquid:oil>, 5*mil, 10*mil, 6, [0, -11325, 7]);
+    addFluidReservoir("OW Rich Oil", 5, <liquid:oil>, 50*mil, 100*mil, 30, [0, -11325, 7]);
     addFluidReservoir("OW Lava", 25, <liquid:lava>, 5*mil, 10*mil, 6, [0]);
 
     addFluidReservoir("OW Sea Water", 25, <liquid:sea_water>, 5*mil, 10*mil, 6, [0]);
@@ -473,7 +487,7 @@ var mil as int = 1000000;
     addExcavator("Erebus Petrified", 5, ["oreErebusWood", "oreErebusPetrifiedQuartz"], [0.75, 0.25], [66, -11325]);
     addExcavator("Erebus Quartz", 15, ["oreErebusPetrifiedQuartz", "oreErebusQuartz"], [0.35, 0.65], [66, -11325]);
 
-    addExcavator("Erebus SLAm", 10, ["oreErebusSilver", "oreErebusLapis", "oreOverworldAmber", "blockErebusAmber"], [0.5, 0.15, 0.25, 0.1], [0, -11325]);
+    addExcavator("Erebus SLAm", 10, ["oreErebusSilver", "oreErebusLapis", "oreOverworldAmber", "blockErebusAmber"], [0.5, 0.15, 0.25, 0.1], [66, -11325]);
 
     addFluidReservoir("Erebus Bugs", 10, <liquid:bugs>, 10000, 100000, 1, [66, -11325]);
     addFluidReservoir("Erebus Rich Mud", 20, <liquid:claymud>, 3 * mil, 7 * mil, 6, [66, -11325]);
@@ -517,6 +531,7 @@ var mil as int = 1000000;
     addExcavator("Nether Prometheum", 20, ["orePrometheum", "oreHallowsite", "oreValyrium"], [0.8, 0.1, 0.1], [-1, -11325]);
 
     addExcavator("Nether Laac Vein", 10, ["denseOreHellLead", "oreHellArdite", "oreHellAmbrosium", "oreCaelumite"], [0.40, 0.40, 0.01, 0.19], [-1, -11325]);
+    addExcavator("Nether UCE Vein", 10, ["oreHellUranium", "oreCaelumite", "oreErythynite"], [0.50, 0.40, 0.1], [-1, -11325]);
 
 
     addExcavator("Nether Quartz", 30, ["oreHellQuartz", "oreHellCertus", "oreCincinnasite"], [0.45, 0.45, 0.1], [-1, -11325]);

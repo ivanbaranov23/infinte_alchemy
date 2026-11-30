@@ -88,6 +88,19 @@ mods.botaniatweaks.Agglomeration.addRecipe(
         <contenttweaker:terracrux>, <botania:shimmerrock>, <botania:shimmerrock>,
         null, null, null
 );
+mods.botaniatweaks.Agglomeration.addRecipe(
+        <botania:storage:1>,
+        [
+            <contenttweaker:rare_ingot>,
+            <contenttweaker:mana_charged_ingot>,
+            <contenttweaker:rare_gem>
+        ],
+        500000 * 1,
+        0xf6faab,
+        0x7dd2e0,
+        <contenttweaker:terracrux>, <botania:shimmerrock>, <botania:shimmerrock>,
+        null, null, null
+);
 
 
 

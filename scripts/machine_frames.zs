@@ -111,11 +111,11 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:mana_frame>, [
 //frame 14
 mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:star_frame>, [
 	[<moreplates:stellar_alloy_plate>, <moreplates:stellar_alloy_plate>, <contenttweaker:night_glass>, <botania:rune:12>, <contenttweaker:night_glass>, <moreplates:stellar_alloy_plate>, <moreplates:stellar_alloy_plate>], 
-	[<moreplates:stellar_alloy_plate>, <contenttweaker:elf_mana_circuit>, <contenttweaker:plasma_gen>, <contenttweaker:cursed_star>, <contenttweaker:plasma_gen>, <contenttweaker:elf_mana_circuit>, <moreplates:stellar_alloy_plate>], 
+	[<moreplates:stellar_alloy_plate>, <contenttweaker:elf_mana_circuit>, null, <contenttweaker:cursed_star>, null, <contenttweaker:elf_mana_circuit>, <moreplates:stellar_alloy_plate>], 
 	[<contenttweaker:night_glass>, null, null, <contenttweaker:star_alloy_plate>, null, null, <contenttweaker:night_glass>], 
 	[<contenttweaker:night_glass>, <contenttweaker:laser>, <contenttweaker:reagent_crystal>, <contenttweaker:mana_frame>, <contenttweaker:reagent_crystal>, <contenttweaker:laser>, <contenttweaker:night_glass>], 
 	[<contenttweaker:night_glass>, null, null, <contenttweaker:star_alloy_plate>, null, null, <contenttweaker:night_glass>], 
-	[<contenttweaker:starmetal_plate>, <contenttweaker:elf_mana_circuit>, <contenttweaker:plasma_gen>, <contenttweaker:cursed_star>, <contenttweaker:plasma_gen>, <contenttweaker:elf_mana_circuit>, <contenttweaker:starmetal_plate>], 
+	[<contenttweaker:starmetal_plate>, <contenttweaker:elf_mana_circuit>, null, <contenttweaker:cursed_star>, null, <contenttweaker:elf_mana_circuit>, <contenttweaker:starmetal_plate>], 
 	[<contenttweaker:starmetal_plate>, <contenttweaker:starmetal_plate>, <contenttweaker:night_glass>, <botania:rune:12>, <contenttweaker:night_glass>, <contenttweaker:starmetal_plate>, <contenttweaker:starmetal_plate>]
 ]);
 

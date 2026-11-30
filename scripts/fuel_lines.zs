@@ -92,27 +92,23 @@ import mods.modularmachinery.RecipeModifierBuilder;
 
 {//enriched diesel 2
     scripts.content_machines.addAdvancedMixerRecipe(
-			[<prodigytech:inferno_fuel>],
+			[],
 			[<liquid:enriched_diesel2> * 1000],
-			[<prodigytech:inferno_crystal>],
-			[<liquid:cold_diesel> * 200, <liquid:nuit_fuel> * 200, <liquid:algal_fuel> * 200, <liquid:sunnarium_base> * 200],
+			[<botania:quartz:2>],
+			[<liquid:cold_diesel> * 1000, <liquid:nuit_fuel> * 1000, <liquid:algal_fuel> * 1000, <liquid:sunnarium_base> * 1000],
 			20, 128
 	);
 
     {
         var rec = RecipeBuilder.newBuilder("enriched_diesel2", "super_mixer", 20 * 1);
 
-        rec.addEnergyPerTickInput(10000);
+        rec.addEnergyPerTickInput(1000000);
 
-        rec.addInputs(<liquid:cold_diesel> * 2000, <liquid:nuit_fuel> * 2000, <liquid:algal_fuel> * 2000, <liquid:sunnarium_base> * 2000);
+        rec.addInputs(<liquid:cold_diesel> * 10000, <liquid:nuit_fuel> * 10000, <liquid:algal_fuel> * 10000, <liquid:sunnarium_base> * 10000);
         
-        rec.addCatalystInput(
-            <botania:quartz:2> * 1,
-            ["Output fluid x10"],
-            [
-                RecipeModifierBuilder.create("modularmachinery:fluid", "output", 10, 1, false).build()
-            ]
-        ).setChance(0.5);
+        rec.addInput(
+            <botania:quartz:2> * 1
+        );
 
 
         rec.addFluidOutput(<liquid:enriched_diesel2> * 10000);

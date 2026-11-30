@@ -142,6 +142,9 @@ function addLoot(ent as string, ent_table as string, items as IItemStack[], stat
         <mysticalagriculture:storage>, <minecraft:iron_block>, <minecraft:pumpkin>
     ]);
     <entity:minecraft:villager_golem>.addDrop(<contenttweaker:iron_heart> % 50);
+    addLoot("minecraft:villager_golem", "minecraft:entities/iron_golem", [<contenttweaker:iron_heart>], [
+        [100, 10, 1]
+    ]);
 
     //mooshroom
     //mods.roots.SummonCreatures.removeEntity(<entity:minecraft:mooshroom>);

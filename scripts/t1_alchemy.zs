@@ -122,6 +122,10 @@ recipes.addShapeless("ia_coke_dust", <immersiveengineering:material:17> * 4, [
 ]);
 
 
+recipes.addShapeless("ia_karmesine_ingot_creosolon", <taiga:karmesine_ingot>, [<minecraft:iron_ingot>, <ore:dyeRed>, <contenttweaker:creosolon>, <contenttweaker:creosolon>]);
+recipes.addShapeless("ia_ovium_ingot_creosolon", <taiga:ovium_ingot>, [<minecraft:iron_ingot>, <ore:dyeBlue>, <contenttweaker:creosolon>, <contenttweaker:creosolon>]);
+recipes.addShapeless("ia_jauxum_ingot_creosolon", <taiga:jauxum_ingot>, [<minecraft:iron_ingot>, <ore:dyeGreen>, <contenttweaker:creosolon>, <contenttweaker:creosolon>]);
+
 
 //flolit
 mods.tconstruct.Casting.addTableRecipe(<contenttweaker:flolit_dust>, <contenttweaker:flolit>, <liquid:ferramic>, 288, true);
@@ -236,3 +240,16 @@ recipes.addShapeless("jade_to_flolit", <contenttweaker:flolit>, [
 mods.tconstruct.Casting.addBasinRecipe(<thermalfoundation:glass:3>, <roots:runed_obsidian>, <liquid:lead>, 288, true);
 mods.tconstruct.Casting.addTableRecipe(<thermaldynamics:duct_32:2>, <thermaldynamics:duct_32>, <liquid:glowstone>, 500, true);
 
+//lapis
+scripts.compact_distill.addCompactDistill(
+	[<liquid:notmilk> * 250],
+	[],
+	<liquid:milk> * 1000, 20 * 250, 20,
+	[]
+);
+mods.immersiveengineering.Mixer.addRecipe(
+	<liquid:blue> * 500, <liquid:notmilk> * 500, 
+	[<enderio:item_material:32>, <ore:dyeBlue>], 
+	12000
+);
+mods.alchemistry.Evaporator.addRecipe(<minecraft:dye:4>, <liquid:blue> * 100);

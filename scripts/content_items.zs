@@ -240,6 +240,8 @@ function addAtomicResource(name as string){
     VanillaFactory.createItem("sphalerite_dust").register();
     //molten zinc already exist
 
+    VanillaFactory.createFluid("blue", Color.fromHex("284fbe")).register();
+
     VanillaFactory.createBlock("electrotine_ore", <blockmaterial:rock>).register();
     VanillaFactory.createBlock("electrotine_ore_dense", <blockmaterial:rock>).register();
     VanillaFactory.createFluid("electrotine", Color.fromHex("0e73aa")).register();
@@ -1187,7 +1189,6 @@ function addAtomicResource(name as string){
             VanillaFactory.createItem("rhodium1").register();
             VanillaFactory.createItem("rhodium2").register();
             addLava("garstone_sludge");
-            addLava("garstone_sludge2");
 
             VanillaFactory.createBlock("rh_v_block", <blockmaterial:rock>).register();
             VanillaFactory.createItem("rh_v_plate").register();
@@ -1634,6 +1635,7 @@ VanillaFactory.createFluid("luminessence", Color.fromHex("faffb7")).register();
     addItem("neodymium_singularity", "uncommon", 64);
     addItem("solar_silicon_singularity", "uncommon", 64);
     addItem("neuro_singularity", "uncommon", 64);
+    addItem("living_steel_singularity", "uncommon", 64);
     addItem("mirion2_singularity", "uncommon", 64);
 
     addItem("metal_singularity", "uncommon", 64);
@@ -2665,6 +2667,7 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createBlock("balloy_block", <blockmaterial:rock>).register();
     
     VanillaFactory.createBlock("distill_sheetmetal", <blockmaterial:rock>).register();
+
 }
 {//erebus  
     VanillaFactory.createItem("formic_acid_dust").register();
@@ -3068,6 +3071,8 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("boarsteel_ball").register();
     VanillaFactory.createBlock("boarsteel_block", <blockmaterial:rock>).register();
 
+    //VanillaFactory.createItem("railgun").register();
+    VanillaFactory.createItem("accel_grid").register();
 }
 {//extended carfting
     VanillaFactory.createItem("gargeruby").register();
@@ -3599,6 +3604,10 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("bastnasite").register();
     VanillaFactory.createBlock("bastnasite_block", <blockmaterial:rock>).register();
     
+    VanillaFactory.createItem("rare_ingot").register();
+    VanillaFactory.createItem("rare_plate").register();
+    VanillaFactory.createBlock("rare_block", <blockmaterial:rock>).register();
+    
     VanillaFactory.createItem("temperature_control").register();
     VanillaFactory.createItem("quartz_clock").register();
     VanillaFactory.createItem("state_detector").register();
@@ -3611,6 +3620,7 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("cool_sulfur").register();
 
     VanillaFactory.createItem("zblank").register();
+    VanillaFactory.createItem("zblan_fiber").register();
     VanillaFactory.createItem("inverted_gem_ingot").register();
 
     VanillaFactory.createItem("fuel_coral").register();
@@ -3681,6 +3691,9 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("barion5").register();
     
     VanillaFactory.createItem("vacuum").register();
+
+    VanillaFactory.createItem("neutronium_clay").register();
+    VanillaFactory.createItem("hollow_star").register();
 }
 {//project e
     VanillaFactory.createItem("tribute").register();
@@ -3689,10 +3702,6 @@ VanillaFactory.createItem("honeyspice_ingot").register();
     VanillaFactory.createItem("diamond_wire").register();
     VanillaFactory.createItem("diamond4").register();
     registerMoltenMetal("diamond5", Color.fromHex("08061b"));
-    
-    VanillaFactory.createItem("lree").register();
-    VanillaFactory.createItem("hree").register();
-    VanillaFactory.createItem("dehpa").register();
 
     VanillaFactory.createItem("dark_matter").register();
 }
@@ -3896,7 +3905,7 @@ addWater("brain_matter");
 {//endgame
     VanillaFactory.createBlock("portal", <blockmaterial:rock>).register();
 
-    VanillaFactory.createItem("hollow_star").register();
+    
 
     VanillaFactory.createItem("nuke2").register();
     VanillaFactory.createItem("phantasmagorial_star").register();
@@ -3930,7 +3939,6 @@ addWater("brain_matter");
 
     VanillaFactory.createItem("final_frame").register();
 
-    //addItem("infinity_treat", "epic", 64);
     {
         var infinity_treat = VanillaFactory.createItemFood("infinity_treat", 100000);
         infinity_treat.alwaysEdible = true;

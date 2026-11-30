@@ -240,23 +240,45 @@ recipes.addShaped("ia_carbon_plate_charcoal", <prodigytech:carbon_plate>, [
 ]);
 rotarygrinder.removeRecipe(<prodigytech:carbon_plate>);
 rotarygrinder.addRecipe(<prodigytech:carbon_plate>, <thermalfoundation:material:768> * 8);
+scripts.helper.addSimpleCrushingRecipe(<prodigytech:carbon_plate>, <thermalfoundation:material:768> * 8);
 
-recipes.remove(<prodigytech:inferno_fuel>);
-recipes.addShapeless("ia_inferno_fuel", <prodigytech:inferno_fuel>, 
-	[<prodigytech:enriched_fuel>, <prodigytech:fuel_pellet_1>, <ore:powderBlaze>, <minecraft:sugar>, <prodigytech:ash>]
-);
-recipes.addShapeless("ia_inferno_fuel2", <prodigytech:inferno_fuel> * 2, 
-	[<prodigytech:enriched_fuel>, <prodigytech:fuel_pellet_1>, <ore:powderBlaze>, <prodigytech:sugar_cube>, <prodigytech:ash>]
-);
+{//inferno
+	recipes.remove(<prodigytech:inferno_fuel>);
+	recipes.addShapeless("ia_inferno_fuel", <prodigytech:inferno_fuel>, 
+		[<prodigytech:enriched_fuel>, <prodigytech:fuel_pellet_1>, <ore:powderBlaze>, <minecraft:sugar>, <prodigytech:ash>]
+	);
+	recipes.addShapeless("ia_inferno_fuel2", <prodigytech:inferno_fuel> * 2, 
+		[<prodigytech:enriched_fuel>, <prodigytech:fuel_pellet_1>, <ore:powderBlaze>, <prodigytech:sugar_cube>, <prodigytech:ash>]
+	);
+	scripts.helper.addSimpleCrushingRecipe(<prodigytech:inferno_crystal>, <prodigytech:inferno_fuel>);
+	{
+		var rec = RecipeBuilder.newBuilder("inferno", "super_mixer", 5 * 1);
 
-recipes.remove(<prodigytech:energion_dust>);
-//energion in roots mortar
-recipes.addShaped("ia_hot_energion", <contenttweaker:hot_energion> * 8, [
-	[<prodigytech:energion_dust>, <prodigytech:energion_dust>, <prodigytech:energion_dust>], 
-	[<prodigytech:energion_dust>, <prodigytech:heat_capacitor_0>.transformReplace(<prodigytech:heat_capacitor_0:1200>), <prodigytech:energion_dust>], 
-	[<prodigytech:energion_dust>, <prodigytech:energion_dust>, <prodigytech:energion_dust>]
-]);
+		rec.addEnergyPerTickInput(25600);
 
+		rec.addInput(<prodigytech:enriched_fuel> * 4);
+		rec.addInput(<prodigytech:fuel_pellet_1> * 4);
+		rec.addInput(<ore:powderBlaze> * 4);
+		rec.addInput(<prodigytech:sugar_cube> * 4);
+		rec.addInput(<liquid:fiery_essence> * 1000);
+		
+		rec.addOutput(<prodigytech:inferno_crystal> * 64);
+
+		rec.build();
+	}
+}
+
+{//energion
+	recipes.remove(<prodigytech:energion_dust>);
+	//energion in roots mortar
+	recipes.addShaped("ia_hot_energion", <contenttweaker:hot_energion> * 8, [
+		[<prodigytech:energion_dust>, <prodigytech:energion_dust>, <prodigytech:energion_dust>], 
+		[<prodigytech:energion_dust>, <prodigytech:heat_capacitor_0>.transformReplace(<prodigytech:heat_capacitor_0:1200>), <prodigytech:energion_dust>], 
+		[<prodigytech:energion_dust>, <prodigytech:energion_dust>, <prodigytech:energion_dust>]
+	]);
+
+	
+}
 
 
 

@@ -9,6 +9,7 @@
 	dependencies: [
 		"5bb8b829"
 	],
+	optional: true,
 	tasks: [{
 		uid: "407756b1",
 		type: "item",

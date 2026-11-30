@@ -161,6 +161,7 @@ function addNuggetIngotBlockRecipe(nugget as IItemStack, ingot as IItemStack, bl
 
     add3x3Recipe(<contenttweaker:death_metal_ingot>, <contenttweaker:death_metal_block>);
     add3x3Recipe(<contenttweaker:bastnasite>, <contenttweaker:bastnasite_block>);
+    add3x3Recipe(<contenttweaker:rare_ingot>, <contenttweaker:rare_block>);
 
     add3x3Recipe(<contenttweaker:jet_alloy_ingot>, <contenttweaker:jet_alloy_block>);
 

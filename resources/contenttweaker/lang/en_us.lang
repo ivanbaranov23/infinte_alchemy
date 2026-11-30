@@ -1244,7 +1244,7 @@ item.contenttweaker.satellite_plating_base1.name=Secure Plating Assembly
 item.contenttweaker.satellite_plating_base2.name=Secure Plating
 item.contenttweaker.satellite_plating.name=Satellite Plating
 
-item.contenttweaker.satellite1.name=Basic Satellite
+item.contenttweaker.satellite1.name=Low Orbit Satellite
 
 
 item.contenttweaker.satellite_chip.name=Satellite Memory Chip
@@ -1826,7 +1826,6 @@ fluid.kerosene=Kerosene
 fluid.tar=Tar
 
 fluid.enriched_diesel1=Enriched Diesel Fuel
-    registerMoltenMetal("enriched_diesel2", Color.fromHex("780e75"));
 
 fluid.naphthalene=Naphthalene
 fluid.concrete_reinforcer=Concrete Reinforcing Agent
@@ -3245,3 +3244,55 @@ item.contenttweaker.reagent_pollution.name=Pollution Reagent
 item.contenttweaker.rune_glass.name=Rune of Glass
 
 tile.contenttweaker.electric_core.name=Electric Core
+
+fluid.blue=Lapis Lazuli Solution
+
+item.contenttweaker.satellite_plating3.name=Kikeridan Satellite Plating
+item.contenttweaker.satellite2.name=High Orbit Satellite
+item.contenttweaker.satellite3.name=Deep Space Satellite
+
+item.contenttweaker.rocket_engine2.name=Ionic Rocket Engine
+item.contenttweaker.accel_grid.name=Particle Acceleration Grid
+item.contenttweaker.zirconium_mirror.name=Zirconium Photovoltaic Cell Mirror
+
+tile.contenttweaker.divine_mud.name=Divine Mud
+
+item.contenttweaker.rubidium_crystal.name=Rubidium Crystal
+item.contenttweaker.rubidium_shard.name=Rubidium Shard
+item.contenttweaker.rubidium_clump.name=Rubidium Clump
+item.contenttweaker.rubidium_dirty_dust.name=Dirty Rubidium Dust
+item.contenttweaker.rubidium_pieces.name=Rubidium Pieces
+item.contenttweaker.rubidium_chunk.name=Rubidium Chunk
+item.contenttweaker.rubidium_dust.name=Rubidium Dust
+tile.contenttweaker.rubidium_block.name=Block of Rubidium
+gas.rubiduim=Rubidium Slurry
+gas.cleanrubiduim=Clean Rubidium Slurry
+
+fluid.omega_acids=Omega-3 Acids
+fluid.radioactive_water=Radioactive Water
+
+item.contenttweaker.rare_ingot.name=Bastnasite Steel Ingot
+item.contenttweaker.rare_plate.name=Bastnasite Steel Plate
+tile.contenttweaker.rare_block.name=Block of Bastnasite Steel
+
+item.contenttweaker.c14_dust.name=Carbon-14 Dust
+item.contenttweaker.c14_gem.name=Carbon-14 Diamond
+
+item.contenttweaker.reagent_potion.name=Potion Reagent
+fluid.premana_juice=Mana Containing Sap
+fluid.mana_juice=Mana Juice
+
+item.contenttweaker.self_healing_polymer.name=Self Healing Polymer
+
+fluid.enriched_diesel2=Advanced Fuel Mixture
+
+item.contenttweaker.living_steel_singularity.name=Living Steel Singularity
+
+item.contenttweaker.temperature_control.name=Temperature Control Unit
+item.contenttweaker.quartz_clock.name=Redquartz Clock
+item.contenttweaker.state_detector.name=Particle State Detector
+item.contenttweaker.atomic_clock.name=Cesium Atomic Clock
+
+item.contenttweaker.vortexed_base.name=Vortexed Ingot Base
+item.contenttweaker.vortexed_ingot.name=Vortexed Ingot
+item.contenttweaker.rtg2.name=Advanced Radioisotope Thermoelectric Generator (RTG)

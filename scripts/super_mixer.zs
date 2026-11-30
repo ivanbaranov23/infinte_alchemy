@@ -270,6 +270,31 @@ mods.enderio.AlloySmelter.addRecipe(<contenttweaker:sarahanium_compressed>,
 
     );
     rec.addInput(<liquid:methane> * 100000);
+    rec.addInput(<liquid:enriched_diesel2> * 10000);
+    
+    rec.addWillInput(
+        "STEADFAST", 50
+    );
+    
+
+    rec.build();
+}
+{//phantasm2
+    var rec = RecipeBuilder.newBuilder("phantasm2", "super_mixer", 20 * 1);
+
+    rec.addEnergyPerTickInput(256 * 100 * 1000);
+
+    rec.addOutputs(
+        <liquid:phantasm> * 100,
+        <contenttweaker:gargeruby> * 4
+    );
+    rec.addItemInputs(
+        <contenttweaker:phantasmagorial_dust>,
+        <contenttweaker:inverse_gargeruby> * 4
+
+    );
+    rec.addInput(<liquid:methane> * 100000);
+    rec.addInput(<liquid:flowers> * 10000);
     
     rec.addWillInput(
         "STEADFAST", 50

@@ -381,6 +381,9 @@ TEImbuer.addRecipe(<liquid:witchwater> * (1000), <exnihilocreatio:item_material:
 TEImbuer.addRecipe(<liquid:witchwater> * (1500), <exnihilocreatio:item_material:3>, <liquid:pure_water> * 1000, 4000);
 TEImbuer.addRecipe(<liquid:witchwater> * (2000), <exnihilocreatio:item_material:3>, <liquid:seaweed_rich_water> * 1000, 4000);
 
+//rotten_slime
+TEImbuer.addRecipe(<liquid:rotten_slime> * 1000, <contenttweaker:slime_shard>, <liquid:rot> * 1000, 4800);
+
 //sugar water
 Refinery.addRecipe(<liquid:sugary_solution> * 750, <minecraft:sugar> % 10, <liquid:honey> * 1000, 2000);
 TEImbuer.addRecipe(<liquid:sugary_solution> * (500), <minecraft:sugar>, <liquid:water> * 500, 3000);
@@ -395,6 +398,8 @@ scripts.helper.addFluidMixerRecipe(<liquid:sterile_water> * 500,
 );
 TEImbuer.addRecipe(<liquid:sterile_water> * (500), <contenttweaker:soap>, <liquid:pure_water> * 1000, 8000);
 
+//andesite magma
+TEImbuer.addRecipe(<liquid:andesite_magma> * 1000, <netherite:netheritescrap>, <liquid:andesite> * 1000, 4800);
 
 {//holy water
 	

@@ -155,23 +155,8 @@ recipes.addShaped("ia_doll2", <exnihilocreatio:item_material:5>, [
 ]);
 
 
-//mycelium
-Sieve.addFlintMeshRecipe(<minecraft:mycelium>, <exnihilocreatio:item_material:3>, 0.25);
-Sieve.addFlintMeshRecipe(<minecraft:mycelium>, <minecraft:brown_mushroom>, 0.05);
-Sieve.addFlintMeshRecipe(<minecraft:mycelium>, <minecraft:red_mushroom>, 0.05);
-Sieve.addFlintMeshRecipe(<minecraft:mycelium>, <harvestcraft:whitemushroomitem>, 0.03);
 
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <exnihilocreatio:item_material:3>, 0.35);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <exnihilocreatio:item_material:3>, 0.35);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <minecraft:brown_mushroom>, 0.1);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <minecraft:red_mushroom>, 0.1);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <harvestcraft:whitemushroomitem>, 0.05);
 
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <erebus:dark_capped_mushroom>, 0.02);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <erebus:sarcastic_czech_mushroom>, 0.02);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <erebus:grandmas_shoes_mushroom>, 0.02);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <erebus:dutch_cap_mushroom>, 0.02);
-Sieve.addIronMeshRecipe(<minecraft:mycelium>, <erebus:kaizers_fingers_mushroom>, 0.02);
 
 //strange sand
 Sieve.addIronMeshRecipe(<atum:sand>, <contenttweaker:relic_nugget>, 0.05);
@@ -402,6 +387,12 @@ static sievables as WeightedItemStack[][IItemStack][string] = {
 			<thermalfoundation:material:772> % 15,
 			<agricraft:agri_nugget:2> % 5
 		],
+		<minecraft:mycelium>: [
+			<exnihilocreatio:item_material:3> % 25,
+			<minecraft:brown_mushroom> % 5,
+			<minecraft:red_mushroom> % 5,
+			<harvestcraft:whitemushroomitem> % 3
+		],
 
 		<biomesoplenty:dried_sand>: [
 			<exnihilocreatio:item_ore_zinc> % 60,
@@ -426,6 +417,19 @@ static sievables as WeightedItemStack[][IItemStack][string] = {
 		<minecraft:sand:1>: [
 			<minecraft:redstone> % 35,
 			<minecraft:glowstone_dust> % 15
+		],
+		<minecraft:mycelium>: [
+			<exnihilocreatio:item_material:3> % 35,
+			<exnihilocreatio:item_material:3> % 35,
+			<minecraft:brown_mushroom> % 10,
+			<minecraft:red_mushroom> % 10,
+			<harvestcraft:whitemushroomitem> % 5,
+
+			<erebus:dark_capped_mushroom> % 2,
+			<erebus:sarcastic_czech_mushroom> % 2,
+			<erebus:grandmas_shoes_mushroom> % 2,
+			<erebus:dutch_cap_mushroom> % 2,
+			<erebus:kaizers_fingers_mushroom> % 2
 		],
 
 		<exnihilocreatio:block_skystone_crushed>: [
@@ -471,6 +475,10 @@ static sievables as WeightedItemStack[][IItemStack][string] = {
 			<exnihilocreatio:item_ore_cobalt> % 20,
 			<exnihilocreatio:item_ore_ardite> % 20
 		],
+		<atum:sand>: [ 
+			<contenttweaker:relic_nugget> % 5
+		],
+
 
 		<biomesoplenty:dirt:2>: [
 			<thermalfoundation:material:772> % 40,
@@ -505,20 +513,20 @@ static sievables as WeightedItemStack[][IItemStack][string] = {
 		],
 
 		<contenttweaker:osmium_sand>: [
-			<exnihilocreatio:item_ore_platinum> % 1,
-			<exnihilocreatio:item_ore_iridium> % 1,
-			<contenttweaker:uranium_pieces> % 1,
-			<exnihilocreatio:item_ore_yellorium> % 1,
-			<exnihilocreatio:item_ore_tungsten> % 1,
-			<exnihilocreatio:item_ore_titanium> % 1
+			<exnihilocreatio:item_ore_platinum> % 5,
+			<exnihilocreatio:item_ore_iridium> % 5,
+			<contenttweaker:uranium_pieces> % 5,
+			<exnihilocreatio:item_ore_yellorium> % 5,
+			<exnihilocreatio:item_ore_tungsten> % 5,
+			<exnihilocreatio:item_ore_titanium> % 5
 		],
 		<netherblocks:crying_obsidian>: [
-			<exnihilocreatio:item_ore_platinum> % 1,
-			<exnihilocreatio:item_ore_iridium> % 1,
-			<contenttweaker:uranium_pieces> % 1,
-			<exnihilocreatio:item_ore_yellorium> % 1,
-			<exnihilocreatio:item_ore_tungsten> % 1,
-			<exnihilocreatio:item_ore_titanium> % 1
+			<exnihilocreatio:item_ore_platinum> % 5,
+			<exnihilocreatio:item_ore_iridium> % 5,
+			<contenttweaker:uranium_pieces> % 5,
+			<exnihilocreatio:item_ore_yellorium> % 5,
+			<exnihilocreatio:item_ore_tungsten> % 5,
+			<exnihilocreatio:item_ore_titanium> % 5
 		],
 
 		<biomesoplenty:white_sand>: [

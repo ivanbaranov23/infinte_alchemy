@@ -39,7 +39,7 @@ Combiner.addRecipe(<alchemistry:periodic_diagram>, [
 			<moretcon:dustzracohlium> % 85,
 			<moretcon:dustgravitonium> % 80,
 			<taiga:meteorite_dust> * 3 % 90
-		], <liquid:plutonium> * 800, 
+		], <liquid:plutonium> * 200, 
 		<liquid:radioactive_waste> * 1000, <contenttweaker:filter_blood>,
 		<contenttweaker:weather_chrome_mesh>,
 		100, 10000

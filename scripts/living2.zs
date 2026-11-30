@@ -1050,8 +1050,8 @@ recipes.addShaped("ia_butcher_knife", <contenttweaker:butcher_knife>, [
         ],
             
         function(out, ins, cInfo){
-            var range as int = 15 - (-5) + 1;
-            var value as int = ((Math.floor(Math.random() * range) + (-5)) as IData).asInt();
+            var range as int = 15 - (0) + 1;
+            var value as int = ((Math.floor(Math.random() * range) + (0)) as IData).asInt();
             
             return ins.mark.withTag( {
                 food: ins.mark.tag.food.asInt() + value
@@ -1269,7 +1269,9 @@ function addBioAssemblerRecipeChitigic(
             var living as IItemStack = container.getItem("living");
 
             if (living.tag.memberGet("lifespan"))
-            if (living.tag.lifespan > 0){
+            if (living.tag.memberGet("food"))
+            if (living.tag.food.asInt() > 0)
+            if (living.tag.lifespan.asInt() > 0){
             
                 for o in 0 to out.length
                     if(container.random.nextDouble() < out[o].chance) //>
@@ -1359,9 +1361,69 @@ function addBioAssemblerRecipeChitigic(
         10
     );
 
+    //chewer
+    addBioAssemblerRecipeChitigic(
+        <contenttweaker:chitigic_chewer>, [
+            <contenttweaker:titanakor_flesh>
+        ], [<liquid:rune_acid> * 1000], <contenttweaker:flesh_support>,
+        [
+            <contenttweaker:titanakor_cells> % 50,
+            <contenttweaker:titanakor_cells> % 50,
+            <contenttweaker:titanakor_cells> % 50
+        ], null,
+        10
+    );
+
     //engineer
     addBioAssemblerRecipeChitigic(
         <contenttweaker:chitigic_engineer>, [
+            <contenttweaker:satellite_plating2> * 4,
+            <contenttweaker:kikeridan_plate> * 16,
+            <contenttweaker:rare_plate> * 16,
+            <draconicevolution:draconic_core>
+        ], [
+            
+        ], null,
+        [
+            <contenttweaker:satellite_plating3>
+        ], null,
+        10
+    );
+    
+    addBioAssemblerRecipeChitigic(
+        <contenttweaker:chitigic_engineer>, [
+            <contenttweaker:circuit3>,
+            <contenttweaker:titanakor_cells> * 4,
+            <contenttweaker:kasarai_wire> * 16,
+            <contenttweaker:lazy_chip>
+        ], [
+            
+        ], <extendedcrafting:singularity_custom:67>,
+        [
+            <draconicevolution:draconic_core> * 2,
+            <draconicevolution:draconic_core> % 50
+        ], null,
+        10
+    );
+    addBioAssemblerRecipeChitigic(
+        <contenttweaker:chitigic_engineer>, [
+            <contenttweaker:circuit3>,
+            <contenttweaker:titanakor_cells> * 4,
+            <contenttweaker:kasarai_wire> * 16,
+            <contenttweaker:lazy_chip>
+        ], [
+            
+        ], <extendedcrafting:singularity_custom:94>,
+        [
+            <draconicevolution:draconic_core> * 4,
+            <draconicevolution:draconic_core> * 2 % 50
+        ], null,
+        10
+    );
+
+    //refinery
+    addBioAssemblerRecipeChitigic(
+        <contenttweaker:chitigic_refinery>, [
             <contenttweaker:sunnarium_chunk>,
             <contenttweaker:low_superconductor> * 4,
             <contenttweaker:reagent_mushroom>,
@@ -1371,7 +1433,7 @@ function addBioAssemblerRecipeChitigic(
             <liquid:sloth> * 1000
         ], null,
         [
-            <contenttweaker:sarahanium_base>
+            <contenttweaker:sarahanium_base> * 3
         ], null,
         10
     );

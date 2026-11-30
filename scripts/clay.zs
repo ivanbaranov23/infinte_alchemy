@@ -1,5 +1,7 @@
 import crafttweaker.item.IItemStack;
 
+import mods.modularmachinery.RecipeBuilder;
+
 function add2x2Recipe(brick as IItemStack, block as IItemStack){
     recipes.addShaped(
         "ia_" + brick.name + "_" + block.name + "_compression",
@@ -53,30 +55,61 @@ mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:kaolin_clay>, <co
 mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:kaolin_clay>, <contenttweaker:fireclay>, <liquid:claymud> * 1000, 2000);
 mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:kaolin_clay>, <contenttweaker:rich_clay>, <liquid:claymud> * 750, 2000);
 
-//industrial clay
-recipes.addShapeless("ai_industrail_clay", 
-    <contenttweaker:industrial_clay>, 
-    [<contenttweaker:fireclay>, <contenttweaker:fireclay>, <prodigytech:inferno_crystal>, <ore:dustConstantan>, <exnihilocreatio:item_material:1>]
-);
-recipes.addShapeless("ai_industrail_clay2", 
-    <contenttweaker:industrial_clay> * 2, 
-    [
-        <contenttweaker:fireclay>, <contenttweaker:fireclay>, 
-        <prodigytech:inferno_crystal>, 
-        <ore:dustConstantan>, <exnihilocreatio:item_material:1>,
-        <contenttweaker:dried_gravel> | <mysticalagriculture:crafting:28> | <contenttweaker:kaolin_clay> | <immersivepetroleum:material>
-    ]
-);
-recipes.addShapeless("ai_industrail_clay3", 
-    <contenttweaker:industrial_clay> * 6, 
-    [
-        <contenttweaker:fireclay>, <contenttweaker:fireclay>, 
-        <prodigytech:inferno_crystal>, 
-        <ore:dustConstantan>, <exnihilocreatio:item_material:1>,
-        <contenttweaker:dried_gravel> | <mysticalagriculture:crafting:28> | <contenttweaker:kaolin_clay> | <immersivepetroleum:material>,
-        <liquid:claymud> * 1000
-    ]
-);
+
+{//industrial clay
+    recipes.addShapeless("ai_industrail_clay", 
+        <contenttweaker:industrial_clay>, 
+        [<contenttweaker:fireclay>, <contenttweaker:fireclay>, <prodigytech:inferno_crystal>, <ore:dustConstantan>, <exnihilocreatio:item_material:1>]
+    );
+    recipes.addShapeless("ai_industrail_clay2", 
+        <contenttweaker:industrial_clay> * 2, 
+        [
+            <contenttweaker:fireclay>, <contenttweaker:fireclay>, 
+            <prodigytech:inferno_crystal>, 
+            <ore:dustConstantan>, <exnihilocreatio:item_material:1>,
+            <contenttweaker:dried_gravel> | <mysticalagriculture:crafting:28> | <contenttweaker:kaolin_clay> | <immersivepetroleum:material>
+        ]
+    );
+    recipes.addShapeless("ai_industrail_clay3", 
+        <contenttweaker:industrial_clay> * 6, 
+        [
+            <contenttweaker:fireclay>, <contenttweaker:fireclay>, 
+            <prodigytech:inferno_crystal>, 
+            <ore:dustConstantan>, <exnihilocreatio:item_material:1>,
+            <contenttweaker:dried_gravel> | <mysticalagriculture:crafting:28> | <contenttweaker:kaolin_clay> | <immersivepetroleum:material>,
+            <liquid:claymud> * 1000
+        ]
+    );
+
+    scripts.content_machines.addAdvancedMixerRecipe(
+        [<contenttweaker:industrial_clay> * 16], [], [
+            <contenttweaker:fireclay> * 2, <prodigytech:inferno_crystal>, 
+            <exnihilocreatio:item_material:1>, <contenttweaker:dried_gravel> | <mysticalagriculture:crafting:28> | <immersivepetroleum:material>
+        ], [<liquid:claymud> * 1000, <liquid:constantan> * 288], 20, 1000
+    );
+
+    {
+        var rec = RecipeBuilder.newBuilder("industrial_clay", "super_mixer", 5 * 1);
+
+        rec.addEnergyPerTickInput(25600);
+
+        rec.addInput(<contenttweaker:fireclay> * 4);
+        rec.addInput(<prodigytech:inferno_crystal> * 4);
+        rec.addInput(<exnihilocreatio:item_material:1> * 4);
+
+        rec.addInput(<contenttweaker:dried_gravel> * 4);
+        rec.addInput(<mysticalagriculture:crafting:28> * 4);
+        rec.addInput(<immersivepetroleum:material> * 4);
+        
+        rec.addInput(<liquid:claymud> * 2000);
+        rec.addInput(<liquid:constantan> * 576);
+        
+        rec.addOutput(<contenttweaker:industrial_clay> * 64);
+
+        rec.build();
+    }
+}
+
 
 //forest
 add2x2Recipe(<contenttweaker:forest_clay>, <contenttweaker:forest_clay_block>);

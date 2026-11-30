@@ -771,6 +771,13 @@ for tier,ghgh in crushing{
 
 
 //meat
+recipes.addShapeless("ia_nether_flesh", <biomesoplenty:fleshchunk> * 2, [
+    <biomesoplenty:fleshchunk>, <ore:listAllmeatraw>
+]);
+recipes.addShapeless("ia_nether_flesh_fish", <biomesoplenty:fleshchunk> * 2, [
+    <biomesoplenty:fleshchunk>, <ore:listAllfishraw>
+]);
+
 addCobbleRecipe(<biomesoplenty:flesh> * 4, <biomesoplenty:flesh>, 
     [],
     [<liquid:water> * 1000, <liquid:blood> * 1000],
@@ -778,6 +785,8 @@ addCobbleRecipe(<biomesoplenty:flesh> * 4, <biomesoplenty:flesh>,
 );
 mods.thermalexpansion.Sawmill.addRecipe(<biomesoplenty:fleshchunk> * 4, <biomesoplenty:flesh>, 2500);
 
+mods.extrautils2.Crusher.add(<prodigytech:meat_ground>, <biomesoplenty:fleshchunk>);
+mods.immersiveengineering.Crusher.addRecipe(<prodigytech:meat_ground>, <biomesoplenty:fleshchunk>, 4000);
 mods.thermalexpansion.Pulverizer.addRecipe(<prodigytech:meat_ground>, <biomesoplenty:fleshchunk>, 2000, <prodigytech:meat_ground>, 50);
 mods.mekanism.crusher.addRecipe(<biomesoplenty:fleshchunk>, <prodigytech:meat_ground> * 2);
 mods.enderio.SagMill.addRecipe(
@@ -785,6 +794,8 @@ mods.enderio.SagMill.addRecipe(
     [1.0, 0.5, 0.25, 0.25], 
     <biomesoplenty:fleshchunk>, "MULTIPLY_OUTPUT"
 );
+
+mods.tconstruct.Melting.addRecipe(<liquid:blood> * 10, <biomesoplenty:fleshchunk>);
 
 
 

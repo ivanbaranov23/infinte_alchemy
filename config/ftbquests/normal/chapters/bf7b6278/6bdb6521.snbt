@@ -1,0 +1,25 @@
+{
+	x: 16.0d,
+	y: -2.0d,
+	shape: "diamond",
+	text: [
+		"You have unlocked a better recipe for this"
+	],
+	dependencies: [
+		"331aeb66"
+	],
+	tasks: [{
+		uid: "2aeaf1f6",
+		type: "item",
+		items: [{
+			item: "enderio:item_material 1 48"
+		}],
+		count: 128L,
+		consume_items: true
+	}],
+	rewards: [{
+		uid: "b593727e",
+		type: "item",
+		item: "contenttweaker:quest_coin"
+	}]
+}

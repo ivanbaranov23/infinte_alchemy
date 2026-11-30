@@ -2329,6 +2329,16 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <contenttweaker:mana_pipe>, [
 		],
 		<liquid:tignalum> * (144 * 8), 20, 1024 
 	);
+	scripts.content_machines.addAssemblerRecipe(
+		[<contenttweaker:rocket_engine2>], 
+		[
+			<contenttweaker:rocket_engine>,
+			<contenttweaker:accel_grid> * 8,
+			<contenttweaker:plasma_gen>,
+			<contenttweaker:jet_alloy_plate> * 8
+		],
+		<liquid:mirion2> * (144), 20, 1024 
+	);
 	
 }
 {//alien

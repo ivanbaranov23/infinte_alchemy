@@ -494,11 +494,11 @@ scripts.content_machines.addFluidMixerRecipe(
 
 {//ancient debris
     mods.mekanism.reaction.addRecipe(
-        <erebus:materials:7> * 2, <liquid:liquidhallowsite> * 432, <gas:explosion_stone_glue> * 100, 
+        <erebus:materials:7> * 1, <liquid:liquidhallowsite> * 288, <gas:explosion_stone_glue> * 100, 
         <netherite:ancientdebris>, <gas:waste_gas> * (120), 1000, 60
     );
     mods.mekanism.reaction.addRecipe(
-        <erebus:materials:7> * 4, <liquid:liquidhallowsite> * 432, <gas:acetic_acid> * 1000, 
+        <erebus:materials:7> * 2, <liquid:liquidhallowsite> * 288, <gas:acetic_acid> * 1000, 
         <netherite:ancientdebris>, <gas:waste_gas> * (20), 1000, 60
     );
 
@@ -517,7 +517,7 @@ scripts.content_machines.addFluidMixerRecipe(
     
 
     scripts.content_machines.addFluidAlloyerRecipe(
-        <mekores:mekanismore:263> * 3, 
+        <mekores:mekanismore:263> * 4, 
         <netherite:netheritescrap>, <appliedenergistics2:material:10> * 3, <liquid:glowstone> * 1500, 
         40, 1000
     );
@@ -525,24 +525,24 @@ scripts.content_machines.addFluidMixerRecipe(
 {//hallowsite
     
     scripts.content_machines.addFluidMixerRecipe(
-        <liquid:liquidhallowsite> * 432, 
+        <liquid:liquidhallowsite> * 576, 
         <liquid:valyrium_fluid> * 576, <liquid:pulsating_iron> * 576, <atum:ectoplasm> | <mod_lavacow:ectoplasm>,
         20, 512
     );
     scripts.content_machines.addFluidMixerRecipe(
-        <liquid:liquidhallowsite> * 432, 
+        <liquid:liquidhallowsite> * 576, 
         <liquid:valyrium_fluid> * 288, <liquid:pulsating_iron> * 288, <contenttweaker:evil_desert_dust>,
         20, 512
     );
 
     
     scripts.content_machines.addFluidMixerRecipe(
-        <liquid:liquidhallowsite> * 288, 
+        <liquid:liquidhallowsite> * 432, 
         <liquid:valyrium_fluid> * 576, <liquid:emerald> * 666, <atum:ectoplasm> | <mod_lavacow:ectoplasm>,
         20, 512
     );
     scripts.content_machines.addFluidMixerRecipe(
-        <liquid:liquidhallowsite> * 288, 
+        <liquid:liquidhallowsite> * 432, 
         <liquid:valyrium_fluid> * 288, <liquid:emerald> * 333, <contenttweaker:evil_desert_dust>,
         20, 512
     );
@@ -560,6 +560,26 @@ scripts.content_machines.addFluidMixerRecipe(
         ], <contenttweaker:research_chemistry3>,
         10, 1000
     );
+}
+{//ebonite
+    scripts.content_machines.addFluidAlloyerRecipe(
+        <moretcon:dustebonite> * 2, 
+        <netherite:netheritescrap>, <actuallyadditions:item_misc:5> * 3, <liquid:prometheum_fluid> * 288, 
+        40, 1000
+    );
+}
+{//kasai
+    scripts.content_machines.addFluidAlloyerRecipe(
+        <contenttweaker:kasai_pieces> * 3, 
+        <netherite:netheritescrap>, <contenttweaker:rubeezo_dust>, <liquid:helium> * 144, 
+        40, 1000
+    );
+    scripts.content_machines.addFluidAlloyerRecipe(
+        <contenttweaker:kasai_pieces> * 3, 
+        <netherite:netheritescrap>, <contenttweaker:valyrium_pieces>, <liquid:helium> * 144, 
+        40, 1000
+    );
+
 }
 
 {//trollsteinn
@@ -641,6 +661,8 @@ scripts.content_machines.addFluidMixerRecipe(
             [100, <alchemistry:compound:511> * 16, <alchemistry:compound:512> * 16, <alchemistry:compound:1> * 48]
         ]
     );
+
+    mods.actuallyadditions.AtomicReconstructor.addRecipe(<bigreactors:mineralbenitoite>, <contenttweaker:batio>, 1000);
 }
 {//molybdenum
     mods.mekanism.reaction.addRecipe(

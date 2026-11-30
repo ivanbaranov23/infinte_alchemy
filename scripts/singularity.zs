@@ -181,6 +181,7 @@ CompressionCrafting.addRecipe(<contenttweaker:neodymium_singularity>, <contenttw
 CompressionCrafting.addRecipe(<contenttweaker:will_singularity>, <contenttweaker:mixed_will_crystal>, 64, <contenttweaker:singularity_dust>, 5000000);
 CompressionCrafting.addRecipe(<contenttweaker:evil_singularity>, <extrautils2:ingredients:17>, 256, <contenttweaker:singularity_dust>, 5000000);
 CompressionCrafting.addRecipe(<contenttweaker:mirion2_singularity>, <contenttweaker:mirion2_ingot>, 256, <contenttweaker:singularity_dust>, 5000000);
+CompressionCrafting.addRecipe(<contenttweaker:living_steel_singularity>, <contenttweaker:living_steel_ingot>, 256, <contenttweaker:singularity_dust>, 5000000);
 
 CompressionCrafting.addRecipe(<contenttweaker:neutronium_singularity>, <avaritia:resource:4>, 256, <contenttweaker:singularity_dust>, 5000000);
 

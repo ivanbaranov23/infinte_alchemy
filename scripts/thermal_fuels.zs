@@ -112,6 +112,8 @@ function DieselHandler_addFuel(fuel as ILiquidStack, time as int){
     CombustionGen.addFuel(<liquid:algal_fuel>, 25 * 1000, 120 * 1000);
     CombustionGen.addFuel(<liquid:sunnarium_base>, 20 * 1000, 60 * 1000);
     CombustionGen.addFuel(<liquid:flowers_depleted>, 500 * 1000, 30 * 1000);
+    CombustionGen.addFuel(<liquid:enriched_diesel2>, 500 * 1000, 30 * 1000);
+    CombustionGen.addFuel(<liquid:phantasm>, 5000 * 1000, 30 * 1000);
     //expected rf
     //basic, 3 cap -> 4 -> 4*10+10 = 50    ---> 15
     //adv, 3 cap -> 110

@@ -451,11 +451,11 @@ import mods.modularmachinery.RecipeBuilder;
             <quark:glass_shards> % 25,
             <minecraft:slime_ball> % 25,
             <erebus:erebus_food> % 25,
-            <thermalfoundation:material:771> % 25
+            <thermalfoundation:material:771> * 3 % 25
         ], 
         <contenttweaker:garbage>, null, 500
     );
-    recipes.addShapeless("ia_sulfur_from_trash", <thermalfoundation:material:771>, [<contenttweaker:garbage>, <contenttweaker:garbage>, <contenttweaker:garbage>, <contenttweaker:garbage>]);
+    recipes.addShapeless("ia_sulfur_from_trash", <thermalfoundation:material:771>, [<contenttweaker:garbage>, <contenttweaker:garbage>, <contenttweaker:garbage>]);
 
     mods.thermalexpansion.Crucible.addRecipe(<liquid:methane> * 1000, <extendedcrafting:singularity_custom:113>, 4000);
 }

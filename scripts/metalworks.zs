@@ -1344,8 +1344,9 @@ static all_metals as IItemStack[string][string] = {
         ingot: <contenttweaker:living_steel_ingot>,
         plate: <contenttweaker:living_steel_plate>,
         gear: <contenttweaker:living_steel_gear>,
-        block: <contenttweaker:living_steel_block>
+        block: <contenttweaker:living_steel_block>,
         
+        singularity: <contenttweaker:living_steel_singularity>
     },
     slate_steel: {
         ingot: <contenttweaker:slate_steel_ingot>,
@@ -1671,6 +1672,15 @@ static all_metals as IItemStack[string][string] = {
     mischmetal: {
         ingot: <contenttweaker:mischmetal_ingot>,
         block: <contenttweaker:mischmetal_block>
+    },
+    bastnasite: {
+        ingot: <contenttweaker:bastnasite>,
+        block: <contenttweaker:bastnasite_block>
+    },
+    rare_metal: {
+        ingot: <contenttweaker:rare_ingot>,
+        plate: <contenttweaker:rare_plate>,
+        block: <contenttweaker:rare_block>
     },
     gerdurmol: {
         ingot: <contenttweaker:gerdurmol_ingot>,
@@ -4490,7 +4500,7 @@ scripts.helper.addFluidAlloyerRecipe(
         mods.immersiveengineering.ArcFurnace.removeRecipe(all_metals.energetic_gold1.ingot);
         
         
-        add3alloy(3, "energetic_gold1", 8,
+        add3alloy(3, "energetic_gold1", 12,
             "electrum_sing", 1,
             "atum", 2,
             "energized_compound", 4
@@ -4501,7 +4511,7 @@ scripts.helper.addFluidAlloyerRecipe(
         //mods.immersiveengineering.ArcFurnace.removeRecipe(all_metals.energetic_gold1.ingot);
         
         
-        add3alloy(3, "energetic_silver1", 8,
+        add3alloy(3, "energetic_silver1", 12,
             "lesmium_sing", 1,
             "atum", 2,
             "energized_compound", 4
@@ -4514,12 +4524,12 @@ scripts.helper.addFluidAlloyerRecipe(
         mods.thermalexpansion.InductionSmelter.removeRecipe(<enderio:item_alloy_ingot:1>, <minecraft:ender_pearl>);
         //mods.enderio.AlloySmelter.removeRecipe(all_metals.energetic_gold2.ingot);
 
-        add3alloy(3, "energetic_gold2", 1,
+        add3alloy(3, "energetic_gold2", 2,
             "energetic_gold1", 1,
             "gambrosium", 1,
             "osgloridium", 1
         );
-        add3alloy(3, "energetic_gold2", 2,
+        add3alloy(3, "energetic_gold2", 3,
             "energetic_gold1", 2,
             "gambrosium", 1,
             "fluxed_electrum", 1
@@ -4529,12 +4539,12 @@ scripts.helper.addFluidAlloyerRecipe(
         mods.tconstruct.Alloy.removeRecipe(<liquid:vivid_alloy>);
         //mods.enderio.AlloySmelter.removeRecipe(all_metals.energetic_silver2.ingot);
 
-        add3alloy(3, "energetic_silver2", 1,
+        add3alloy(3, "energetic_silver2", 2,
             "energetic_silver1", 1,
             "gambrosium", 1,
             "osgloridium", 1
         );
-        add3alloy(3, "energetic_silver2", 2,
+        add3alloy(3, "energetic_silver2", 3,
             "energetic_silver1", 2,
             "gambrosium", 1,
             "fluxed_electrum", 1
@@ -4543,7 +4553,7 @@ scripts.helper.addFluidAlloyerRecipe(
 
 
     //dark soularium
-    //mods.enderio.AlloySmelter.removeRecipe(all_metals.dark_soularium.ingot);
+    mods.enderio.AlloySmelter.removeRecipe(all_metals.dark_soularium.ingot);
     add3alloy(3, "dark_soularium", 4,
         "soularium", 16,
         "dark_steel", 4,
@@ -5037,10 +5047,17 @@ add3alloy(3, "ender_ingot", 2,
             <contenttweaker:elemental_clay>
         ], 300, 160);
 
-        mods.bloodmagic.AlchemyTable.addRecipe(<contenttweaker:living_steel_ingot>, 
+        mods.bloodmagic.AlchemyTable.addRecipe(<contenttweaker:living_steel_ingot> * 3, 
             [
                 <contenttweaker:skeleton_ingot>, <contenttweaker:primitive_eyes>, <bloodtinker:blood_bronze_block>,
                 <extendedcrafting:singularity_custom:41>, <contenttweaker:life>, <contenttweaker:life>
+            ], 
+            30000, 20, 3
+        );
+        mods.bloodmagic.AlchemyTable.addRecipe(<contenttweaker:living_steel_ingot> * 3, 
+            [
+                <contenttweaker:skeleton_ingot>, <contenttweaker:primitive_eyes>, <bloodtinker:blood_bronze_block>,
+                <extendedcrafting:singularity_custom:41>, <contenttweaker:life>, <contenttweaker:animal_essence>
             ], 
             30000, 20, 3
         );
@@ -5179,7 +5196,7 @@ add3alloy(3, "ender_ingot", 2,
 
     //viridium
     mods.extendedcrafting.CombinationCrafting.addRecipe(
-        <contenttweaker:mirion2_ingot> * 2, 102400 * 20, 102400, <contenttweaker:glass_ingot>, 
+        <contenttweaker:mirion2_ingot> * 4, 102400 * 20, 102400, <contenttweaker:glass_ingot>, 
         [
             <botania:manaresource>, <botania:manaresource:7>, <botania:manaresource:4>, <plustic:mirioningot>,
             <taiga:palladium_ingot>, <simplyjetpacks:metaitemmods:12>, <enderio:item_alloy_endergy_ingot:5>, <redstonearsenal:material:32>
@@ -5677,7 +5694,7 @@ scripts.content_machines.addAdvancedMixerRecipe(
 
     addAdvancedSmelting(
         <alchemistry:ingot:48>, <contenttweaker:cadmium>,
-        <extrautils2:ingredients:4> * 8, <contenttweaker:chrome_ingot>, <liquid:pyrotheum> * 1500, 
+        <extrautils2:ingredients:4> * 8, <contenttweaker:chrome_ingot>, <liquid:pyrotheum> * 500, 
         10000, 20 * 30
     );
     scripts.helper.addSimpleCrushingRecipe(<alchemistry:ingot:48>, <contenttweaker:cadmium>);
@@ -5711,6 +5728,21 @@ scripts.content_machines.addAdvancedMixerRecipe(
     add2alloy(3, "mischmetal", 3, 
         "cerium", 2,
         "lanthanum", 1
+    );
+
+    mods.extendedcrafting.CombinationCrafting.addRecipe(
+        <contenttweaker:rare_ingot> * 6, 1024000 * 100, 1024000 * 5, <contenttweaker:glass_ingot>,
+        [
+            <contenttweaker:titanworm_steel_ingot>,
+            <contenttweaker:mirion2_ingot>,
+            <contenttweaker:bastnasite_block>,
+            <contenttweaker:mischmetal_block>,
+
+            <contenttweaker:soy_ingot>,
+            <contenttweaker:moon_ingot>,
+            <contenttweaker:moon_ingot>,
+            <contenttweaker:moon_ingot>
+        ]
     );
 
     add3alloy(3, "gerdurmol", 3, 
@@ -5810,13 +5842,13 @@ scripts.content_machines.addAdvancedMixerRecipe(
 }
 {//project e
     mods.extendedcrafting.CombinationCrafting.addRecipe(
-        <contenttweaker:pandemonium_ingot>, 10240 * 100, 10240 * 5, <contenttweaker:super_alloy_base_ingot>,
+        <contenttweaker:pandemonium_ingot> * 3, 10240 * 100, 10240 * 5, <contenttweaker:super_alloy_base_ingot>,
         [
             <extendedcrafting:singularity_custom:41>,
             <contenttweaker:fiery_singularity>,
-            <contenttweaker:crystal_metal_block>,
-            <contenttweaker:living_steel_block>,
-            <contenttweaker:living_steel_block>,
+            <contenttweaker:crystal_metal_plate>,
+            <contenttweaker:living_steel_plate>,
+            <contenttweaker:living_steel_plate>,
             <contenttweaker:death_metal_block>,
             <bloodmagic:demon_extras:13>,
             <contenttweaker:sin_nickel_ingot>

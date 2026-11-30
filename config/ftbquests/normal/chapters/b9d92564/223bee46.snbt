@@ -1,0 +1,14 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	dependencies: [
+		"29e1497d"
+	],
+	tasks: [{
+		uid: "3a9973ea",
+		type: "item",
+		items: [{
+			item: "modularmachinery:neutronium_maker_controller"
+		}]
+	}]
+}

@@ -27,6 +27,7 @@ minecraft:luck
 minecraft:unluck
 biomesoplenty:curse
 moretcon:bleeding
+moretcon:charged
 moretcon:hyperflames
 moretcon:bloodgodsblessing
 twilightforest:frosted

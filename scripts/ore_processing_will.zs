@@ -77,6 +77,7 @@ for chunk,gasS in {
     <contenttweaker:germanium_chunk>: <gas:germanium>,
     <contenttweaker:rhodium_chunk>: <gas:rhodium>,
     <contenttweaker:molybdenum_chunk>: <gas:molybdenum>,
+    <contenttweaker:rubidium_chunk>: <gas:rubidium>,
     <contenttweaker:death_metal_chunk>: <gas:death_metal>,
 
 
